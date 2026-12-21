@@ -52,7 +52,7 @@ when it drifts. The source repository is only read.
   records without a duplicate ID (dry run, not committed).
 - Solar-term and lunar material needs its own series roles (term artwork, derived month,
   inscription layer, specimen) before import; the inscription PNGs are optional layers, never
-  semantic text.
+  semantic text. Done for Yellow River; the studies stay in the source (see Expansion.md).
 - Production plans stay documentation. Planned motifs are not deliverable images.
 
 See [Expansion.md](Expansion.md) for the order of work.

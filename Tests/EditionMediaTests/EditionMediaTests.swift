@@ -18,6 +18,8 @@ import Testing
 import TwelveFacesOfFuji
 import WoodlandBrook
 import WoodlandWhispers
+import YellowRiverMonths
+import YellowRiverSolarTerms
 import ZodiacCelestialFigures
 import ZodiacStarlight
 
@@ -38,6 +40,8 @@ let installed: [(EditionKey, DirectoryMedia)] = [
     (WoodlandWhispers.key, WoodlandWhispers.media),
     (ZodiacCelestialFigures.key, ZodiacCelestialFigures.media),
     (ZodiacStarlight.key, ZodiacStarlight.media),
+    (YellowRiverSolarTerms.key, YellowRiverSolarTerms.media),
+    (YellowRiverMonths.key, YellowRiverMonths.media),
 ]
 
 @Test func everyCatalogEditionHasExactlyOneMediaProduct() throws {
@@ -52,7 +56,7 @@ func everyInstalledFileMatchesItsManifest(index: Int) throws {
     let edition = try #require(try IllustrationLibrary.bundled().edition(key))
     let check = edition.check(media)
     #expect(check.problems.isEmpty, "\(key): \(check.problems)")
-    #expect(check.verified.count == 12 + edition.previews.count)
+    #expect(check.verified.count == edition.distributedFiles.count)
 }
 
 @Test(arguments: installed.indices)

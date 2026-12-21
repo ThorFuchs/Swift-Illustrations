@@ -96,6 +96,22 @@
       "source": "Assets/SeasonalHeaders/zodiac-starlight/v1",
       "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
       "target": "ZodiacStarlight"
+    },
+    {
+      "slug": "yellow-river-solar-terms",
+      "kind": "solar-term",
+      "part": "terms",
+      "source": "Assets/CalendarArt/solar-terms/yellow-river/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "YellowRiverSolarTerms"
+    },
+    {
+      "slug": "yellow-river-months",
+      "kind": "solar-term",
+      "part": "months",
+      "source": "Assets/CalendarArt/solar-terms/yellow-river/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "YellowRiverMonths"
     }
   ]
 }

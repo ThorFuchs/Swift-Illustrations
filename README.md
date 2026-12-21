@@ -4,8 +4,9 @@ Independently versioned illustration series, editions and variants for documents
 The catalog works offline and carries no image data; each edition's media are a separate
 product that a host links only when it shows that series.
 
-**Status: development, no release.** The catalog holds 16 seasonal-header editions with 192
-motifs. Every edition is a **candidate**: its rights and provenance review is pending, so it is
+**Status: development, no release.** The catalog holds 18 editions: 16 seasonal-header editions
+with 192 motifs, and the Yellow River solar-term edition with 24 term artworks and its 12
+Gregorian month composites. Every edition is a **candidate**: its rights and provenance review is pending, so it is
 offered only to hosts that opt in with `SelectionPolicy.includingCandidates`.
 
 ## Model
@@ -33,9 +34,18 @@ Each file says whether its properties were checked against the bytes (`evidence:
 taken from a source record (`evidence: recorded`), and whether it is a `candidate` or `admitted`.
 An edition can only be admitted with an approved rights review.
 
-Motifs keep the source's editorial titles by language (`en`, `de`) and description; the host
+A variant can carry optional **layers**, such as the typeset Chinese inscription plates of the
+solar terms. A layer is decoration, hidden by default and never the semantic heading; two layers
+may share one file where Simplified and Traditional characters agree. A composite motif, such
+as a Gregorian month built from the halves of two solar terms, lists those terms with the
+delivery digest it was built from (`composedOf`); a library rejects it when a source changed.
+Where a source used local IDs (`01-lichun`), the motif keeps it as `sourceID`.
+
+Motifs keep the source's editorial titles by language (`en`, `de`, and for solar terms
+`zh-Hant`, `zh-Hans`, `zh-Latn-pinyin`) and description; the host
 chooses the language and its own heading text. The calendar mapping and presentation defaults
-(fit, theme, fallback) are not part of the catalog. They stay with the host and remain readable
+(fit, theme, fallback), term longitudes, the rule that pairs terms with a month and inscription
+placement are not part of the catalog. They stay with the host and remain readable
 in the pinned source catalog.
 
 ## Products
@@ -43,7 +53,7 @@ in the pinned source catalog.
 | Product | Contents |
 | --- | --- |
 | `IllustrationCatalog` | Model, edition manifests (`Catalog/*.json`), offline resolution, file checks, JPEG/PNG header reader, projection to the Swift-Styles DocumentMedia provider format. No image data. |
-| one per edition: `AlpineReverie`, `ArtNouveauSeasons`, `BotanicalWatercolor`, `CelestialNocturne`, `GentleWildlife`, `JapaneseSeasons`, `MediterraneanLight`, `NordicLight`, `OldAppleTree`, `PolarLights`, `SeasonalHarvest`, `TwelveFacesOfFuji`, `WoodlandBrook`, `WoodlandWhispers`, `ZodiacCelestialFigures`, `ZodiacStarlight` | The twelve delivery JPEGs, the previews and any third-party notice of that edition, exposed as `<Product>.media` with its `<Product>.key`. |
+| one per edition: `AlpineReverie`, `ArtNouveauSeasons`, `BotanicalWatercolor`, `CelestialNocturne`, `GentleWildlife`, `JapaneseSeasons`, `MediterraneanLight`, `NordicLight`, `OldAppleTree`, `PolarLights`, `SeasonalHarvest`, `TwelveFacesOfFuji`, `WoodlandBrook`, `WoodlandWhispers`, `ZodiacCelestialFigures`, `ZodiacStarlight`, `YellowRiverSolarTerms` (with the 29 inscription plates), `YellowRiverMonths` | The delivery JPEGs, the previews and any third-party notice of that edition, exposed as `<Product>.media` with its `<Product>.key`. |
 
 A product carries about 4 to 12 MB of images. SwiftPM still clones the whole repository (about
 125 MB of media) for any client, also a catalog-only one; only the linked products end up in
@@ -108,9 +118,10 @@ every manifest, report and media file from the pinned source to compare.
 All editions come from
 [Swift-Graphics-Design](https://github.com/ThorFuchs/Swift-Graphics-Design) at pinned commits,
 listed in [`Tools/editions.json`](Tools/editions.json): Botanical Watercolor at `d9ffd41`
-(ART-R0, unchanged since), the other fifteen at `f37d137`.
+(ART-R0, unchanged since), all others at `f37d137`.
 [`Tools/sync_editions.py`](Tools/sync_editions.py) runs
-[`Tools/import_artwork_edition.py`](Tools/import_artwork_edition.py) for each: it reads the
+[`Tools/import_artwork_edition.py`](Tools/import_artwork_edition.py) for each header edition and
+[`Tools/import_solar_term_edition.py`](Tools/import_solar_term_edition.py) for the solar terms: it reads the
 source catalog and qualification at that commit, checks byte count, SHA-256, JPEG size and
 embedded ICC profile of every delivery file, matches each preview tile to its delivery file
 (`--pixel-check`, needs Pillow and NumPy), and writes the manifest, the qualification report and
@@ -119,8 +130,9 @@ the media product with byte-identical files. Existing IDs are kept exactly.
 The artwork is AI-generated (built-in ImageGen, December 2026); prompts are recorded in the
 source repository. The intended license is the repository's Apache-2.0. The two zodiac editions
 also use star and constellation data under BSD-3-Clause; `LICENSE-d3-celestial.txt` ships in
-their media folder, and the offline check reports it missing if it is not installed. Every
-edition stays a candidate until the maintainer's rights and provenance review.
+their media folder, and the offline check reports it missing if it is not installed. The solar
+terms also need native-language, artwork and cultural review; their inscriptions are typeset
+(Songti), not calligraphy, and the font program is not distributed. Every edition stays a candidate until the maintainer's rights and provenance review.
 
 ## License
 

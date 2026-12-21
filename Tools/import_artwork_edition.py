@@ -228,7 +228,13 @@ def pixel_check(preview: bytes, deliveries: list) -> list:
         others = sorted(error(t, x, y) for j, t in enumerate(thumbs) if j != k)
         if e > 16 or others[0] < e + 1:
             raise SystemExit(f"preview: tile of delivery {k + 1} is ambiguous ({e:.1f} vs {others[0]:.1f})")
-    order = sorted(range(len(found)), key=lambda k: (round(found[k][2] / 8), found[k][1]))
+    # Tiles of one row can match a pixel apart, so rows are clusters of y, not rounded y.
+    row, start = {}, None
+    for k in sorted(range(len(found)), key=lambda k: found[k][2]):
+        if start is None or found[k][2] - start > height // 2:
+            start, index = found[k][2], len(set(row.values()))
+        row[k] = index
+    order = sorted(range(len(found)), key=lambda k: (row[k], found[k][1]))
     if len({(x // 8, y // 8) for _, x, y in found}) != len(found):
         raise SystemExit("preview: two deliveries matched the same tile")
     return order
