@@ -12,7 +12,7 @@ if [ "$images" != "0" ]; then
 fi
 echo "model client: no image data in the build"
 
-(cd Clients/2-BotanicalWatercolor && swift test)
+(cd Clients/2-BotanicalWatercolor && swift test && swift run botanical-example 1 "${TMPDIR:-/tmp}/botanical-choice.json")
 
 if [ "${1:-}" != "--without-interop" ]; then
     (cd Clients/3-DocumentMedia && swift test)

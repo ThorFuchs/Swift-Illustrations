@@ -3,6 +3,7 @@ import BotanicalWatercolor
 import DocumentMedia
 import Foundation
 import IllustrationCatalog
+import IllustrationDocumentMedia
 import Testing
 
 @Test func aSwiftStylesDocumentResolvesTheEditionThroughItsOfflineProvider() throws {
@@ -38,4 +39,47 @@ import Testing
         to: folder.appendingPathComponent(OfflineMediaProvider.manifestName))
     let provider = try OfflineMediaProvider(directory: folder)
     #expect(provider.items.isEmpty)
+}
+
+@Test func aMissingProviderOrAnotherRevisionKeepsTheStoredChoice() throws {
+    let library = try IllustrationLibrary.bundled()
+    let edition = try #require(library.edition(BotanicalWatercolor.key))
+    let chosen = try library.reference(
+        BotanicalWatercolor.key, motif: edition.motifs[4].id, policy: .includingCandidates)
+    let stored = StoredIllustration(chosen)
+    #expect(stored.illustration == chosen)
+    #expect(stored.media.revision == "1.0.0" && stored.media.variant == "banner-3x1")
+
+    // Without the provider: kept exactly, reported as missing.
+    let empty = MediaRegistry().resolve(stored)
+    #expect(empty.resolution.availability == .providerMissing && empty.resolution.reference == stored.media)
+
+    let folder = FileManager.default.temporaryDirectory.appendingPathComponent("provider-\(UUID().uuidString)")
+    try FileManager.default.copyItem(at: BotanicalWatercolor.directory, to: folder)
+    var registry = MediaRegistry()
+    try registry.register(edition, media: folder, policy: .includingCandidates)
+    let shown = registry.resolve(stored)
+    #expect(shown.resolution.availability == .available && shown.sameFile)
+
+    // A document chosen at an older revision: DocumentMedia names the installed one and keeps
+    // the stored revision; the catalog reports the edition as missing instead of substituting.
+    var older = stored
+    older.media.revision = "0.9.0"
+    let other = registry.resolve(older)
+    #expect(other.resolution.installedRevision == "1.0.0" && other.resolution.reference.revision == "0.9.0")
+    let catalog = library.resolve(older.illustration, policy: .includingCandidates)
+    #expect(catalog.availability == .editionMissing && catalog.otherEditions == ["1.0.0"])
+
+    // A recorded digest that differs from the shown bytes is detected.
+    var changed = stored
+    changed.sha256 = String(repeating: "0", count: 64)
+    #expect(!registry.resolve(changed).sameFile)
+
+    // Saving and reopening writes the same bytes.
+    let encoder = JSONEncoder()
+    encoder.outputFormatting = .sortedKeys
+    let saved = try encoder.encode([stored, older])
+    let reopened = try JSONDecoder().decode([StoredIllustration].self, from: saved)
+    let savedAgain = try encoder.encode(reopened)
+    #expect(reopened == [stored, older] && savedAgain == saved)
 }

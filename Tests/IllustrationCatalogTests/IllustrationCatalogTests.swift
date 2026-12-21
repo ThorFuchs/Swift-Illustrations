@@ -32,7 +32,14 @@ import Testing
         #expect(delivery.widthPx == 2172 && delivery.heightPx == 724 && delivery.evidence == .bytes)
         #expect(delivery.derivedFrom == original.sha256 && !original.isDistributed && original.evidence == .recorded)
     }
-    #expect(edition.provenance.hostOwned == ["calendarMapping", "titles", "presentation"])
+    #expect(edition.provenance.hostOwned == ["calendarMapping", "presentationDefaults"])
+    let first = edition.motifs[0]
+    #expect(first.titles == ["en": "Snowdrops and frost", "de": "Schneeglöckchen und Frost"])
+    let title = try #require(first.variant(nil)?.placement?.safeArea("title"))
+    #expect(title.rect == NormalizedRect(x: 0.34, y: 0.2, width: 0.32, height: 0.6))
+    #expect(title.tone == "light" && title.proofInk == "#282D25" && title.minContrast == 9.456)
+    #expect(first.variant(nil)?.placement?.aspectRatio == [3, 1])
+    #expect(edition.rights.attribution?.contains("ImageGen") == true)
 }
 
 @Test func candidatesAreOfferedOnlyWhenTheHostOptsIn() throws {
@@ -209,4 +216,56 @@ struct Document: Codable, Equatable {
     let modelOnly = reopened.illustrations.map { library.resolve($0) }
     #expect(modelOnly.map(\.reference) == document.illustrations)
     #expect(modelOnly[0].availability == .mediaNotInstalled)
+}
+
+@Test func inconsistentPreviewAndPlacementFailExplicitly() throws {
+    var edition = try makeFixture().edition
+    let file = edition.motifs[0].variants[0].files[0]
+    var sheet = file
+    sheet.role = .preview
+    sheet.path = "preview.jpg"
+    edition.preview = EditionPreview(
+        role: "contact-sheet", selectable: false, covers: ["test.series.a", "test.series.zzz"],
+        coversEvidence: "recorded", embeddedText: true, file: sheet)
+    #expect(throws: CatalogError.invalid("test.series@1.0.0 preview covers unknown motif test.series.zzz")) {
+        try edition.validate()
+    }
+    edition.preview?.covers = ["test.series.a", "test.series.a"]
+    #expect(throws: CatalogError.invalid("test.series@1.0.0 preview covers a motif twice")) { try edition.validate() }
+    edition.preview?.covers = ["test.series.a", "test.series.b"]
+    edition.preview?.selectable = true
+    #expect(throws: CatalogError.invalid("test.series@1.0.0: a preview is never selectable")) {
+        try edition.validate()
+    }
+    edition.preview?.selectable = false
+    edition.preview?.file.path = file.path
+    #expect(throws: CatalogError.duplicateID(file.path ?? "")) { try edition.validate() }
+    edition.preview = nil
+
+    edition.motifs[0].variants[0].placement = Placement(
+        aspectRatio: [2, 1], focalPoint: NormalizedPoint(x: 0.5, y: 0.5))
+    #expect(throws: CatalogError.invalid("test.series.a/banner-3x1: aspect ratio [2, 1] does not match 300×100")) {
+        try edition.validate()
+    }
+    let outside = SafeArea(role: "title", rect: NormalizedRect(x: 0.8, y: 0.2, width: 0.3, height: 0.5))
+    edition.motifs[0].variants[0].placement = Placement(
+        aspectRatio: [3, 1], focalPoint: NormalizedPoint(x: 0.5, y: 0.5), safeAreas: [outside])
+    #expect(throws: CatalogError.invalid("test.series.a/banner-3x1: title area outside the image")) {
+        try edition.validate()
+    }
+}
+
+@Test func reinstallingTheMatchingMediaRestoresAvailability() throws {
+    let fixture = try makeFixture()
+    let library = try IllustrationLibrary([fixture.edition])
+    let reference = try library.reference(fixture.edition.key, motif: "test.series.a")
+    let saved = fixture.directory.deletingLastPathComponent().appendingPathComponent("saved-\(UUID().uuidString)")
+    try FileManager.default.moveItem(at: fixture.directory, to: saved)
+    var media = IllustrationMediaSet([fixture.media])
+    #expect(library.resolve(reference, media: media).availability == .fileMissing("images/0-banner.jpg"))
+    #expect(library.resolve(reference).availability == .mediaNotInstalled)
+    try FileManager.default.moveItem(at: saved, to: fixture.directory)
+    media.register(DirectoryMedia(fixture.edition.key, directory: fixture.directory))
+    let restored = library.resolve(reference, media: media)
+    #expect(restored.availability == .available && restored.reference == reference)
 }

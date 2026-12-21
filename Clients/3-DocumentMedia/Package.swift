@@ -14,13 +14,20 @@ let package = Package(
             revision: "44bff36ce5a94d65b93cd2ccc84f9ced8907da44"),
     ],
     targets: [
+        .target(
+            name: "IllustrationDocumentMedia",
+            dependencies: [
+                .product(name: "IllustrationCatalog", package: "Swift-Illustrations"),
+                .product(name: "DocumentMedia", package: "Swift-Styles"),
+            ]),
         .testTarget(
             name: "DocumentMediaInteropTests",
             dependencies: [
+                "IllustrationDocumentMedia",
                 .product(name: "IllustrationCatalog", package: "Swift-Illustrations"),
                 .product(name: "BotanicalWatercolor", package: "Swift-Illustrations"),
                 .product(name: "DocumentMedia", package: "Swift-Styles"),
-            ])
+            ]),
     ],
     swiftLanguageModes: [.v6]
 )

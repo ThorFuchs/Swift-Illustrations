@@ -39,11 +39,19 @@ public struct Rights: Codable, Hashable, Sendable {
     /// `approved` once the maintainer has reviewed rights and provenance; otherwise `pending`.
     public var review: String
     public var note: String?
+    /// Who or what made the work, as the source records it.
+    public var attribution: String?
+    /// Third-party notices that must travel with the files, as paths inside the media folder.
+    public var notices: [String]?
 
-    public init(license: String, review: String, note: String? = nil) {
+    public init(
+        license: String, review: String, note: String? = nil, attribution: String? = nil, notices: [String]? = nil
+    ) {
         self.license = license
         self.review = review
         self.note = note
+        self.attribution = attribution
+        self.notices = notices
     }
 
     public var isApproved: Bool { review == "approved" }
@@ -149,13 +157,87 @@ public struct IllustrationFile: Codable, Hashable, Sendable {
     public var isDistributed: Bool { distributed ?? (path != nil) }
 }
 
+/// A point in normalized image coordinates: origin top left, y down, 0...1.
+public struct NormalizedPoint: Codable, Hashable, Sendable {
+    public var x: Double
+    public var y: Double
+
+    public init(x: Double, y: Double) {
+        self.x = x
+        self.y = y
+    }
+}
+
+/// A rectangle in normalized image coordinates: origin top left, y down, 0...1.
+public struct NormalizedRect: Codable, Hashable, Sendable {
+    public var x: Double
+    public var y: Double
+    public var width: Double
+    public var height: Double
+
+    public init(x: Double, y: Double, width: Double, height: Double) {
+        self.x = x
+        self.y = y
+        self.width = width
+        self.height = height
+    }
+
+    public var isInsideUnitSquare: Bool {
+        x >= 0 && y >= 0 && width > 0 && height > 0 && x + width <= 1 && y + height <= 1
+    }
+}
+
+/// A measured area of the artwork, such as the quiet region the source qualified for a title.
+///
+/// It describes the picture; it is not a placement rule. A host uses it only on explicit
+/// opt-in and keeps the semantic heading outside the artwork by default.
+public struct SafeArea: Codable, Hashable, Sendable {
+    /// What the area was measured for, such as `title`.
+    public var role: String
+    public var rect: NormalizedRect
+    /// `light` or `dark`: the tone of the artwork under the area.
+    public var tone: String?
+    /// The ink the source measured contrast with. A proof, not a style token.
+    public var proofInk: String?
+    /// The lowest WCAG contrast of `proofInk` over every pixel of the area.
+    public var minContrast: Double?
+
+    public init(
+        role: String, rect: NormalizedRect, tone: String? = nil, proofInk: String? = nil, minContrast: Double? = nil
+    ) {
+        self.role = role
+        self.rect = rect
+        self.tone = tone
+        self.proofInk = proofInk
+        self.minContrast = minContrast
+    }
+}
+
+/// Geometry of a variant's picture: canvas ratio, focal point and measured areas.
+public struct Placement: Codable, Hashable, Sendable {
+    /// Width and height of the canvas ratio, for example `[3, 1]`.
+    public var aspectRatio: [Int]
+    public var focalPoint: NormalizedPoint
+    public var safeAreas: [SafeArea]
+
+    public init(aspectRatio: [Int], focalPoint: NormalizedPoint, safeAreas: [SafeArea] = []) {
+        self.aspectRatio = aspectRatio
+        self.focalPoint = focalPoint
+        self.safeAreas = safeAreas
+    }
+
+    public func safeArea(_ role: String) -> SafeArea? { safeAreas.first { $0.role == role } }
+}
+
 /// A named rendition of a motif.
 public struct Variant: Codable, Hashable, Sendable {
     public var name: String
+    public var placement: Placement?
     public var files: [IllustrationFile]
 
-    public init(name: String, files: [IllustrationFile]) {
+    public init(name: String, placement: Placement? = nil, files: [IllustrationFile]) {
         self.name = name
+        self.placement = placement
         self.files = files
     }
 
@@ -173,14 +255,20 @@ public struct Motif: Codable, Hashable, Sendable {
     public var id: String
     /// Order inside the edition. It carries no calendar meaning.
     public var ordinal: Int
+    /// Editorial titles by BCP 47 language tag, as recorded in the source. The host picks the
+    /// language and may use its own text instead.
+    public var titles: [String: String]?
     /// Editorial description for a gallery, as recorded in the source.
     public var description: String
     /// The first variant is the default.
     public var variants: [Variant]
 
-    public init(id: String, ordinal: Int, description: String, variants: [Variant]) {
+    public init(
+        id: String, ordinal: Int, titles: [String: String]? = nil, description: String, variants: [Variant]
+    ) {
         self.id = id
         self.ordinal = ordinal
+        self.titles = titles
         self.description = description
         self.variants = variants
     }
@@ -203,6 +291,18 @@ public struct EditionPreview: Codable, Hashable, Sendable {
     /// The preview carries its own captions; do not show it as artwork.
     public var embeddedText: Bool
     public var file: IllustrationFile
+
+    public init(
+        role: String, selectable: Bool, covers: [String], coversEvidence: String, embeddedText: Bool,
+        file: IllustrationFile
+    ) {
+        self.role = role
+        self.selectable = selectable
+        self.covers = covers
+        self.coversEvidence = coversEvidence
+        self.embeddedText = embeddedText
+        self.file = file
+    }
 }
 
 /// One immutable, versioned set of motifs of a series.
@@ -275,6 +375,9 @@ public struct Edition: Codable, Hashable, Sendable {
                 for file in variant.files {
                     try Self.check(file, in: "\(motif.id)/\(variant.name)", status: status, paths: &paths)
                 }
+                if let placement = variant.placement, let delivery = deliveries.first {
+                    try Self.check(placement, of: delivery, in: "\(motif.id)/\(variant.name)")
+                }
             }
         }
         if let preview {
@@ -285,9 +388,30 @@ public struct Edition: Codable, Hashable, Sendable {
             for id in preview.covers where !ids.contains(id) {
                 throw CatalogError.invalid("\(key) preview covers unknown motif \(id)")
             }
+            guard Set(preview.covers).count == preview.covers.count else {
+                throw CatalogError.invalid("\(key) preview covers a motif twice")
+            }
+        }
+        for notice in rights.notices ?? [] where !isSafeRelativePath(notice) {
+            throw CatalogError.invalid("\(key): unsafe notice path \(notice)")
         }
         if status == .admitted && !rights.isApproved {
             throw CatalogError.invalid("\(key): admitted without approved rights review")
+        }
+    }
+
+    private static func check(_ placement: Placement, of file: IllustrationFile, in context: String) throws {
+        let ratio = placement.aspectRatio
+        guard ratio.count == 2, ratio[0] > 0, ratio[1] > 0, file.widthPx * ratio[1] == file.heightPx * ratio[0] else {
+            throw CatalogError.invalid(
+                "\(context): aspect ratio \(ratio) does not match \(file.widthPx)×\(file.heightPx)")
+        }
+        let focus = placement.focalPoint
+        guard (0...1).contains(focus.x), (0...1).contains(focus.y) else {
+            throw CatalogError.invalid("\(context): focal point outside the image")
+        }
+        for area in placement.safeAreas where !area.rect.isInsideUnitSquare {
+            throw CatalogError.invalid("\(context): \(area.role) area outside the image")
         }
     }
 

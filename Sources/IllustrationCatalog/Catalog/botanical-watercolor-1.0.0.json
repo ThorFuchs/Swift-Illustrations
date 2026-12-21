@@ -10,7 +10,8 @@
   "rights": {
     "license": "Apache-2.0",
     "review": "pending",
-    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release)."
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated botanical watercolor; built-in ImageGen, January style anchor; generated 2026-12-16"
   },
   "provenance": {
     "method": "AI-generated botanical watercolor; built-in ImageGen, January style anchor",
@@ -27,8 +28,7 @@
     },
     "hostOwned": [
       "calendarMapping",
-      "titles",
-      "presentation"
+      "presentationDefaults"
     ]
   },
   "preview": {
@@ -67,10 +67,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.01",
       "ordinal": 1,
+      "titles": {
+        "en": "Snowdrops and frost",
+        "de": "Schneeglöckchen und Frost"
+      },
       "description": "Snowdrops, frosted evergreens, bare birch twigs.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.456
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -104,10 +132,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.02",
       "ordinal": 2,
+      "titles": {
+        "en": "Winter roses",
+        "de": "Christrosen"
+      },
       "description": "Hellebores, pale crocuses, catkins and sage-green foliage.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.786
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -141,10 +197,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.03",
       "ordinal": 3,
+      "titles": {
+        "en": "First crocuses",
+        "de": "Erste Krokusse"
+      },
       "description": "Purple crocuses, willow catkins, emerging grasses and blue scilla.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.866
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -178,10 +262,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.04",
       "ordinal": 4,
+      "titles": {
+        "en": "Orchard blossom",
+        "de": "Obstblüte"
+      },
       "description": "Pink cherry and white apple blossoms with new leaves.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.403
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -215,10 +327,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.05",
       "ordinal": 5,
+      "titles": {
+        "en": "Lily of the valley",
+        "de": "Maiglöckchen"
+      },
       "description": "Lily of the valley, lilac and fresh fern fronds.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.343
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -252,10 +392,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.06",
       "ordinal": 6,
+      "titles": {
+        "en": "Wild rose meadow",
+        "de": "Wildrosenwiese"
+      },
       "description": "Dog roses, oxeye daisies and meadow grasses.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.919
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -289,10 +457,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.07",
       "ordinal": 7,
+      "titles": {
+        "en": "Lavender and cornflowers",
+        "de": "Lavendel und Kornblumen"
+      },
       "description": "Lavender, blue cornflowers and airy meadow grasses.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.222
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -326,10 +522,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.08",
       "ordinal": 8,
+      "titles": {
+        "en": "Golden harvest",
+        "de": "Goldene Ernte"
+      },
       "description": "Sunflowers, rudbeckia, wheat and blackberry foliage.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.577
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -363,10 +587,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.09",
       "ordinal": 9,
+      "titles": {
+        "en": "Early autumn fruit",
+        "de": "Frühe Herbstfrüchte"
+      },
       "description": "Damsons, rose hips, turning leaves and late summer grasses.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.417
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -400,10 +652,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.10",
       "ordinal": 10,
+      "titles": {
+        "en": "Copper leaves",
+        "de": "Kupferlaub"
+      },
       "description": "Maple and oak leaves, acorns and reddish twigs.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.001
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -437,10 +717,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.11",
       "ordinal": 11,
+      "titles": {
+        "en": "Quiet seed heads",
+        "de": "Stille Samenstände"
+      },
       "description": "Dried teasels, beech leaves, rowan berries and bare branches.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.296
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",
@@ -474,10 +782,38 @@
     {
       "id": "art.seasonal-header.botanical-watercolor.12",
       "ordinal": 12,
+      "titles": {
+        "en": "Evergreen winter",
+        "de": "Immergrüner Winter"
+      },
       "description": "Fir, spruce, pine cones and holly berries with frost.",
       "variants": [
         {
           "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.244
+              }
+            ]
+          },
           "files": [
             {
               "role": "delivery",

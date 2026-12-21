@@ -14,6 +14,7 @@ let package = Package(
                 .product(name: "IllustrationCatalog", package: "Swift-Illustrations"),
                 .product(name: "BotanicalWatercolor", package: "Swift-Illustrations"),
             ]),
+        .executableTarget(name: "botanical-example", dependencies: ["BotanicalClient"]),
         .testTarget(name: "BotanicalClientTests", dependencies: ["BotanicalClient"]),
     ],
     swiftLanguageModes: [.v6]
