@@ -1,0 +1,341 @@
+// SPDX-License-Identifier: Apache-2.0
+// The catalog model: series, edition, motif, variant and concrete file are separate levels.
+//
+// A series is a visual direction with a stable ID. An edition is one immutable, versioned
+// set of motifs of that series. A motif keeps its ID across editions. A variant is a named
+// rendition of a motif (for example a 3:1 banner). A file is one concrete byte sequence of a
+// variant: the distributed delivery file, or an original that is only recorded by digest.
+//
+// Calendar mapping, localized labels and presentation rules are not part of this model.
+// They stay with the host.
+import Foundation
+
+/// Release status of an edition or a single file. Anything whose rights are not yet
+/// reviewed stays a candidate.
+public enum ReleaseStatus: String, Codable, Hashable, Sendable {
+    case candidate
+    case admitted
+}
+
+/// A visual direction that editions belong to.
+public struct Series: Codable, Hashable, Sendable {
+    /// Stable ID, kept from the source catalog.
+    public var id: String
+    /// What the art is made for, such as `seasonal.header`.
+    public var role: String
+    /// Name for catalog browsing. Not a localized label.
+    public var name: String
+
+    public init(id: String, role: String, name: String) {
+        self.id = id
+        self.role = role
+        self.name = name
+    }
+}
+
+public struct Rights: Codable, Hashable, Sendable {
+    /// SPDX expression of the intended license.
+    public var license: String
+    /// `approved` once the maintainer has reviewed rights and provenance; otherwise `pending`.
+    public var review: String
+    public var note: String?
+
+    public init(license: String, review: String, note: String? = nil) {
+        self.license = license
+        self.review = review
+        self.note = note
+    }
+
+    public var isApproved: Bool { review == "approved" }
+}
+
+/// Where the edition comes from, pinned to an exact source revision.
+public struct SourceRecord: Codable, Hashable, Sendable {
+    public var repository: String
+    public var commit: String
+    public var path: String
+    public var catalogSHA256: String
+    public var qualificationSHA256: String?
+    public var promptRecord: String?
+
+    public init(
+        repository: String, commit: String, path: String, catalogSHA256: String,
+        qualificationSHA256: String? = nil, promptRecord: String? = nil
+    ) {
+        self.repository = repository
+        self.commit = commit
+        self.path = path
+        self.catalogSHA256 = catalogSHA256
+        self.qualificationSHA256 = qualificationSHA256
+        self.promptRecord = promptRecord
+    }
+}
+
+public struct Provenance: Codable, Hashable, Sendable {
+    public var method: String
+    public var generatedOn: String?
+    public var deliveryEncoding: String?
+    public var originalsDistributed: Bool
+    public var source: SourceRecord?
+    /// Source fields deliberately left to the host, such as `calendarMapping` or `titles`.
+    public var hostOwned: [String]?
+
+    public init(
+        method: String, generatedOn: String? = nil, deliveryEncoding: String? = nil, originalsDistributed: Bool,
+        source: SourceRecord? = nil, hostOwned: [String]? = nil
+    ) {
+        self.method = method
+        self.generatedOn = generatedOn
+        self.deliveryEncoding = deliveryEncoding
+        self.originalsDistributed = originalsDistributed
+        self.source = source
+        self.hostOwned = hostOwned
+    }
+}
+
+/// How a file relates to its motif.
+public enum FileRole: String, Codable, Hashable, Sendable {
+    /// The distributed bytes a document shows.
+    case delivery
+    /// The generated or drawn master the delivery file was encoded from.
+    case original
+    /// A browsing image such as a contact sheet. Never selectable.
+    case preview
+}
+
+/// Whether a file's properties were checked against its bytes or only taken from a record.
+public enum Evidence: String, Codable, Hashable, Sendable {
+    case bytes
+    case recorded
+}
+
+/// One concrete byte sequence.
+public struct IllustrationFile: Codable, Hashable, Sendable {
+    public var role: FileRole
+    /// Path inside the edition's media folder; `nil` for a file that is not distributed.
+    public var path: String?
+    public var mediaType: String
+    public var widthPx: Int
+    public var heightPx: Int
+    public var byteCount: Int
+    public var sha256: String
+    public var colorProfile: String?
+    public var evidence: Evidence
+    public var status: ReleaseStatus
+    /// SHA-256 of the original this file was encoded from.
+    public var derivedFrom: String?
+    /// `false` for a file that is only recorded by digest.
+    public var distributed: Bool?
+
+    public init(
+        role: FileRole, path: String?, mediaType: String, widthPx: Int, heightPx: Int, byteCount: Int,
+        sha256: String, colorProfile: String? = nil, evidence: Evidence, status: ReleaseStatus,
+        derivedFrom: String? = nil, distributed: Bool? = nil
+    ) {
+        self.role = role
+        self.path = path
+        self.mediaType = mediaType
+        self.widthPx = widthPx
+        self.heightPx = heightPx
+        self.byteCount = byteCount
+        self.sha256 = sha256
+        self.colorProfile = colorProfile
+        self.evidence = evidence
+        self.status = status
+        self.derivedFrom = derivedFrom
+        self.distributed = distributed
+    }
+
+    public var isDistributed: Bool { distributed ?? (path != nil) }
+}
+
+/// A named rendition of a motif.
+public struct Variant: Codable, Hashable, Sendable {
+    public var name: String
+    public var files: [IllustrationFile]
+
+    public init(name: String, files: [IllustrationFile]) {
+        self.name = name
+        self.files = files
+    }
+
+    /// The bytes a document shows.
+    public var delivery: IllustrationFile? { files.first { $0.role == .delivery && $0.isDistributed } }
+    /// The master the delivery file was encoded from, if recorded.
+    public var original: IllustrationFile? {
+        guard let source = delivery?.derivedFrom else { return files.first { $0.role == .original } }
+        return files.first { $0.role == .original && $0.sha256 == source }
+    }
+}
+
+/// A motif with a stable ID across editions.
+public struct Motif: Codable, Hashable, Sendable {
+    public var id: String
+    /// Order inside the edition. It carries no calendar meaning.
+    public var ordinal: Int
+    /// Editorial description for a gallery, as recorded in the source.
+    public var description: String
+    /// The first variant is the default.
+    public var variants: [Variant]
+
+    public init(id: String, ordinal: Int, description: String, variants: [Variant]) {
+        self.id = id
+        self.ordinal = ordinal
+        self.description = description
+        self.variants = variants
+    }
+
+    /// The named variant, or the default for `nil`.
+    public func variant(_ name: String?) -> Variant? {
+        guard let name else { return variants.first }
+        return variants.first { $0.name == name }
+    }
+}
+
+/// An image for browsing an edition. It is never selectable.
+public struct EditionPreview: Codable, Hashable, Sendable {
+    public var role: String
+    public var selectable: Bool
+    /// The motifs the preview shows, in its reading order.
+    public var covers: [String]
+    /// `pixel-compare` when each tile was matched to its delivery file.
+    public var coversEvidence: String
+    /// The preview carries its own captions; do not show it as artwork.
+    public var embeddedText: Bool
+    public var file: IllustrationFile
+}
+
+/// One immutable, versioned set of motifs of a series.
+public struct Edition: Codable, Hashable, Sendable {
+    public static let format = "swift-illustrations.edition/1"
+
+    public var format: String
+    public var series: Series
+    /// Edition version, for example `1.0.0`. A document stores it as the revision it chose.
+    public var edition: String
+    public var status: ReleaseStatus
+    public var rights: Rights
+    public var provenance: Provenance
+    public var preview: EditionPreview?
+    public var motifs: [Motif]
+
+    public init(
+        series: Series, edition: String, status: ReleaseStatus, rights: Rights, provenance: Provenance,
+        preview: EditionPreview? = nil, motifs: [Motif]
+    ) {
+        format = Self.format
+        self.series = series
+        self.edition = edition
+        self.status = status
+        self.rights = rights
+        self.provenance = provenance
+        self.preview = preview
+        self.motifs = motifs
+    }
+
+    public var key: EditionKey { EditionKey(series: series.id, edition: edition) }
+
+    public func motif(_ id: String) -> Motif? { motifs.first { $0.id == id } }
+
+    /// Decodes and checks an edition manifest.
+    public static func decode(_ data: Data) throws -> Edition {
+        let edition: Edition
+        do {
+            edition = try JSONDecoder().decode(Edition.self, from: data)
+        } catch {
+            throw CatalogError.unreadable("\(error)")
+        }
+        try edition.validate()
+        return edition
+    }
+
+    /// Checks identity, paths, digests and the rights rule for admitted content.
+    public func validate() throws {
+        guard format == Self.format else { throw CatalogError.invalidFormat(format) }
+        guard !series.id.isEmpty, !edition.isEmpty else { throw CatalogError.invalid("empty series ID or edition") }
+        guard !motifs.isEmpty else { throw CatalogError.invalid("\(key): no motifs") }
+        var ids = Set<String>()
+        var ordinals = Set<Int>()
+        var paths = Set<String>()
+        for motif in motifs {
+            guard !motif.id.isEmpty else { throw CatalogError.invalid("\(key): empty motif ID") }
+            guard ids.insert(motif.id).inserted else { throw CatalogError.duplicateID(motif.id) }
+            guard ordinals.insert(motif.ordinal).inserted else {
+                throw CatalogError.invalid("\(motif.id): ordinal \(motif.ordinal) used twice")
+            }
+            guard !motif.variants.isEmpty else { throw CatalogError.invalid("\(motif.id): no variants") }
+            guard Set(motif.variants.map(\.name)).count == motif.variants.count else {
+                throw CatalogError.duplicateID("\(motif.id)#variant")
+            }
+            for variant in motif.variants {
+                let deliveries = variant.files.filter { $0.role == .delivery && $0.isDistributed }
+                guard deliveries.count == 1 else {
+                    throw CatalogError.invalid("\(motif.id)/\(variant.name): needs exactly one delivery file")
+                }
+                for file in variant.files {
+                    try Self.check(file, in: "\(motif.id)/\(variant.name)", status: status, paths: &paths)
+                }
+            }
+        }
+        if let preview {
+            guard !preview.selectable, preview.file.role == .preview else {
+                throw CatalogError.invalid("\(key): a preview is never selectable")
+            }
+            try Self.check(preview.file, in: "\(key) preview", status: status, paths: &paths)
+            for id in preview.covers where !ids.contains(id) {
+                throw CatalogError.invalid("\(key) preview covers unknown motif \(id)")
+            }
+        }
+        if status == .admitted && !rights.isApproved {
+            throw CatalogError.invalid("\(key): admitted without approved rights review")
+        }
+    }
+
+    private static func check(
+        _ file: IllustrationFile, in context: String, status: ReleaseStatus, paths: inout Set<String>
+    ) throws {
+        guard file.sha256.count == 64, file.sha256.allSatisfy({ $0.isHexDigit && !$0.isUppercase }) else {
+            throw CatalogError.invalid("\(context): SHA-256 must be 64 lowercase hex digits")
+        }
+        guard file.widthPx > 0, file.heightPx > 0, file.byteCount > 0 else {
+            throw CatalogError.invalid("\(context): size and byte count must be positive")
+        }
+        if file.status == .admitted && status != .admitted {
+            throw CatalogError.invalid("\(context): admitted file in a candidate edition")
+        }
+        guard file.isDistributed else { return }
+        guard let path = file.path, isSafeRelativePath(path) else {
+            throw CatalogError.invalid("\(context): unsafe path \(file.path ?? "nil")")
+        }
+        guard paths.insert(path).inserted else { throw CatalogError.duplicateID(path) }
+    }
+}
+
+/// Series ID plus edition version: what a document pins.
+public struct EditionKey: Codable, Hashable, Sendable, CustomStringConvertible {
+    public var series: String
+    public var edition: String
+
+    public init(series: String, edition: String) {
+        self.series = series
+        self.edition = edition
+    }
+
+    public var description: String { "\(series)@\(edition)" }
+}
+
+public enum CatalogError: Error, Equatable, Sendable {
+    case unreadable(String)
+    case invalidFormat(String)
+    case invalid(String)
+    /// An ID used twice: a motif inside an edition, an edition inside a library, a motif
+    /// claimed by two series, or a file path.
+    case duplicateID(String)
+}
+
+func isSafeRelativePath(_ path: String) -> Bool {
+    guard !path.isEmpty, !path.hasPrefix("/"), !path.contains("\\") else { return false }
+    return !path.split(separator: "/", omittingEmptySubsequences: false).contains {
+        $0.isEmpty || $0 == "." || $0 == ".."
+    }
+}
