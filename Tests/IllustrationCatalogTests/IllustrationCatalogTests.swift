@@ -62,7 +62,8 @@ import Testing
 }
 
 @Test func theDocumentMediaProjectionHidesCandidatesByDefault() throws {
-    let edition = try IllustrationLibrary.bundled().editions[0]
+    let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition: "1.0.0")
+    let edition = try #require(try IllustrationLibrary.bundled().edition(key))
     struct Probe: Decodable {
         struct Item: Decodable { var id: String }
         var format: String
@@ -271,4 +272,28 @@ struct Document: Codable, Equatable {
     media.register(DirectoryMedia(fixture.edition.key, directory: fixture.directory))
     let restored = library.resolve(reference, media: media)
     #expect(restored.availability == .available && restored.reference == reference)
+}
+
+@Test func aThirdPartyNoticeMustBeInstalledWithTheFiles() throws {
+    let fixture = try makeFixture()
+    var edition = fixture.edition
+    edition.rights.notices = ["LICENSE-fixture.txt"]
+    let media = DirectoryMedia(edition.key, directory: fixture.directory)
+    #expect(edition.check(media).problems == ["LICENSE-fixture.txt": .missing])
+    try Data("fixture notice\n".utf8).write(to: fixture.directory.appendingPathComponent("LICENSE-fixture.txt"))
+    #expect(edition.check(media).isComplete)
+}
+
+@Test func theBundledCatalogHoldsAllSixteenSeasonalHeaderEditions() throws {
+    let library = try IllustrationLibrary.bundled()
+    #expect(library.editions.count == 16 && library.series.count == 16)
+    let motifs = library.editions.flatMap(\.motifs)
+    #expect(motifs.count == 192 && Set(motifs.map(\.id)).count == 192)
+    #expect(library.editions.allSatisfy { $0.status == .candidate && $0.rights.review == "pending" })
+    #expect(library.editions.allSatisfy { library.motifs(in: $0.key).isEmpty })
+    let withNotices = library.editions.filter { $0.rights.notices != nil }.map(\.series.id)
+    #expect(withNotices == ["art.seasonal-header.zodiac-celestial-figures", "art.seasonal-header.zodiac-starlight"])
+    let fuji = try #require(library.editions.first { $0.series.id == "art.seasonal-header.twelve-faces-of-fuji" })
+    #expect(fuji.previews.map(\.role) == ["contact-sheet", "title-specimen", "title-specimen-ja"])
+    #expect(library.editions.allSatisfy { $0.previews.allSatisfy { $0.coversEvidence == "pixel-compare" } })
 }

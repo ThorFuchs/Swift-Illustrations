@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.japanese-seasons",
+    "role": "seasonal.header",
+    "name": "Japanese Seasons"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, April style anchor; generated 2026-12-17"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, April style anchor",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/japanese-seasons/v1",
+      "catalogSHA256": "8381332c5574436690a590d8f05f3ed1c19abaa41f5f41a584381553bb18a875",
+      "qualificationSHA256": "952c9fd9e09e6a99051070c10d2d0482ae30f956f4c252693f444404274119a6",
+      "promptRecord": "Assets/SeasonalHeaders/japanese-seasons/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.japanese-seasons.01",
+        "art.seasonal-header.japanese-seasons.02",
+        "art.seasonal-header.japanese-seasons.03",
+        "art.seasonal-header.japanese-seasons.04",
+        "art.seasonal-header.japanese-seasons.05",
+        "art.seasonal-header.japanese-seasons.06",
+        "art.seasonal-header.japanese-seasons.07",
+        "art.seasonal-header.japanese-seasons.08",
+        "art.seasonal-header.japanese-seasons.09",
+        "art.seasonal-header.japanese-seasons.10",
+        "art.seasonal-header.japanese-seasons.11",
+        "art.seasonal-header.japanese-seasons.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 499645,
+        "sha256": "9f055237fef58df9a7a2a4b6ef7a2910cf9978558d9e87b87bf0b7c2dd7ba268",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.japanese-seasons.01",
+        "art.seasonal-header.japanese-seasons.02",
+        "art.seasonal-header.japanese-seasons.03",
+        "art.seasonal-header.japanese-seasons.04",
+        "art.seasonal-header.japanese-seasons.05",
+        "art.seasonal-header.japanese-seasons.06",
+        "art.seasonal-header.japanese-seasons.07",
+        "art.seasonal-header.japanese-seasons.08",
+        "art.seasonal-header.japanese-seasons.09",
+        "art.seasonal-header.japanese-seasons.10",
+        "art.seasonal-header.japanese-seasons.11",
+        "art.seasonal-header.japanese-seasons.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 523125,
+        "sha256": "8570e23ddc39626701fe9ab0a89f3c645f78ecd6c1ff1990e6f2d0d410ecf6db",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.japanese-seasons.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Winter pine",
+        "de": "Winterkiefern"
+      },
+      "description": "Snow-laden Japanese pines and distant snowy foothills in brush-painted winter mist.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.25,
+                  "width": 0.28,
+                  "height": 0.5
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.627
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 359077,
+              "sha256": "da8490573ca7f5f0755cdbca18a97d43314992a438513ccfde93b49341cdd32b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "cd058d58759e77073780509670e976c6cde8f1a8c6fd241af12950c14eb2e769"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2257760,
+              "sha256": "cd058d58759e77073780509670e976c6cde8f1a8c6fd241af12950c14eb2e769",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Plum blossoms",
+        "de": "Pflaumenblüte"
+      },
+      "description": "Crimson and pink plum blossoms on sparse ink-painted branches.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.635
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 394829,
+              "sha256": "3d69a4f2eec670855d4f730d771256f27dbe95f50e1d39bce7861bb3d1b67f77",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "6a2f3910c047fd1c1aea83af5c97640528b70bb7a07001ad124d040a9a6b1966"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2255386,
+              "sha256": "6a2f3910c047fd1c1aea83af5c97640528b70bb7a07001ad124d040a9a6b1966",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Spring mists",
+        "de": "Frühlingsnebel"
+      },
+      "description": "Young weeping willow, pale hills and spring mist above quiet water.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.835
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 342297,
+              "sha256": "6b4360dede57d27de8060f14396c39d6026f81dab5b5ed918cffc909d263edbf",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "0171e320590ed4acb4e3e353e49551213d8dcb88d233843a09a2e95537d53341"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2123035,
+              "sha256": "0171e320590ed4acb4e3e353e49551213d8dcb88d233843a09a2e95537d53341",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Cherry blossom",
+        "de": "Kirschblüte"
+      },
+      "description": "Cherry blossoms and misty ink-wash hills by still water.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.3,
+                  "width": 0.32,
+                  "height": 0.4
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.334
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 387257,
+              "sha256": "b5f07b022a95434a544ac00b0d53fada78c57055554217f8ada35dd5557d62ca",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "4ad87df80600dcaab8b20ad1903e36fb62735890b39bf8a22dcc85067dc34eee"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2289735,
+              "sha256": "4ad87df80600dcaab8b20ad1903e36fb62735890b39bf8a22dcc85067dc34eee",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Iris waters",
+        "de": "Iris am Wasser"
+      },
+      "description": "Purple iris flowers at the edges of a peaceful waterside garden.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.906
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 358851,
+              "sha256": "80421ab88a66404e0b3cdb845f1df44af4f023da0e7db44c2177ad39539db9e2",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "5dd21f561548ed6d0678a40fa154b59a35c83bdc4ed93aa0836e893d56d0b2a3"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2186083,
+              "sha256": "5dd21f561548ed6d0678a40fa154b59a35c83bdc4ed93aa0836e893d56d0b2a3",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Hydrangea rain",
+        "de": "Hortensienregen"
+      },
+      "description": "Blue-violet hydrangeas beneath soft rain, reeds and distant hills",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.974
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 348919,
+              "sha256": "5b70a01e05b34a038a16690ddc588687519976ab682f0e55822a14118b13d238",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "afd53fe6d9241d806c18a4473984cb67d5117f03f92c6414fafd0c8c39907a49"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2161602,
+              "sha256": "afd53fe6d9241d806c18a4473984cb67d5117f03f92c6414fafd0c8c39907a49",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Bamboo breeze",
+        "de": "Bambus im Sommerwind"
+      },
+      "description": "Bamboo leaves and stalks frame a bright summer breeze.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 6.898
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 411657,
+              "sha256": "29220e2b2ee177d32de5847bd2d2e363bad46ac394e724a3d00845dcc8f29219",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c6b6ec86069bb7b5eaf7b2d7bb6ade685b14cb01b73a07322dfde9e25695f17c"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2244891,
+              "sha256": "c6b6ec86069bb7b5eaf7b2d7bb6ade685b14cb01b73a07322dfde9e25695f17c",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Lotus pond",
+        "de": "Lotusteich"
+      },
+      "description": "Pink lotus flowers and round leaves along still summer water.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.54
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 368639,
+              "sha256": "264cd77e280f10c956d56663a8158b032aa3851aa3dd224b2f1deb2e2ea6d4bb",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c1c15da00a765f5fce9f788cea1d9e0958382328ce6d734d6d3be4f75a168a85"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2207401,
+              "sha256": "c1c15da00a765f5fce9f788cea1d9e0958382328ce6d734d6d3be4f75a168a85",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Autumn grasses",
+        "de": "Herbstgräser"
+      },
+      "description": "Susuki grass and a pale moon in a serene early-autumn scene.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.317
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 365209,
+              "sha256": "0253050b60c02254e7ad6987af14e0388041b93e68c861bfe363104e9f26b44f",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "1a44d297d9c870e9aaaef5744c88980d55dabe93879a812f89177fac57b0a31d"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2149732,
+              "sha256": "1a44d297d9c870e9aaaef5744c88980d55dabe93879a812f89177fac57b0a31d",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Crimson maples",
+        "de": "Rote Ahornblätter"
+      },
+      "description": "Vermilion maple foliage above a misty mountain stream.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.26,
+                  "width": 0.32,
+                  "height": 0.48
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 11.485
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 438290,
+              "sha256": "5e45b86cdba9d2078051c01a37aa4b045fa4d810a757499a1d710a59ebd3b1c1",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "de7b684cc7df65c13e06709f91adf13f34dd0dc36664cf720e171ee847a54dd5"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2224607,
+              "sha256": "de7b684cc7df65c13e06709f91adf13f34dd0dc36664cf720e171ee847a54dd5",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Golden ginkgo",
+        "de": "Goldener Ginkgo"
+      },
+      "description": "Ginkgo leaves amid soft late-autumn fog.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.872
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 359241,
+              "sha256": "b1288b6dc9d13eb825e190d2782138e7599926472226043d99a6493d907cf50b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "1c1b7219cad68f54d0da55f14bc37481f171f1845350f2bea498b0b08b7a9327"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2106922,
+              "sha256": "1c1b7219cad68f54d0da55f14bc37481f171f1845350f2bea498b0b08b7a9327",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Silent snow",
+        "de": "Stiller Schnee"
+      },
+      "description": "Bare branches and distant snowy mountains in an ink-wash winter scene.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.408
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 322384,
+              "sha256": "0bf506228164ba9a8c9ff354ed1ec5a41447ce254c2f3a35238883960233702c",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "1a6f3ee89a710cb83a187ae85f46d2ac5afd439afaabe3a55f62d3e6788768bd"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2151563,
+              "sha256": "1a6f3ee89a710cb83a187ae85f46d2ac5afd439afaabe3a55f62d3e6788768bd",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

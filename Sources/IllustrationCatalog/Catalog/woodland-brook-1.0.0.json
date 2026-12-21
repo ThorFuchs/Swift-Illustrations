@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.woodland-brook",
+    "role": "seasonal.header",
+    "name": "Woodland Brook"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, January fixed-scene anchor; generated 2026-12-17"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January fixed-scene anchor",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/woodland-brook/v1",
+      "catalogSHA256": "e5999efe836fb4dd1cc1cb4949288ae90af1a08440dce545a86189d3e11b246b",
+      "qualificationSHA256": "516e3fe6bd60bbdf8489eb85b7d9fa751025b85ce8d24f136a15dc4055730f8b",
+      "promptRecord": "Assets/SeasonalHeaders/woodland-brook/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.woodland-brook.01",
+        "art.seasonal-header.woodland-brook.02",
+        "art.seasonal-header.woodland-brook.03",
+        "art.seasonal-header.woodland-brook.04",
+        "art.seasonal-header.woodland-brook.05",
+        "art.seasonal-header.woodland-brook.06",
+        "art.seasonal-header.woodland-brook.07",
+        "art.seasonal-header.woodland-brook.08",
+        "art.seasonal-header.woodland-brook.09",
+        "art.seasonal-header.woodland-brook.10",
+        "art.seasonal-header.woodland-brook.11",
+        "art.seasonal-header.woodland-brook.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 1032233,
+        "sha256": "28b0d189f1d099003bb9f36959b1462f6b952a1c366c592cbe48f8dd4e183a09",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.woodland-brook.01",
+        "art.seasonal-header.woodland-brook.02",
+        "art.seasonal-header.woodland-brook.03",
+        "art.seasonal-header.woodland-brook.04",
+        "art.seasonal-header.woodland-brook.05",
+        "art.seasonal-header.woodland-brook.06",
+        "art.seasonal-header.woodland-brook.07",
+        "art.seasonal-header.woodland-brook.08",
+        "art.seasonal-header.woodland-brook.09",
+        "art.seasonal-header.woodland-brook.10",
+        "art.seasonal-header.woodland-brook.11",
+        "art.seasonal-header.woodland-brook.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 1053311,
+        "sha256": "a4ccbd5ea92186d5a452f130ab48f0fdbb05b75f0d66e0bb7e2f0c5c5f5e6abe",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.woodland-brook.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Frozen Banks",
+        "de": "Gefrorene Ufer"
+      },
+      "description": "A little woodland brook winds around familiar rocks beneath frosted trees, with ice at the banks.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.602
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 606675,
+              "sha256": "5a30ebd36c807ebb8a7be3dd47706666ae9f86c6ad1f18e3f074427140838e19",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b4c61917969c644dfe5c7fbaff6c9e17b87e3f1fae859034fc13760964eac2ce"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2943173,
+              "sha256": "b4c61917969c644dfe5c7fbaff6c9e17b87e3f1fae859034fc13760964eac2ce",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Ice and Thaw",
+        "de": "Eis und Tauwetter"
+      },
+      "description": "A translucent sheet of ice covers the quiet shallows; open water appears amid the thawing banks.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.406
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 570863,
+              "sha256": "8e15951cf6ec47870576c64dab67e7bfb00015842d94fdb23e7cdedb37f64d6b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e3a6cf0a5975a6859a2beb1ea1a957aa347f98fbfca53ddbdc0e2688c863f39e"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2840192,
+              "sha256": "e3a6cf0a5975a6859a2beb1ea1a957aa347f98fbfca53ddbdc0e2688c863f39e",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Snowmelt",
+        "de": "Schneeschmelze"
+      },
+      "description": "Snowmelt feeds the little brook as the moss and wet woodland emerge.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.318
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 701791,
+              "sha256": "e2721494a421b3a830950b0ce155f5810208f797d79fadced7c44281e2261ab8",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "a212db33127e87ecd251b9d847c106eed7f15cb5e3b8ac0f7293f711c04d75d6"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3089934,
+              "sha256": "a212db33127e87ecd251b9d847c106eed7f15cb5e3b8ac0f7293f711c04d75d6",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Spring Run",
+        "de": "Frühlingsbach"
+      },
+      "description": "Primroses, new buds and young foliage frame the clear spring stream.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.725
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 684701,
+              "sha256": "18a7f5386432415731c0fd6e2e6648048ca00b623f62e891294ee409b6c03bbc",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "d03757d0e7247dcaf422e74698df94a35e817028b9bf9ab253304dd077a93328"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3021933,
+              "sha256": "d03757d0e7247dcaf422e74698df94a35e817028b9bf9ab253304dd077a93328",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Green Banks",
+        "de": "Grüne Ufer"
+      },
+      "description": "Bright new foliage and young ferns grow along the familiar winding brook.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.581
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 759481,
+              "sha256": "296a58aee25fed0ded3579936ff1b14ad30445f1220dd7fbfabb7f3979216c94",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "afae89a8ba79d685573182e8f6ba47d73e13e2dbb3a88fc038c0868ce10a27c9"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3219097,
+              "sha256": "afae89a8ba79d685573182e8f6ba47d73e13e2dbb3a88fc038c0868ce10a27c9",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Fern Shade",
+        "de": "Farnschatten"
+      },
+      "description": "Mature ferns and summer foliage shelter the woodland brook.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 6.186
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 721406,
+              "sha256": "5e830b4c4c5ffa8e776c52a61b5d540a03973083fbc321566f0c799fe500770a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "216d27a7812af4c79d5f520f56ccfcce8e951aaf415d1db664307f06089cccfd"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3176361,
+              "sha256": "216d27a7812af4c79d5f520f56ccfcce8e951aaf415d1db664307f06089cccfd",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Summer Shallows",
+        "de": "Sommerseichte"
+      },
+      "description": "Sun-dappled shallows reveal small pebbles beneath the clear water.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.708
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 823163,
+              "sha256": "a09884add55d4e05a0af81b0c091d6a4650c29feb63bbcb25b818bbec3ff498b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "5c14581af554990d00cd5ff9d0a8487c6681e70f2b004ed5567a3fedd44dc4f5"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3311989,
+              "sha256": "5c14581af554990d00cd5ff9d0a8487c6681e70f2b004ed5567a3fedd44dc4f5",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Late Summer",
+        "de": "Spätsommer"
+      },
+      "description": "Warm late-summer light bathes the familiar banks of the brook.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.062
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 704913,
+              "sha256": "0077ef5fcec5dc9d72d7d4276acef3ce8cee77091cc67a8c9421a6659756d9b3",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "ecdb97599744bcaefb4a0e0471b8bfbcfbf44a484bd6457df86e6b9472de8c55"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3122757,
+              "sha256": "ecdb97599744bcaefb4a0e0471b8bfbcfbf44a484bd6457df86e6b9472de8c55",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Early Amber",
+        "de": "Erstes Gold"
+      },
+      "description": "The first golden leaves appear among the green of the woodland.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.637
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 690716,
+              "sha256": "a32a335ee26da0d3316840d3dfb2c1c7a9640b122e3fdd3d6ceca1d8131cc50e",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "50e2fa75476fb99784b163ec215b3e4028d810c44de0b8fe0e0d629328b25cad"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3022811,
+              "sha256": "50e2fa75476fb99784b163ec215b3e4028d810c44de0b8fe0e0d629328b25cad",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Golden Reflections",
+        "de": "Goldene Spiegelungen"
+      },
+      "description": "Golden-orange foliage and rusty leaves are reflected in the clear brook.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.166
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 871804,
+              "sha256": "17327730827b464e05566a4e86a2be33c60d61da83c4711d7408cd4475f5966f",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "16a15bfaf45b997279b8bca00bae4fc5cf49a67b91ed72173351db08f86c56de"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3301892,
+              "sha256": "16a15bfaf45b997279b8bca00bae4fc5cf49a67b91ed72173351db08f86c56de",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Misty Stream",
+        "de": "Nebelbach"
+      },
+      "description": "A misty woodland with almost bare branches and damp fallen leaves beside the water.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.235
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 650996,
+              "sha256": "103790f1a7d1ea6217140f7314e9b934981fc96f0580634cbb1e26e3e738dc64",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "88293c4ee51f26bcf542064d5aa883c413ac5317086e192ceb049670c98a9106"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 3049498,
+              "sha256": "88293c4ee51f26bcf542064d5aa883c413ac5317086e192ceb049670c98a9106",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.woodland-brook.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Winter Stillness",
+        "de": "Winterruhe"
+      },
+      "description": "New snow and crystalline ice edge the forest stream in soft winter light.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.36,
+                  "y": 0.2,
+                  "width": 0.28,
+                  "height": 0.34
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.078
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 516577,
+              "sha256": "ad7782fe0a959d3d9dc6e42ea2e8e17294034ff07c65dc7168ba2c2e2132e96c",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "80124cb6b6905baf394b42f0d4d8b26c16fc914740e99cee736eeca8c81f0b62"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2591487,
+              "sha256": "80124cb6b6905baf394b42f0d4d8b26c16fc914740e99cee736eeca8c81f0b62",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

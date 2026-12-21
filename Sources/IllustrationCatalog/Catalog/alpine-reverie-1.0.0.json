@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.alpine-reverie",
+    "role": "seasonal.header",
+    "name": "Alpine Reverie"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, July style anchor; generated 2026-12-17"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, July style anchor",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/alpine-reverie/v1",
+      "catalogSHA256": "787728533939e6cdb1ad3439f23daa9e17c6145c179e13bde065836419d32d7a",
+      "qualificationSHA256": "18279a2e686f3930e3fc8591d5756e1cc0db4f57ac07a951735ff00136d600e8",
+      "promptRecord": "Assets/SeasonalHeaders/alpine-reverie/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.alpine-reverie.01",
+        "art.seasonal-header.alpine-reverie.02",
+        "art.seasonal-header.alpine-reverie.03",
+        "art.seasonal-header.alpine-reverie.04",
+        "art.seasonal-header.alpine-reverie.05",
+        "art.seasonal-header.alpine-reverie.06",
+        "art.seasonal-header.alpine-reverie.07",
+        "art.seasonal-header.alpine-reverie.08",
+        "art.seasonal-header.alpine-reverie.09",
+        "art.seasonal-header.alpine-reverie.10",
+        "art.seasonal-header.alpine-reverie.11",
+        "art.seasonal-header.alpine-reverie.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 867735,
+        "sha256": "feefb825d31416d4ff6d2c50f5697d230a89e249b408743588c7253f1dd0c8e9",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.alpine-reverie.01",
+        "art.seasonal-header.alpine-reverie.02",
+        "art.seasonal-header.alpine-reverie.03",
+        "art.seasonal-header.alpine-reverie.04",
+        "art.seasonal-header.alpine-reverie.05",
+        "art.seasonal-header.alpine-reverie.06",
+        "art.seasonal-header.alpine-reverie.07",
+        "art.seasonal-header.alpine-reverie.08",
+        "art.seasonal-header.alpine-reverie.09",
+        "art.seasonal-header.alpine-reverie.10",
+        "art.seasonal-header.alpine-reverie.11",
+        "art.seasonal-header.alpine-reverie.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 890125,
+        "sha256": "8bf3092c3ce2eb232c689fb7cb139ce2e5add4313b97b6ea9d6fb3c01f401481",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.alpine-reverie.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Snowbound valleys",
+        "de": "Tiefverschneite Täler"
+      },
+      "description": "Deep snow, high Alpine peaks and frosted evergreen trees.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.98
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 486672,
+              "sha256": "271990a51874368a1ff346771748c9f829b062da348426dea6cbe28228477a23",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "97b9a2beb7c21af80352a6bbee312805e99257704850a06c432a31439af65406"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2452089,
+              "sha256": "97b9a2beb7c21af80352a6bbee312805e99257704850a06c432a31439af65406",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Crystal frost",
+        "de": "Kristalliner Frost"
+      },
+      "description": "Ice-coated conifers and a crystalline frozen mountain lake.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.317
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 573326,
+              "sha256": "1d16aa115e9e93ae97a609eff6a0540ae223e6304fae0cf0e7b64f55fab4747b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "80e8f2eb2632804c3699a7081959eeef4662fd3adb04cb465f2ec460de714520"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2762602,
+              "sha256": "80e8f2eb2632804c3699a7081959eeef4662fd3adb04cb465f2ec460de714520",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Thawing slopes",
+        "de": "Schneeschmelze"
+      },
+      "description": "Snowmelt, crocuses and gentle early spring Alpine slopes.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.609
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 556898,
+              "sha256": "fe0dd08569166cbcdc1371e080c1a7d08c0f52c4c3c3fa84be96cd101299fb28",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c7027fab753a4f0e5e71e0a2d262be10d47eb02e86f597e28b6a656dd38b4485"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2645164,
+              "sha256": "c7027fab753a4f0e5e71e0a2d262be10d47eb02e86f597e28b6a656dd38b4485",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Mountain streams",
+        "de": "Bergbach im Frühling"
+      },
+      "description": "An early spring stream among fresh green Alpine slopes.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.26,
+                  "width": 0.32,
+                  "height": 0.48
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.786
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 680589,
+              "sha256": "b9180681ab407e8f434b757afb09a25125b74265c7e39fbaea77814c11961182",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "3bf098ba2775110fc82947693ba946de0e4a7b312a4c3338667442a275bdfc1c"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2915789,
+              "sha256": "3bf098ba2775110fc82947693ba946de0e4a7b312a4c3338667442a275bdfc1c",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Meadow awakening",
+        "de": "Erwachende Bergwiesen"
+      },
+      "description": "A flowering lower Alpine meadow beneath lingering snowy mountains.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.859
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 596973,
+              "sha256": "1da9b1b195a1163d939005af7e917d62b224d21b7c1eecbca00d28e507f3824f",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "cc2a35a13cc24ea76d4c6bc70a7145641d6c3a8907decd124e2b999c326c7473"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2718748,
+              "sha256": "cc2a35a13cc24ea76d4c6bc70a7145641d6c3a8907decd124e2b999c326c7473",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Turquoise tarn",
+        "de": "Türkisblauer Bergsee"
+      },
+      "description": "A turquoise Alpine lake bordered by flowering alpine roses.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 5.791
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 587960,
+              "sha256": "40eb5831379d3f3b30f2521e8812a888ab62c45fc5b2158d4e58e935301d501f",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "7d6df0b296dbb0bcc9033aee8d3bcb5d6fd5f9a83c6d54fd7065539e9836f4a2"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2723513,
+              "sha256": "7d6df0b296dbb0bcc9033aee8d3bcb5d6fd5f9a83c6d54fd7065539e9836f4a2",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Wildflower heights",
+        "de": "Alpine Blütenwiesen"
+      },
+      "description": "Alpine roses, gentian-blue blossoms and edelweiss-like flowers under rugged peaks.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.807
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 595738,
+              "sha256": "956b26896a5ae31c45088c0ad63811035d7f651ac92ae92f5119629dd81eb2c2",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "34ca44d4b031e809858fc9fa78a7e90e4d131e16e0c0cc3a47a0eced10c4195e"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2791798,
+              "sha256": "34ca44d4b031e809858fc9fa78a7e90e4d131e16e0c0cc3a47a0eced10c4195e",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Golden heights",
+        "de": "Goldene Hochwiesen"
+      },
+      "description": "Sun-warmed alpine tussock grasses above a distant valley.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.26,
+                  "width": 0.32,
+                  "height": 0.48
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.543
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 578847,
+              "sha256": "d12886e527e65de90975cd473131ab2faa1627737a0b990f8ef0231363ecefd2",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e7b01f1bdd0b934c36a8bc55047bfc659c2a37ecad752af3b18f5014eb8f31ec"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2693196,
+              "sha256": "e7b01f1bdd0b934c36a8bc55047bfc659c2a37ecad752af3b18f5014eb8f31ec",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Larch light",
+        "de": "Lärchenlicht"
+      },
+      "description": "Early golden larches under clear high mountain light.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.301
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 645627,
+              "sha256": "526ea1743524c7417bb182edf96de4e51cff58e82e68f55e24f1f65a43a5ffc9",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "bd727ddae1fa3904a68f25964879e10468b9cb4f526ac4b69dad314ddd033f8a"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2797868,
+              "sha256": "bd727ddae1fa3904a68f25964879e10468b9cb4f526ac4b69dad314ddd033f8a",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Amber mountains",
+        "de": "Bernsteinfarbene Berge"
+      },
+      "description": "Golden-orange larches and copper foliage beneath rugged cliffs.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.3,
+                  "width": 0.32,
+                  "height": 0.4
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.154
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 693077,
+              "sha256": "28d75995eb65c3fa0a6a739acb4fe602519dacabc98415695181f5c70d6d11b8",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "4022d24ec3b92c3972d48221715ef28ad12020a0b105fb622d31bd31ff20962b"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2930437,
+              "sha256": "4022d24ec3b92c3972d48221715ef28ad12020a0b105fb622d31bd31ff20962b",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "First snowfall",
+        "de": "Erster Schnee"
+      },
+      "description": "Fine early snowfall and muted late-autumn Alpine slopes.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.152
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 480500,
+              "sha256": "3877f828c79e362ac7ce48298c8b4054255f48b7d1a5cbb3a64e018b63b723e4",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "d8313275fac6a3a2f095a960183b86784a12dce63128f0944536330df7e9dca6"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2619099,
+              "sha256": "d8313275fac6a3a2f095a960183b86784a12dce63128f0944536330df7e9dca6",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Winter alpenglow",
+        "de": "Winterliches Alpenglühen"
+      },
+      "description": "Pastel alpenglow on snow-clad peaks and a quiet winter landscape.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 6.369
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 540535,
+              "sha256": "10d40acaec369a8916c9177e2ac7705df356876a317aa4d96ccbfc4e8cb28761",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "8d93c9ecf029ba62fcd53b219cd14d99d6ae0e34459e545f1c2a57a99523898c"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2582994,
+              "sha256": "8d93c9ecf029ba62fcd53b219cd14d99d6ae0e34459e545f1c2a57a99523898c",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

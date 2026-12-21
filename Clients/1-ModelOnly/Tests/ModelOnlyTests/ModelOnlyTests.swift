@@ -7,7 +7,7 @@ let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition
 
 @Test func theCatalogIsBrowsableWithoutMedia() throws {
     let library = try IllustrationLibrary.bundled()
-    #expect(library.series.map(\.id) == [key.series])
+    #expect(library.series.count == 16 && library.series.map(\.id).contains(key.series))
     #expect(ModelOnly.rows(library, key, policy: .admittedOnly).isEmpty, "a candidate is not offered by default")
     let rows = ModelOnly.rows(library, key, policy: .includingCandidates)
     #expect(rows.count == 12)
@@ -35,6 +35,8 @@ let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition
             series: key.series, edition: "2.0.0", motif: "art.seasonal-header.botanical-watercolor.12"),
         IllustrationReference(
             series: "art.seasonal-header.nordic-light", edition: "1.0.0", motif: "art.seasonal-header.nordic-light.01"),
+        IllustrationReference(
+            series: "art.seasonal-header.retired", edition: "1.0.0", motif: "art.seasonal-header.retired.01"),
     ]
     let encoder = JSONEncoder()
     encoder.outputFormatting = .sortedKeys
@@ -44,5 +46,5 @@ let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition
     let savedAgain = try encoder.encode(reopened)
     #expect(savedAgain == saved)
     let states = reopened.map { library.resolve($0, policy: .includingCandidates).availability }
-    #expect(states == [.mediaNotInstalled, .editionMissing, .seriesMissing])
+    #expect(states == [.mediaNotInstalled, .editionMissing, .mediaNotInstalled, .seriesMissing])
 }

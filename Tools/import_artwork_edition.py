@@ -67,9 +67,10 @@ def git_commit(source: pathlib.Path, commit: str) -> str:
     return subprocess.check_output(["git", "-C", str(source), "rev-parse", commit], text=True).strip()
 
 
-def pinned_bytes(source: pathlib.Path, commit: str, path: str) -> bytes:
+def pinned_bytes(source: pathlib.Path, commit: str, path: str, quiet: bool = False) -> bytes:
     """The file as recorded at the pinned commit, not the working tree."""
-    return subprocess.check_output(["git", "-C", str(source), "show", f"{commit}:{path}"])
+    return subprocess.check_output(["git", "-C", str(source), "show", f"{commit}:{path}"],
+                                   stderr=subprocess.DEVNULL if quiet else None)
 
 
 def delivery_file(data: bytes, entry: dict, path: str) -> dict:
@@ -166,8 +167,10 @@ def report(edition: dict) -> str:
         "- Rights and provenance review by the repository maintainer (source: `" + edition["rights"]["note"].split("(source: ")[-1].rstrip(").") + "`).",
         "- Originals are recorded by digest only; their bytes are not available to re-verify.",
         "- Contrast figures are the source's pixel receipts, not a layout or accessibility admission in a host.",
-        "",
     ]
+    for notice in edition["rights"].get("notices", []):
+        lines.append(f"- Third-party notice `{notice}` ships in the media folder and must travel with every copy of the files.")
+    lines.append("")
     return "\n".join(lines)
 
 
@@ -291,7 +294,7 @@ def main() -> int:
              ("japanese-title-preview.jpg", "title-specimen-ja")]
     for name, role in kinds:
         try:
-            preview_bytes = pinned_bytes(args.source, commit, f"{base}/{name}")
+            preview_bytes = pinned_bytes(args.source, commit, f"{base}/{name}", quiet=True)
         except subprocess.CalledProcessError:
             continue
         width, height, icc = jpeg_header(preview_bytes)

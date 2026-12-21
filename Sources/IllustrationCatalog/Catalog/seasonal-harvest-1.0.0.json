@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.seasonal-harvest",
+    "role": "seasonal.header",
+    "name": "Seasonal Harvest"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, January botanical still-life style anchor; generated 2026-12-17"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January botanical still-life style anchor",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/seasonal-harvest/v1",
+      "catalogSHA256": "35193d01cf823f316053c1eebb2eb8e7e06113361eadbd747c7070c081816832",
+      "qualificationSHA256": "b6fc9e9f6afb9a7ba3053165de2c0d50f9fda6bba2a8ab886ea78b533f8e4e21",
+      "promptRecord": "Assets/SeasonalHeaders/seasonal-harvest/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.seasonal-harvest.01",
+        "art.seasonal-header.seasonal-harvest.02",
+        "art.seasonal-header.seasonal-harvest.03",
+        "art.seasonal-header.seasonal-harvest.04",
+        "art.seasonal-header.seasonal-harvest.05",
+        "art.seasonal-header.seasonal-harvest.06",
+        "art.seasonal-header.seasonal-harvest.07",
+        "art.seasonal-header.seasonal-harvest.08",
+        "art.seasonal-header.seasonal-harvest.09",
+        "art.seasonal-header.seasonal-harvest.10",
+        "art.seasonal-header.seasonal-harvest.11",
+        "art.seasonal-header.seasonal-harvest.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 721875,
+        "sha256": "d8eea657b4fa5f189f3706ca233f2b91fc4920de4550a6f63f58f6b5691eba69",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.seasonal-harvest.01",
+        "art.seasonal-header.seasonal-harvest.02",
+        "art.seasonal-header.seasonal-harvest.03",
+        "art.seasonal-header.seasonal-harvest.04",
+        "art.seasonal-header.seasonal-harvest.05",
+        "art.seasonal-header.seasonal-harvest.06",
+        "art.seasonal-header.seasonal-harvest.07",
+        "art.seasonal-header.seasonal-harvest.08",
+        "art.seasonal-header.seasonal-harvest.09",
+        "art.seasonal-header.seasonal-harvest.10",
+        "art.seasonal-header.seasonal-harvest.11",
+        "art.seasonal-header.seasonal-harvest.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 744108,
+        "sha256": "192c64b7d940802f6b1b33dc668d27c93eaf94a1b184e6a22d6f220dda74fb5c",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.seasonal-harvest.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Blood Orange",
+        "de": "Blutorange"
+      },
+      "description": "Botanical watercolor of whole blood oranges, a ruby-red cut half and fresh citrus leaves on a soft apricot-coral wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.312
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 571965,
+              "sha256": "e8a2e59ac354f1c78ddda9e9c5aae9c5fdb2d0e5398a705bbc3fc2a3e905e793",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "031adaf8b2960646ea02acbc412ed739760496c3c40f9cb953d63cce83a1c3fc"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2621748,
+              "sha256": "031adaf8b2960646ea02acbc412ed739760496c3c40f9cb953d63cce83a1c3fc",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Pear",
+        "de": "Birne"
+      },
+      "description": "Pears with pale green skins and a delicately cut half on a sage-green ivory wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.898
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 446902,
+              "sha256": "0d3a49295185be9d7246f104b5fce4ae87a274137d67d810a3921c15ff2159d7",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "660100fe8d8be64dfb114f7bf4d74f79bcaa157417550f67edf96860de8d7ab6"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2413586,
+              "sha256": "660100fe8d8be64dfb114f7bf4d74f79bcaa157417550f67edf96860de8d7ab6",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Lemon",
+        "de": "Zitrone"
+      },
+      "description": "Whole lemons and one luminous sliced lemon with green sprigs on a butter-yellow paper wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.683
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 503826,
+              "sha256": "8f89015126758d3dcf65fcf5b0a0fea66b721207e6660781dc05fac4c0fb04dc",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c975246ff9b8903bd7abae4125d5468dc62ecd1b4a35e5f29b5064d14728f565"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2347758,
+              "sha256": "c975246ff9b8903bd7abae4125d5468dc62ecd1b4a35e5f29b5064d14728f565",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Rhubarb",
+        "de": "Rhabarber"
+      },
+      "description": "Rhubarb stalks with rose-red and green tones on a soft pink-and-sage watercolor wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.306
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 514027,
+              "sha256": "a8623e87dca6139a0a94c721a33dd3b7e69ba67e30276c442a2f547a979ee34b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "3fd36fb022d275f7dad3b5c5ac2a8a2529e48a36a6aead9f5a19bfaad1f70ff8"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2495548,
+              "sha256": "3fd36fb022d275f7dad3b5c5ac2a8a2529e48a36a6aead9f5a19bfaad1f70ff8",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Strawberry",
+        "de": "Erdbeere"
+      },
+      "description": "Ripe strawberries, delicate foliage and a tiny white blossom on soft strawberry pink paper.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.064
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 524247,
+              "sha256": "dbd7b785fe605a8a6a426e83d72d9447c3b8fa205eadc5d64a80504e24334310",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "958afc6610af403f7dc9d197b3ba5fffc8c7371892acb14c22a324c7733fdce1"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2487726,
+              "sha256": "958afc6610af403f7dc9d197b3ba5fffc8c7371892acb14c22a324c7733fdce1",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Cherry",
+        "de": "Kirsche"
+      },
+      "description": "Sweet dark red cherries on slender stems with green leaves and muted wine-pink watercolor accents.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.083
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 565674,
+              "sha256": "63fab67b63104a00e9b5f969a1ff27d4840d54b26d118ec942e924a3803e67b2",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "899cc641c822b4ad0d3207a602e76b886b7a8c79c8e510e713878fbc40e9c335"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2633126,
+              "sha256": "899cc641c822b4ad0d3207a602e76b886b7a8c79c8e510e713878fbc40e9c335",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Apricot",
+        "de": "Aprikose"
+      },
+      "description": "Velvety apricots and a cut half with a stone on warm apricot-toned watercolor paper.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.753
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 476346,
+              "sha256": "62708ee6672bedc0e15c635567e45d663807840ee3b554e2a48ec25a3b249e29",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "723111c251687f74c9fabe7194278bf24b610b140eb55da58226a7f6eaee8302"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2324532,
+              "sha256": "723111c251687f74c9fabe7194278bf24b610b140eb55da58226a7f6eaee8302",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Watermelon",
+        "de": "Wassermelone"
+      },
+      "description": "Juicy watermelon slices with dark green rinds and pale coral-mint wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.777
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 509947,
+              "sha256": "5c5a5bab4321b44d6412f6027a186a453c7b393d9ac49c1c8805eba864e1bc34",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "7883378f258c2de730e2fe3a6c65cc5636d4681fe7ee56b1e01a315061877902"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2438810,
+              "sha256": "7883378f258c2de730e2fe3a6c65cc5636d4681fe7ee56b1e01a315061877902",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Grapevine",
+        "de": "Weinrebe"
+      },
+      "description": "Purple-blue grape clusters, curling tendrils and lobed vine foliage on lavender-toned paper.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.563
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 488878,
+              "sha256": "3dad0bee2835e20faeed31e0d4b496109126b4f816926397e5671afea42afb4c",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "41959132cacdbc8e0ee6c04450f9aa597cdee8d97b57ae1a4b8eace666183189"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2557090,
+              "sha256": "41959132cacdbc8e0ee6c04450f9aa597cdee8d97b57ae1a4b8eace666183189",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Apple",
+        "de": "Apfel"
+      },
+      "description": "Red-gold apples, leaves and an open half on delicate warm autumn paper.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.1
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 496631,
+              "sha256": "2d6260242c394161698eb9fcd916f6c9d19ac583bc5fdc7c0ec97f5cd76ac576",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "aeb3c4b693c5c93c926d6973ecccaba7f3ab7c183b6f1a65fcd8c0a0c55a01b6"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2406834,
+              "sha256": "aeb3c4b693c5c93c926d6973ecccaba7f3ab7c183b6f1a65fcd8c0a0c55a01b6",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Pumpkin",
+        "de": "Kürbis"
+      },
+      "description": "Ribbed amber pumpkins and a cut wedge with seeds on a warm ochre wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.375
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 497970,
+              "sha256": "8f0f6be8e129fc26bfe1ff1f1b3064b3b446b4e93aff7ef7a675daa3e3506022",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "78a271f3bbaeab78a1b8490a9cfedb8b09d1d2e681373bbafb62ed4d66934c8b"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2295338,
+              "sha256": "78a271f3bbaeab78a1b8490a9cfedb8b09d1d2e681373bbafb62ed4d66934c8b",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Walnut",
+        "de": "Walnuss"
+      },
+      "description": "Walnuts in their deeply textured shells and exposed golden kernels against warm champagne paper.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.266
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 541163,
+              "sha256": "8b4d4388320a315b3ac20ad5a305df8f759917655a0b6cbf1f94dcf20ec266a8",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "60090cfa6a693b08276354640640772badef14da57c4254389188d50c7641c9c"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2582758,
+              "sha256": "60090cfa6a693b08276354640640772badef14da57c4254389188d50c7641c9c",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
