@@ -1,0 +1,512 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.botanical-watercolor",
+    "role": "seasonal.header",
+    "name": "Botanical Watercolor"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release)."
+  },
+  "provenance": {
+    "method": "AI-generated botanical watercolor; built-in ImageGen, January style anchor",
+    "generatedOn": "2026-12-16",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "d9ffd4192cd54e6f4bfc2b68f0223b368e38b221",
+      "path": "Assets/SeasonalHeaders/botanical-watercolor/v1",
+      "catalogSHA256": "c3fe1295197be899ede29733fde53cd367b655f159f27c11d2b134ca458dc317",
+      "qualificationSHA256": "48e4ee6dd8ad6fc4c14670c0b0bb40597254e204175952e3317fe9a3f972c568",
+      "promptRecord": "Assets/SeasonalHeaders/botanical-watercolor/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "titles",
+      "presentation"
+    ]
+  },
+  "preview": {
+    "role": "contact-sheet",
+    "selectable": false,
+    "covers": [
+      "art.seasonal-header.botanical-watercolor.01",
+      "art.seasonal-header.botanical-watercolor.02",
+      "art.seasonal-header.botanical-watercolor.03",
+      "art.seasonal-header.botanical-watercolor.04",
+      "art.seasonal-header.botanical-watercolor.05",
+      "art.seasonal-header.botanical-watercolor.06",
+      "art.seasonal-header.botanical-watercolor.07",
+      "art.seasonal-header.botanical-watercolor.08",
+      "art.seasonal-header.botanical-watercolor.09",
+      "art.seasonal-header.botanical-watercolor.10",
+      "art.seasonal-header.botanical-watercolor.11",
+      "art.seasonal-header.botanical-watercolor.12"
+    ],
+    "coversEvidence": "pixel-compare",
+    "embeddedText": true,
+    "file": {
+      "role": "preview",
+      "path": "preview.jpg",
+      "mediaType": "image/jpeg",
+      "widthPx": 1496,
+      "heightPx": 1712,
+      "byteCount": 560900,
+      "sha256": "facfe5abdb904949ec3cd117939fdff05754d5614af28b5d1599199e49be6221",
+      "colorProfile": "embedded-icc-srgb",
+      "evidence": "bytes",
+      "status": "candidate"
+    }
+  },
+  "motifs": [
+    {
+      "id": "art.seasonal-header.botanical-watercolor.01",
+      "ordinal": 1,
+      "description": "Snowdrops, frosted evergreens, bare birch twigs.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 447729,
+              "sha256": "0a0ca977ec9e65fdbe442cd6524b45f6c0ac30864f71d3b3ab22875211fa075b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "3b912ca9b5439a60496cd10175f4d084fe9aa3392826911677864c290e60401f"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2498002,
+              "sha256": "3b912ca9b5439a60496cd10175f4d084fe9aa3392826911677864c290e60401f",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.02",
+      "ordinal": 2,
+      "description": "Hellebores, pale crocuses, catkins and sage-green foliage.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 442611,
+              "sha256": "42e3eef1b6e80d3a16046066ff54e26acfb87b84f930a3c2ec1cd06aadc71631",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "7494414157bd8249287ec8d5a9e76e9b8804345cfb7d3eb4f384a9eb7d8b46aa"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2447289,
+              "sha256": "7494414157bd8249287ec8d5a9e76e9b8804345cfb7d3eb4f384a9eb7d8b46aa",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.03",
+      "ordinal": 3,
+      "description": "Purple crocuses, willow catkins, emerging grasses and blue scilla.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 457554,
+              "sha256": "c953bee83d21e2b87309d41a69aca76529f3bcf577e6e9c4fed5d1d7b7341877",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c8e22bd7b2080ce4fac8a26c8323c071440b74ee43da05b5e980aadbaffb5142"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2391917,
+              "sha256": "c8e22bd7b2080ce4fac8a26c8323c071440b74ee43da05b5e980aadbaffb5142",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.04",
+      "ordinal": 4,
+      "description": "Pink cherry and white apple blossoms with new leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 431009,
+              "sha256": "62412dc75b4e8b47b48819454b69e4c66e708341b8ae52d2e278443d6e7110cc",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "4f95ad0670c9bf4dad8343321cbf20283e399aaeae88c963f4d53257bf389b15"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2297318,
+              "sha256": "4f95ad0670c9bf4dad8343321cbf20283e399aaeae88c963f4d53257bf389b15",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.05",
+      "ordinal": 5,
+      "description": "Lily of the valley, lilac and fresh fern fronds.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 489582,
+              "sha256": "ebc2f597846c631bc6c5cc9cc0e36e3217a1b97e0bf31d335b53c360c5bd7b5a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "d55cc5c03b13ade68704dc26bde9646bd2f8264e9a93077f62a1ddc6d14e74d1"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2486949,
+              "sha256": "d55cc5c03b13ade68704dc26bde9646bd2f8264e9a93077f62a1ddc6d14e74d1",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.06",
+      "ordinal": 6,
+      "description": "Dog roses, oxeye daisies and meadow grasses.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 497072,
+              "sha256": "b6eb31bdadfaa90158a348edf4a758c9d8191252f663a34e68d03ddf4225cbab",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "8d07c4eb6ad2421984b4823fa0076b582c56e631116698d68bdd4852852ffcfa"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2459553,
+              "sha256": "8d07c4eb6ad2421984b4823fa0076b582c56e631116698d68bdd4852852ffcfa",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.07",
+      "ordinal": 7,
+      "description": "Lavender, blue cornflowers and airy meadow grasses.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 446444,
+              "sha256": "8be466f012d5460fca1c21462ca53e695a21e8efd7c2d33326e43843a7477012",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b409fea9688ba613705d96f730e7ac7d5c993a3efcf4e37098a8f7a2dfa6ce24"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2404329,
+              "sha256": "b409fea9688ba613705d96f730e7ac7d5c993a3efcf4e37098a8f7a2dfa6ce24",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.08",
+      "ordinal": 8,
+      "description": "Sunflowers, rudbeckia, wheat and blackberry foliage.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 533061,
+              "sha256": "4f0b7c71f081b95bfb3668134f37dae91b333ac9f303894a07cbcb6ebab73b57",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "a2c071f9a91f995a8a3851d37f457db8581ae779fa173f50ab657b151099a023"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2532134,
+              "sha256": "a2c071f9a91f995a8a3851d37f457db8581ae779fa173f50ab657b151099a023",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.09",
+      "ordinal": 9,
+      "description": "Damsons, rose hips, turning leaves and late summer grasses.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 509809,
+              "sha256": "ecff2a2eea728cb53b83c6f28165c6fe2050421dd577de4ec9fe012f1c25334c",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "eaa1ffd6582a64fabea61c985c638a7462a64145dd108829154e7ebca54de6b2"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2496712,
+              "sha256": "eaa1ffd6582a64fabea61c985c638a7462a64145dd108829154e7ebca54de6b2",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.10",
+      "ordinal": 10,
+      "description": "Maple and oak leaves, acorns and reddish twigs.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 492029,
+              "sha256": "bb2b1bb0743737c06999e72391663ba31ada18238ebba97dd07a420ae719c32a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "2568ceb631642562d630efabd5219d0712a7dcc733f9d2a2ac95b992e34043ad"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2447680,
+              "sha256": "2568ceb631642562d630efabd5219d0712a7dcc733f9d2a2ac95b992e34043ad",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.11",
+      "ordinal": 11,
+      "description": "Dried teasels, beech leaves, rowan berries and bare branches.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 445601,
+              "sha256": "164249c121494e9c82014f976880707dd2f804d8dcf64a845eff0ec7c21867bc",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "443d42db646b10b79b30cc7a7216c11b5dfc10d7384e8a744b743b9f5452774e"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2490030,
+              "sha256": "443d42db646b10b79b30cc7a7216c11b5dfc10d7384e8a744b743b9f5452774e",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.12",
+      "ordinal": 12,
+      "description": "Fir, spruce, pine cones and holly berries with frost.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 505098,
+              "sha256": "e7c9f38145b0af5092254207cdee17af652db4276d270cea49ce7b2745ac14de",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c6a2c009bf7a879cc7baa59b91c102ff8f35be09242b2460f3b224cb62298ccb"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2631968,
+              "sha256": "c6a2c009bf7a879cc7baa59b91c102ff8f35be09242b2460f3b224cb62298ccb",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

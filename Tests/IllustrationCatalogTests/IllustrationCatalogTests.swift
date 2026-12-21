@@ -1,0 +1,212 @@
+// SPDX-License-Identifier: Apache-2.0
+import Foundation
+import IllustrationCatalog
+import Testing
+
+@Test func digestAndHeadersAreRead() throws {
+    #expect(illustrationSHA256(Data("abc".utf8)) == "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad")
+    let jpeg = try #require(ImageHeader.read(syntheticJPEG(width: 2172, height: 724)))
+    #expect(jpeg == ImageHeader(mediaType: "image/jpeg", widthPx: 2172, heightPx: 724, hasICCProfile: true))
+    #expect(ImageHeader.read(syntheticJPEG(width: 4, height: 2, icc: false))?.hasICCProfile == false)
+    var png: [UInt8] = [0x89, 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A, 0, 0, 0, 13]
+    png += Array("IHDR".utf8) + [0, 0, 0, 7, 0, 0, 0, 3, 8, 2, 0, 0, 0] + [0, 0, 0, 0]
+    let header = try #require(ImageHeader.read(Data(png)))
+    #expect(header.mediaType == "image/png" && header.widthPx == 7 && header.heightPx == 3)
+    #expect(ImageHeader.read(Data("not an image".utf8)) == nil)
+}
+
+// MARK: The bundled catalog, without media
+
+@Test func theBundledCatalogKeepsTheSourceIDsWithoutImageData() throws {
+    let library = try IllustrationLibrary.bundled()
+    let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition: "1.0.0")
+    let edition = try #require(library.edition(key))
+    let expected = (1...12).map { String(format: "art.seasonal-header.botanical-watercolor.%02d", $0) }
+    #expect(edition.motifs.map(\.id) == expected)
+    #expect(edition.status == .candidate && edition.rights.review == "pending")
+    #expect(edition.preview?.covers == expected && edition.preview?.selectable == false)
+    for motif in edition.motifs {
+        let variant = try #require(motif.variant(nil))
+        let delivery = try #require(variant.delivery)
+        let original = try #require(variant.original)
+        #expect(delivery.widthPx == 2172 && delivery.heightPx == 724 && delivery.evidence == .bytes)
+        #expect(delivery.derivedFrom == original.sha256 && !original.isDistributed && original.evidence == .recorded)
+    }
+    #expect(edition.provenance.hostOwned == ["calendarMapping", "titles", "presentation"])
+}
+
+@Test func candidatesAreOfferedOnlyWhenTheHostOptsIn() throws {
+    let library = try IllustrationLibrary.bundled()
+    let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition: "1.0.0")
+    #expect(library.motifs(in: key).isEmpty)
+    #expect(throws: SelectionError.candidate("\(key)/art.seasonal-header.botanical-watercolor.01")) {
+        try library.reference(key, motif: "art.seasonal-header.botanical-watercolor.01")
+    }
+    #expect(library.motifs(in: key, policy: .includingCandidates).count == 12)
+    let reference = try library.reference(
+        key, motif: "art.seasonal-header.botanical-watercolor.01", policy: .includingCandidates)
+    #expect(reference.variant == "banner-3x1")
+    #expect(reference.sha256 == "0a0ca977ec9e65fdbe442cd6524b45f6c0ac30864f71d3b3ab22875211fa075b")
+    #expect(library.resolve(reference).availability == .candidate)
+    let resolved = library.resolve(reference, policy: .includingCandidates)
+    #expect(resolved.availability == .mediaNotInstalled && resolved.data == nil)
+    #expect(resolved.file?.path == "images/01-january.jpg")
+}
+
+@Test func theDocumentMediaProjectionHidesCandidatesByDefault() throws {
+    let edition = try IllustrationLibrary.bundled().editions[0]
+    struct Probe: Decodable {
+        struct Item: Decodable { var id: String }
+        var format: String
+        var provider: String
+        var revision: String
+        var items: [Item]
+    }
+    let hidden = try JSONDecoder().decode(Probe.self, from: try DocumentMediaManifest.data(for: edition))
+    #expect(hidden.items.isEmpty)
+    let shown = try JSONDecoder().decode(
+        Probe.self, from: try DocumentMediaManifest.data(for: edition, policy: .includingCandidates))
+    #expect(shown.format == "swift-styles.media-provider/1")
+    #expect(shown.provider == edition.series.id && shown.revision == "1.0.0")
+    #expect(shown.items.map(\.id) == edition.motifs.map(\.id))
+}
+
+// MARK: Offline selection with media
+
+@Test func anOfflineSelectionResolvesToVerifiedBytes() throws {
+    let fixture = try makeFixture()
+    let library = try IllustrationLibrary([fixture.edition])
+    let media = IllustrationMediaSet([fixture.media])
+    let reference = try library.reference(fixture.edition.key, motif: "test.series.b", variant: "square")
+    let resolved = library.resolve(reference, media: media)
+    #expect(resolved.availability == .available)
+    #expect(resolved.data.map(illustrationSHA256) == reference.sha256)
+    #expect(fixture.edition.check(fixture.media).isComplete)
+    #expect(library.motifs(in: fixture.edition.key).map(\.id) == ["test.series.a", "test.series.b"])
+}
+
+@Test func aMissingVariantIsReportedAndTheReferenceKept() throws {
+    let fixture = try makeFixture()
+    let library = try IllustrationLibrary([fixture.edition])
+    let stored = IllustrationReference(
+        series: "test.series", edition: "1.0.0", motif: "test.series.a", variant: "square")
+    let resolved = library.resolve(stored, media: IllustrationMediaSet([fixture.media]))
+    #expect(resolved.availability == .variantMissing("square"))
+    #expect(resolved.reference == stored && resolved.data == nil && resolved.motif?.id == "test.series.a")
+    #expect(throws: SelectionError.notFound("test.series@1.0.0/test.series.a/square")) {
+        try library.reference(fixture.edition.key, motif: "test.series.a", variant: "square")
+    }
+}
+
+@Test func aChangedOrInvalidFileIsNeverShown() throws {
+    let fixture = try makeFixture()
+    let library = try IllustrationLibrary([fixture.edition])
+    let media = IllustrationMediaSet([fixture.media])
+    let reference = try library.reference(fixture.edition.key, motif: "test.series.a")
+    let url = fixture.directory.appendingPathComponent("images/0-banner.jpg")
+    let original = try Data(contentsOf: url)
+
+    var changed = original
+    changed[changed.count - 3] ^= 0xFF
+    try changed.write(to: url)
+    #expect(library.resolve(reference, media: media).availability == .fileChanged("images/0-banner.jpg"))
+    #expect(library.resolve(reference, media: media).data == nil)
+
+    try FileManager.default.removeItem(at: url)
+    #expect(library.resolve(reference, media: media).availability == .fileMissing("images/0-banner.jpg"))
+    #expect(fixture.edition.check(fixture.media).problems["images/0-banner.jpg"] == .missing)
+
+    // Same digest recorded for wrong dimensions: the header check refuses it.
+    try original.write(to: url)
+    var edition = fixture.edition
+    edition.motifs[0].variants[0].files[0].widthPx = 301
+    let wrong = try IllustrationLibrary([edition])
+    #expect(wrong.resolve(reference, media: media).availability == .fileInvalid("images/0-banner.jpg", "size 300×100"))
+}
+
+@Test func aDocumentPinsTheDigestItChose() throws {
+    let fixture = try makeFixture()
+    let library = try IllustrationLibrary([fixture.edition])
+    var reference = try library.reference(fixture.edition.key, motif: "test.series.a")
+    let catalogDigest = try #require(reference.sha256)
+    reference.sha256 = String(repeating: "a", count: 64)
+    #expect(library.resolve(reference).availability == .digestMismatch(catalog: catalogDigest))
+}
+
+@Test func duplicateIDsAreRejected() throws {
+    let fixture = try makeFixture()
+    var twice = fixture.edition
+    twice.motifs[1].id = twice.motifs[0].id
+    #expect(throws: CatalogError.duplicateID("test.series.a")) { try twice.validate() }
+    #expect(throws: CatalogError.duplicateID("test.series@1.0.0")) {
+        try IllustrationLibrary([fixture.edition, fixture.edition])
+    }
+    let other = try makeFixture(series: "other.series", motifIDs: ["test.series.a"])
+    #expect(throws: CatalogError.duplicateID("test.series.a")) {
+        try IllustrationLibrary([fixture.edition, other.edition])
+    }
+    let next = try makeFixture(version: "1.1.0")
+    let both = try IllustrationLibrary([next.edition, fixture.edition])
+    #expect(both.editions.map(\.edition) == ["1.0.0", "1.1.0"], "a motif keeps its ID across editions")
+
+    var json = try JSONEncoder().encode(twice)
+    #expect(throws: CatalogError.duplicateID("test.series.a")) { try Edition.decode(json) }
+    var escaping = fixture.edition
+    escaping.motifs[0].variants[0].files[0].path = "../outside.jpg"
+    json = try JSONEncoder().encode(escaping)
+    #expect(throws: CatalogError.invalid("test.series.a/banner-3x1: unsafe path ../outside.jpg")) {
+        try Edition.decode(json)
+    }
+}
+
+@Test func admittedContentNeedsApprovedRights() throws {
+    var edition = try makeFixture().edition
+    edition.rights.review = "pending"
+    #expect(throws: CatalogError.invalid("test.series@1.0.0: admitted without approved rights review")) {
+        try edition.validate()
+    }
+    let candidate = try makeFixture(status: .candidate)
+    let library = try IllustrationLibrary([candidate.edition])
+    #expect(library.motifs(in: candidate.edition.key).isEmpty)
+}
+
+// MARK: Missing IDs and reopening
+
+/// A document as a host might store it: references only, no image data.
+struct Document: Codable, Equatable {
+    var title: String
+    var illustrations: [IllustrationReference]
+}
+
+@Test func missingIDsSurviveAndReopeningWithTheSameRevisionIsStable() throws {
+    let fixture = try makeFixture()
+    let library = try IllustrationLibrary([fixture.edition])
+    let media = IllustrationMediaSet([fixture.media])
+    let chosen = try library.reference(fixture.edition.key, motif: "test.series.b")
+    let document = Document(
+        title: "Reopen",
+        illustrations: [
+            chosen,
+            IllustrationReference(series: "test.series", edition: "1.0.0", motif: "test.series.gone"),
+            IllustrationReference(series: "test.series", edition: "0.9.0", motif: "test.series.a"),
+            IllustrationReference(series: "unknown.series", edition: "3", motif: "x", variant: "wide", sha256: nil),
+        ])
+    let first = document.illustrations.map { library.resolve($0, media: media) }
+    #expect(first.map(\.availability) == [.available, .motifMissing, .editionMissing, .seriesMissing])
+    #expect(first[2].otherEditions == ["1.0.0"])
+
+    let encoder = JSONEncoder()
+    encoder.outputFormatting = .sortedKeys
+    let saved = try encoder.encode(document)
+    let reopened = try JSONDecoder().decode(Document.self, from: saved)
+    #expect(reopened == document)
+    let second = reopened.illustrations.map { library.resolve($0, media: media) }
+    #expect(second == first)
+    let savedAgain = try encoder.encode(reopened)
+    #expect(savedAgain == saved, "saving again writes the same bytes")
+
+    // Without media the same document still opens and keeps every reference.
+    let modelOnly = reopened.illustrations.map { library.resolve($0) }
+    #expect(modelOnly.map(\.reference) == document.illustrations)
+    #expect(modelOnly[0].availability == .mediaNotInstalled)
+}
