@@ -1,0 +1,232 @@
+{
+  "schema": "swift-illustrations.variant-jobs/1",
+  "issue": "https://github.com/ThorFuchs/Swift-Illustrations/issues/6",
+  "status": "brief",
+  "variant": "portrait-2x3",
+  "edition": {
+    "series": "art.seasonal-header.gentle-wildlife",
+    "from": "1.0.0",
+    "to": "1.1.0"
+  },
+  "canvas": {
+    "aspectRatio": [
+      2,
+      3
+    ],
+    "generatePx": [
+      1024,
+      1536
+    ],
+    "printMinimumPx": [
+      1600,
+      2400
+    ]
+  },
+  "delivery": "JPEG quality 92, 4:4:4, embedded sRGB ICC; PNG master recorded by digest only",
+  "jobs": [
+    {
+      "id": "gentle-wildlife.portrait-2x3.01",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.01",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/01-january.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/01-january.jpg",
+          "sha256": "2372afba6d95834957c242b0976a870c2cd7d674fbe670d3d6b9c20a546eb5e9",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: A single naturally proportioned adult European red fox sitting relaxed in fine snow, warm rusty-orange fur, white chest, dark lower paws, soft alert ears and curled white-tipped tail, with frosted grasses and pale winter twigs around and below it.\nPalette: pale cool ivory, icy blue, pale mauve, soft warm peach near the fox."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.02",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.02",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/02-february.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/02-february.jpg",
+          "sha256": "3cda8b0333b4d129468c3d613935a1e9325793aeb55a9e800dcb231ef12372b4",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One European red squirrel (Sciurus vulgaris) with tufted ears and a full bushy tail curling behind, quietly holding a small hazelnut on a frost-dusted stump, with pine twigs, two pinecones and frosty low grasses around it.\nPalette: winter silver-blue, muted evergreen, warm cream, slight tawny around the squirrel."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.03",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.03",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/03-march.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/03-march.jpg",
+          "sha256": "a594d08f9a39d37a5d72fc858a472f4c956267c7285a28fe8050c8970149a278",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One wild European brown hare (Lepus europaeus) in a calm upright crouch, long dark-tipped ears and mottled brown-grey coat, amid a small patch of early spring grass, delicate crocuses and budding willow twigs.\nPalette: pale sage green, dusty lavender, ivory and parchment."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.04",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.04",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/04-april.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/04-april.jpg",
+          "sha256": "ab8a469e93555f520088760ca930ad7472c5b07b4915be36812b0316e4c7ca5e",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One Eurasian blue tit (Cyanistes caeruleus) with blue cap, white cheeks, black eye stripe and yellow chest, perched on a slender spring branch of small white blossoms and fresh rounded leaves that curves up through the picture.\nPalette: transparent spring green, sky blue, a touch of butter yellow, cream."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.05",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.05",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/05-may.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/05-may.jpg",
+          "sha256": "ba370ff53314a09b58d7d196f248ce172d4080f40fd6f3f194a241370a6e2e62",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One male orange-tip butterfly (Anthocharis cardamines), white wings with unmistakable orange forewing tips, perched on pale-lilac and white cuckooflower blossoms (Cardamine pratensis) whose stems and grasses rise from the bottom edge. Butterfly large enough to lead the picture, never monstrous; no other insects or caterpillars.\nPalette: luminous cream, pale spring lilac, soft green, touches of orange."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.06",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.06",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/06-june.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/06-june.jpg",
+          "sha256": "e1050ddec3d8cec3a46cbe1d4488d3b49aee6ae4f6cc8d0b92a82fbbaa22d1be",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One European hedgehog (Erinaceus europaeus), rounded body, finely painted brown and cream spines, warm brown face and small dark nose, calm in profile among green ferns, fresh leaves and a few small white summer wildflowers.\nPalette: soft pasture green, buttery ivory, gentle earthy tan."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.07",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.07",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/07-july.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/07-july.jpg",
+          "sha256": "fd613a115fc92015c0b02a289c3070a4e0d2286e06ed57805434be77a7603ccf",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One European roe deer fawn (Capreolus capreolus) resting with legs folded on a small patch of summer meadow, slender face, large soft dark eyes, reddish-brown coat with subtle cream spots, framed by tall golden-green grasses and a few cornflowers.\nPalette: pale honey, fresh green, cream."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.08",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.08",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/08-august.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/08-august.jpg",
+          "sha256": "7e869de2c05f714a69ac7595a6014b9f5f72e4c0add335ba2fe72c9bd0c6352f",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One wild European field hamster (Cricetus cricetus), not a mouse, rat or pet hamster: stout round body, tiny round ears, russet back, distinctive black belly and chest, pale cheek markings, seated calmly beside ripe golden wheat stalks with a few poppy petals and dry grasses.\nPalette: golden ochre, straw, muted cream."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.09",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.09",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/09-september.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/09-september.jpg",
+          "sha256": "aa645c914972e9cfbe05f594ee32df4673e6b9f43aa035c2b59b87fc16778516",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One common kingfisher (Alcedo atthis), turquoise and cobalt upperparts, vivid orange chest, white throat and long slender dark beak, perched calmly on a short weathered branch above a soft hint of rippling water and reeds. No fish, no hunting.\nPalette: pale aqua, muted cerulean, golden reed, luminous cream."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.10",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.10",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/10-october.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/10-october.jpg",
+          "sha256": "a1c13a78964773fee3da14c451452f0227d15d497e7c83a49a9b4b33f1ba2306",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One European badger (Meles meles), grey-silver body, white face with two bold black stripes, small rounded ears, resting with closed mouth among fallen russet and golden oak leaves, a twig and a few acorns.\nPalette: copper, golden amber, muted beige, soft grey."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.11",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.11",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/11-november.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/11-november.jpg",
+          "sha256": "14f0196ea72d729539ae7e93ecc231cf98eba26ecb3cc76cb4f590d4a8087e8b",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One tawny owl (Strix aluco), round head without ear tufts, soft buff-brown mottled feathers and gentle dark eyes, perched on a short oak branch with a few lingering dry leaves and fog-washed bare twigs. Daylight mist, not night, nothing spooky.\nPalette: pale silvery mist, grey-lavender, muted warm umber."
+    },
+    {
+      "id": "gentle-wildlife.portrait-2x3.12",
+      "edition": "art.seasonal-header.gentle-wildlife",
+      "motif": "art.seasonal-header.gentle-wildlife.12",
+      "variant": "portrait-2x3",
+      "wave": "pilot",
+      "action": "generate-whole-image",
+      "outputPath": "Sources/GentleWildlife/Media/images/portrait-2x3/12-december.jpg",
+      "references": [
+        {
+          "path": "Sources/GentleWildlife/Media/images/12-december.jpg",
+          "sha256": "8dceb6d356936c15603ca771fde166a099d761c3ec1c4e09212a86ce6346c7e5",
+          "role": "subject-and-style-only"
+        }
+      ],
+      "prompt": "Paint one original fine-art wildlife watercolor calendar picture, precisely 2:3 portrait, full bleed, no words and no frame. It belongs to The Gentle Wildlife Edition: the attached banner of the same month is the reference for the animal, palette, cotton rag paper grain, transparent pigment granulation and gouache fur detail only. Do not copy, extend or crop the banner; compose the picture anew for the portrait. The animal is the centred subject, its whole naturally proportioned body visible and kept inside the central square of the picture (between 17 % and 83 % of the height), so that a square crop keeps it whole. Its seasonal habitat vignette surrounds and supports it, and the watercolor wash runs off all four edges evenly. No one-sided paper vignette, no empty title space, no landscape horizon, no second animal, no prey, blood or teeth, not cartoon or anthropomorphic. No text, letters, labels, signature, logo, border, repeated pattern or collage.\nSubject: One European robin (Erithacus rubecula) with red-orange face and breast, olive-brown wings and pale belly, serene on a slender frost-dusted branch with red rose hips, light snow and a few small evergreen sprigs. No festive decor.\nPalette: light winter ivory, pale icy blue, muted rose echoing the breast."
+    }
+  ]
+}

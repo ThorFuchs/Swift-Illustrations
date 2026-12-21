@@ -24,6 +24,12 @@ the quiet region the source qualified for a title, with its tone, proof ink and 
 contrast. These are receipts about the picture, used only on explicit opt-in; by default a
 heading stays outside the artwork.
 
+For a frame of another ratio, `motif.bestVariant(forAspect:maxDiscarded:)` picks the variant
+with the smallest cover crop and reports the share discarded and the cropped pixel size; beyond
+the limit (default 45 %) it returns `nil` and the host shows no artwork. Further calendar
+variants (`portrait-2x3`, `banner-5x1`, print-size banners) are briefed in
+[Production/VAR-R1](Production/VAR-R1/README.md).
+
 A variant has exactly one distributed **delivery** file. Its **original** (the generated PNG
 master) is recorded by digest and size only and is not distributed; `derivedFrom` links the two.
 An edition's **previews** (contact sheet, title specimen, Japanese title specimen for Fuji)
@@ -112,6 +118,7 @@ every manifest, report and media file from the pinned source to compare.
 - [Qualification reports](Docs/Qualification) per edition and item, with release blockers
 - [DocumentMedia mapping](Docs/DocumentMedia.md)
 - [Expansion plan](Docs/Expansion.md) for calendar studies, icons and ornaments
+- [VAR-R1 brief](Production/VAR-R1/README.md): calendar variants and print resolution (issue #6)
 
 ## Provenance
 

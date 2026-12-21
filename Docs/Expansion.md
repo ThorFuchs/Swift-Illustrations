@@ -54,7 +54,15 @@ festival dates) remain with the calendar host.
 - Third-party notices shipped with the media.
 - Host-side layout, contrast and accessibility checks when the opt-in title area is used.
 
-## 4. Later catalogs
+## 4. Calendar variants (issue #6)
+
+Calendar zones need 2:3, 5:1 and print-size 3:1 renditions of each monthly motif, composed for
+their canvas. [Production/VAR-R1](../Production/VAR-R1/README.md) holds the variant profiles,
+the pilot jobs (`portrait-2x3` for Gentle Wildlife) and the order of the later waves;
+`Tools/check_variant_delivery.py` checks a delivery before intake. Accepted variants enter an
+edition as version 1.1.0; 1.0.0 stays unchanged.
+
+## 5. Later catalogs
 
 Icons and vector ornaments (ADR 004) become further series roles with their own media
 products. The model already separates role, variant and file; SVG needs a header reader and a
