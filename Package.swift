@@ -16,18 +16,23 @@ let mediaEditions = [
     "YellowRiverSolarTerms", "YellowRiverMonths",
 ]
 
+// Vector catalogs, written by Tools/import_vector_catalogs.py.
+let vectorCatalogs = ["TablerIcons", "VectorOrnaments"]
+
 let package = Package(
     name: "Swift-Illustrations",
     platforms: [.macOS(.v13), .iOS(.v16), .tvOS(.v16), .watchOS(.v9), .visionOS(.v1)],
     products: [.library(name: "IllustrationCatalog", targets: ["IllustrationCatalog"])]
-        + mediaEditions.map { .library(name: $0, targets: [$0]) },
+        + (mediaEditions + vectorCatalogs).map { .library(name: $0, targets: [$0]) },
     targets: [
         .target(name: "IllustrationCatalog", resources: [.copy("Catalog")]),
         .testTarget(name: "IllustrationCatalogTests", dependencies: ["IllustrationCatalog"]),
         .testTarget(
             name: "EditionMediaTests",
-            dependencies: ["IllustrationCatalog"] + mediaEditions.map { .target(name: $0) }),
+            dependencies: ["IllustrationCatalog"] + (mediaEditions + vectorCatalogs).map { .target(name: $0) }),
     ]
-        + mediaEditions.map { .target(name: $0, dependencies: ["IllustrationCatalog"], resources: [.copy("Media")]) },
+        + (mediaEditions + vectorCatalogs).map {
+            .target(name: $0, dependencies: ["IllustrationCatalog"], resources: [.copy("Media")])
+        },
     swiftLanguageModes: [.v6]
 )

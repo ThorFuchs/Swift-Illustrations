@@ -4,9 +4,9 @@ Independently versioned illustration series, editions and variants for documents
 The catalog works offline and carries no image data; each edition's media are a separate
 product that a host links only when it shows that series.
 
-**Status: development, no release.** The catalog holds 18 editions: 16 seasonal-header editions
-with 192 motifs, and the Yellow River solar-term edition with 24 term artworks and its 12
-Gregorian month composites. Every edition is a **candidate**: its rights and provenance review is pending, so it is
+**Status: development, no release.** The catalog holds 20 editions: 16 seasonal-header editions
+with 192 motifs, the Yellow River solar-term edition with 24 term artworks and its 12
+Gregorian month composites, 611 curated Tabler icons and three vector ornaments. Every edition is a **candidate**: its rights and provenance review is pending, so it is
 offered only to hosts that opt in with `SelectionPolicy.includingCandidates`.
 
 ## Model
@@ -47,6 +47,16 @@ as a Gregorian month built from the halves of two solar terms, lists those terms
 delivery digest it was built from (`composedOf`); a library rejects it when a source changed.
 Where a source used local IDs (`01-lichun`), the motif keeps it as `sourceID`.
 
+**Vector files** (icons, ornaments) are SVG. `viewBox` holds the exact root viewBox, and
+`widthPx`/`heightPx` its extent rounded to whole units; the offline check reads both from the
+file. A variant with `tint: currentColor` takes its colour from the host, as the monochrome
+icons do; without it the file's paint is part of the motif and is never recoloured. Icons keep
+their semantic name (`category.name`) as motif ID, the upstream name as `sourceID`, the
+upstream asset ID and geometry digest per file, the source's `keywords` and `tier`
+(`core`, `standard`). An entry without a filled drawing has no `filled` variant; a request for
+it resolves to `variantMissing`. Two records may share one file only when both name the same
+upstream asset, as ten icon drawings do under two semantic names each.
+
 Motifs keep the source's editorial titles by language (`en`, `de`, and for solar terms
 `zh-Hant`, `zh-Hans`, `zh-Latn-pinyin`) and description; the host
 chooses the language and its own heading text. The calendar mapping and presentation defaults
@@ -60,6 +70,8 @@ in the pinned source catalog.
 | --- | --- |
 | `IllustrationCatalog` | Model, edition manifests (`Catalog/*.json`), offline resolution, file checks, JPEG/PNG header reader, projection to the Swift-Styles DocumentMedia provider format. No image data. |
 | one per edition: `AlpineReverie`, `ArtNouveauSeasons`, `BotanicalWatercolor`, `CelestialNocturne`, `GentleWildlife`, `JapaneseSeasons`, `MediterraneanLight`, `NordicLight`, `OldAppleTree`, `PolarLights`, `SeasonalHarvest`, `TwelveFacesOfFuji`, `WoodlandBrook`, `WoodlandWhispers`, `ZodiacCelestialFigures`, `ZodiacStarlight`, `YellowRiverSolarTerms` (with the 29 inscription plates), `YellowRiverMonths` | The delivery JPEGs, the previews and any third-party notice of that edition, exposed as `<Product>.media` with its `<Product>.key`. |
+| `TablerIcons` | The 869 SVG files of the 611 curated icons (611 outline, 268 filled) and the MIT license of Tabler Icons. About 3.5 MB. |
+| `VectorOrnaments` | Three ornaments (oval flourish frame, botanical corner, geometric seal), each as normalized SVG with its source-faithful derivative and raw publication, and the provenance notice. |
 
 A product carries about 4 to 12 MB of images. SwiftPM still clones the whole repository (about
 125 MB of media) for any client, also a catalog-only one; only the linked products end up in
@@ -140,6 +152,18 @@ also use star and constellation data under BSD-3-Clause; `LICENSE-d3-celestial.t
 their media folder, and the offline check reports it missing if it is not installed. The solar
 terms also need native-language, artwork and cultural review; their inscriptions are typeset
 (Songti), not calligraphy, and the font program is not distributed. Every edition stays a candidate until the maintainer's rights and provenance review.
+
+### Icons and ornaments
+
+The icons are the maintainer's editorial curation `curated.v1` of
+[Tabler Icons](https://github.com/tabler/tabler-icons) v3.48.0 (`0239805`, MIT): the files are
+the unchanged upstream SVGs, and CI checks each of them byte for byte against the public Tabler
+repository at that commit (`Tools/verify_tabler_icons.py`). The ornaments are three FreeSVG
+publications that FreeSVG lists as Public Domain; see
+[their notice](Sources/VectorOrnaments/Media/NOTICE-ornaments.md). Both catalogs are written by
+`Tools/import_vector_catalogs.py` from the maintainer's curation records, which are not public;
+the manifests pin those records by digest. Line markers belong to the diagram adapter, not to
+this library.
 
 ## License
 

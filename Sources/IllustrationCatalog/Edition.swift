@@ -136,11 +136,20 @@ public struct IllustrationFile: Codable, Hashable, Sendable {
     public var derivedFrom: String?
     /// `false` for a file that is only recorded by digest.
     public var distributed: Bool?
+    /// For a vector file, the exact root viewBox (x, y, width, height). `widthPx` and
+    /// `heightPx` then hold its extent rounded to whole units.
+    public var viewBox: [Double]?
+    /// The ID the source gave this file, such as an upstream asset ID.
+    public var sourceID: String?
+    /// SHA-256 of the file's normalized path geometry as the source recorded it, to recognize
+    /// converted copies of the same drawing.
+    public var geometrySHA256: String?
 
     public init(
         role: FileRole, path: String?, mediaType: String, widthPx: Int, heightPx: Int, byteCount: Int,
         sha256: String, colorProfile: String? = nil, evidence: Evidence, status: ReleaseStatus,
-        derivedFrom: String? = nil, distributed: Bool? = nil
+        derivedFrom: String? = nil, distributed: Bool? = nil, viewBox: [Double]? = nil, sourceID: String? = nil,
+        geometrySHA256: String? = nil
     ) {
         self.role = role
         self.path = path
@@ -154,6 +163,9 @@ public struct IllustrationFile: Codable, Hashable, Sendable {
         self.status = status
         self.derivedFrom = derivedFrom
         self.distributed = distributed
+        self.viewBox = viewBox
+        self.sourceID = sourceID
+        self.geometrySHA256 = geometrySHA256
     }
 
     public var isDistributed: Bool { distributed ?? (path != nil) }
@@ -264,12 +276,19 @@ public struct Variant: Codable, Hashable, Sendable {
     /// Optional overlays. Two layers may share one file, for example where the Simplified
     /// and Traditional characters agree.
     public var layers: [Layer]?
+    /// `currentColor` when the drawing takes its colour from the host, as monochrome icons do.
+    /// `nil`: the file's own paint is part of the motif and is never recoloured.
+    public var tint: String?
 
-    public init(name: String, placement: Placement? = nil, files: [IllustrationFile], layers: [Layer]? = nil) {
+    public init(
+        name: String, placement: Placement? = nil, files: [IllustrationFile], layers: [Layer]? = nil,
+        tint: String? = nil
+    ) {
         self.name = name
         self.placement = placement
         self.files = files
         self.layers = layers
+        self.tint = tint
     }
 
     /// The layers of one role, such as `inscription`, by language.
@@ -317,10 +336,15 @@ public struct Motif: Codable, Hashable, Sendable {
     public var description: String
     /// The first variant is the default.
     public var variants: [Variant]
+    /// Search terms as recorded in the source. Not localized and not a label.
+    public var keywords: [String]?
+    /// The source's curation tier, such as `core` or `standard`.
+    public var tier: String?
 
     public init(
         id: String, sourceID: String? = nil, composedOf: [Component]? = nil, ordinal: Int,
-        titles: [String: String]? = nil, description: String, variants: [Variant]
+        titles: [String: String]? = nil, description: String, variants: [Variant], keywords: [String]? = nil,
+        tier: String? = nil
     ) {
         self.id = id
         self.sourceID = sourceID
@@ -329,6 +353,8 @@ public struct Motif: Codable, Hashable, Sendable {
         self.titles = titles
         self.description = description
         self.variants = variants
+        self.keywords = keywords
+        self.tier = tier
     }
 
     /// The named variant, or the default for `nil`.
@@ -493,13 +519,21 @@ public struct Edition: Codable, Hashable, Sendable {
         if file.status == .admitted && status != .admitted {
             throw CatalogError.invalid("\(context): admitted file in a candidate edition")
         }
+        if let box = file.viewBox {
+            guard box.count == 4, box[2] > 0, box[3] > 0,
+                Int(box[2].rounded()) == file.widthPx, Int(box[3].rounded()) == file.heightPx
+            else { throw CatalogError.invalid("\(context): viewBox does not match \(file.widthPx)×\(file.heightPx)") }
+        }
         guard file.isDistributed else { return }
         guard let path = file.path, isSafeRelativePath(path) else {
             throw CatalogError.invalid("\(context): unsafe path \(file.path ?? "nil")")
         }
         if let earlier = paths[path] {
-            // Only layers may share bytes, and only when both records describe the same file.
-            guard earlier.role == .layer, earlier == file else { throw CatalogError.duplicateID(path) }
+            // Two records may share a file only when they describe the same file and it is either a
+            // layer or an upstream asset with its own ID, such as one icon drawing under two names.
+            guard earlier == file, file.role == .layer || file.sourceID != nil else {
+                throw CatalogError.duplicateID(path)
+            }
         }
         paths[path] = file
     }

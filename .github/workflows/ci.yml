@@ -61,6 +61,15 @@ jobs:
           python3 Tools/sync_editions.py --source source --pixel-check
           git status --porcelain -- Sources Docs/Qualification
           test -z "$(git status --porcelain -- Sources Docs/Qualification)"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: tabler/tabler-icons
+          ref: 0239805680a36bab4e1070529b6744924402d804
+          path: tabler
+          sparse-checkout: icons
+          persist-credentials: false
+      - name: Shipped Tabler icons are byte-identical to the public upstream
+        run: python3 Tools/verify_tabler_icons.py --tabler tabler
       - name: Source inventory audit is current
         run: |
           python3 Tools/audit_source_inventory.py --source source \

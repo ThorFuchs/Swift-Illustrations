@@ -62,8 +62,20 @@ the pilot jobs (`portrait-2x3` for Gentle Wildlife) and the order of the later w
 `Tools/check_variant_delivery.py` checks a delivery before intake. Accepted variants enter an
 edition as version 1.1.0; 1.0.0 stays unchanged.
 
-## 5. Later catalogs
+## 5. Icons and vector ornaments · imported as candidates
 
-Icons and vector ornaments (ADR 004) become further series roles with their own media
-products. The model already separates role, variant and file; SVG needs a header reader and a
-size policy before admission.
+Two further series with their own media products, taken over from the maintainer's curation
+records rather than built anew:
+
+- `icon.tabler` (`TablerIcons`): the 611 curated Tabler Icons v3.48.0 entries in 33 categories
+  (157 core, 454 standard), 611 outline and 268 filled variants, 869 unchanged SVG files. No
+  filled variant is synthesized for the 343 entries without one. Labels are editorial English;
+  localization, optical bounds and stroke overrides are not admitted.
+- `ornament.vector` (`VectorOrnaments`): only the three curation-admitted ornaments
+  (`fs-132353` oval frame, `fs-45708` corner, `fs-60061` seal). The other candidates of the
+  ornament library are not imported; neither are the 103 font-bound ornaments of Swift-Fonts.
+
+Not here: line markers (diagram adapter), colour emoji, symbol fonts and flags. Open questions
+on naming against the consuming host, the DocumentMedia projection of tintable SVG and the
+ornament rights are with the platform architecture review; the answers can change the
+manifests before admission, not the files.

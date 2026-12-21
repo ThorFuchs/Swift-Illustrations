@@ -1,0 +1,259 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "ornament.vector",
+    "role": "ornament",
+    "name": "Vector ornaments"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "LicenseRef-Public-Domain",
+    "review": "pending",
+    "note": "Public Domain as displayed by FreeSVG, site policy CC0; creators unknown. Cleared by the source's internal review only; the maintainer's rights review is required before release.",
+    "attribution": "FreeSVG publications by OpenClipart",
+    "notices": [
+      "NOTICE-ornaments.md"
+    ]
+  },
+  "provenance": {
+    "method": "Curation-admitted Standard specimens of the maintainer's ornament library 0.1.0-curation.1; publications unchanged, derivatives source-faithful",
+    "originalsDistributed": true,
+    "source": {
+      "repository": "maintainer ornament library (not public)",
+      "commit": "0f5c1d04367981d81aa2de769b430f7e89d037f8",
+      "path": "catalog/candidates",
+      "catalogSHA256": "e468acff3f4d1a98e52b977b4d906902da1de61bd2712eccf53e127516d1da9d"
+    },
+    "hostOwned": [
+      "placement",
+      "scale",
+      "textInside"
+    ]
+  },
+  "previews": [],
+  "motifs": [
+    {
+      "id": "ornament.fs-132353",
+      "sourceID": "fs-132353",
+      "ordinal": 1,
+      "titles": {
+        "en": "Oval Flourish Frame"
+      },
+      "description": "Open tapering pen curls in a narrow oval band; more air and lighter rhythm than the structural scrollwork set. Useful broad oval content opening.",
+      "variants": [
+        {
+          "name": "vector",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "fs-132353/normalized.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 772,
+              "heightPx": 1000,
+              "byteCount": 76094,
+              "sha256": "cd9a30cd18ff1770ce4110477b9d83034af1606c8a89729891d1b9182d124509",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                772.3031722165755,
+                1000
+              ],
+              "derivedFrom": "669110477accc43a1dedb186754d69002b64f3b256635ea7d9f8353654f491ec"
+            },
+            {
+              "role": "original",
+              "path": "fs-132353/static.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 1424,
+              "heightPx": 1844,
+              "byteCount": 76087,
+              "sha256": "669110477accc43a1dedb186754d69002b64f3b256635ea7d9f8353654f491ec",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                1424,
+                1843.8358
+              ],
+              "derivedFrom": "2b893f0ca4db924dfc035963763c20b719795a993eed1231eac72ef99728812f"
+            },
+            {
+              "role": "original",
+              "path": "fs-132353/source.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 1424,
+              "heightPx": 1844,
+              "byteCount": 76999,
+              "sha256": "2b893f0ca4db924dfc035963763c20b719795a993eed1231eac72ef99728812f",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                1424,
+                1843.8358
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "frame.oval",
+        "flourish"
+      ],
+      "tier": "standard"
+    },
+    {
+      "id": "ornament.fs-45708",
+      "sourceID": "fs-45708",
+      "ordinal": 2,
+      "titles": {
+        "en": "Corner decoration"
+      },
+      "description": "Top-left corner component with stems and leaf branches; leaf grammar dominates curls. Original asymmetry preserved.20mm conservative full-detail raster threshold;10mm exploratory only.",
+      "variants": [
+        {
+          "name": "vector",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "fs-45708/normalized.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 993,
+              "heightPx": 1000,
+              "byteCount": 13130,
+              "sha256": "be657aec262eb201301f812a8a2bd3d797753133f4b07220194710c0f25cefc3",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                992.8775838802635,
+                1000
+              ],
+              "derivedFrom": "e0429565b2ea836052b7f852bd9c1dd72302810546a85dc4ad5f95eff42f13d0"
+            },
+            {
+              "role": "original",
+              "path": "fs-45708/static.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 900,
+              "heightPx": 906,
+              "byteCount": 13084,
+              "sha256": "e0429565b2ea836052b7f852bd9c1dd72302810546a85dc4ad5f95eff42f13d0",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                900,
+                906.45617
+              ],
+              "derivedFrom": "aa6e053071bc06f1cfad9deccfff2708fa72960962a9efa2792dc72aeaa225ab"
+            },
+            {
+              "role": "original",
+              "path": "fs-45708/source.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 900,
+              "heightPx": 906,
+              "byteCount": 14882,
+              "sha256": "aa6e053071bc06f1cfad9deccfff2708fa72960962a9efa2792dc72aeaa225ab",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                900,
+                906.45617
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "corner",
+        "botanical"
+      ],
+      "tier": "standard"
+    },
+    {
+      "id": "ornament.fs-60061",
+      "sourceID": "fs-60061",
+      "ordinal": 3,
+      "titles": {
+        "en": "Simple seal frame"
+      },
+      "description": "Circular white-painted mark field inside repeated radial scallops. Broad simple rim survives small nominal sizes. Preserve white field, black rim and original orientation; scallops do not make octagon.",
+      "variants": [
+        {
+          "name": "vector",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "fs-60061/normalized.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 1000,
+              "heightPx": 993,
+              "byteCount": 2310,
+              "sha256": "d138ed4da71d52fa71f1e00056540a7b5eada3987292057eaa599d7df1301594",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                999.9999999999999,
+                993.3519729540519
+              ],
+              "derivedFrom": "7dd6ea332dc8d41c54e1177acc49895a5ed692e629ff1dbe43025d942728278a"
+            },
+            {
+              "role": "original",
+              "path": "fs-60061/static.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 1665,
+              "heightPx": 1654,
+              "byteCount": 2295,
+              "sha256": "7dd6ea332dc8d41c54e1177acc49895a5ed692e629ff1dbe43025d942728278a",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                1665.098,
+                1654.028
+              ],
+              "derivedFrom": "afd3173d9be9dfae0a54f047b0696113caffa66b7b4a54d53e503becc45a914e"
+            },
+            {
+              "role": "original",
+              "path": "fs-60061/source.svg",
+              "mediaType": "image/svg+xml",
+              "widthPx": 1665,
+              "heightPx": 1654,
+              "byteCount": 2469,
+              "sha256": "afd3173d9be9dfae0a54f047b0696113caffa66b7b4a54d53e503becc45a914e",
+              "evidence": "bytes",
+              "status": "candidate",
+              "viewBox": [
+                0,
+                0,
+                1665.098,
+                1654.028
+              ]
+            }
+          ]
+        }
+      ],
+      "keywords": [
+        "seal.circle",
+        "geometric"
+      ],
+      "tier": "standard"
+    }
+  ]
+}

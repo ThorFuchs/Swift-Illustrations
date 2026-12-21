@@ -292,7 +292,7 @@ struct Document: Codable, Equatable {
     #expect(motifs.count == 192 && Set(motifs.map(\.id)).count == 192)
     #expect(library.editions.allSatisfy { $0.status == .candidate && $0.rights.review == "pending" })
     #expect(library.editions.allSatisfy { library.motifs(in: $0.key).isEmpty })
-    let withNotices = library.editions.filter { $0.rights.notices != nil }.map(\.series.id)
+    let withNotices = headers.filter { $0.rights.notices != nil }.map(\.series.id)
     #expect(withNotices == ["art.seasonal-header.zodiac-celestial-figures", "art.seasonal-header.zodiac-starlight"])
     let fuji = try #require(library.editions.first { $0.series.id == "art.seasonal-header.twelve-faces-of-fuji" })
     #expect(fuji.previews.map(\.role) == ["contact-sheet", "title-specimen", "title-specimen-ja"])
@@ -377,5 +377,85 @@ struct Document: Codable, Equatable {
     reused.path = "images/0-banner.jpg"
     edition.motifs[0].variants[0].layers = [layers[0]]
     edition.motifs[0].variants[0].layers?[0].file = reused
+    #expect(throws: CatalogError.duplicateID("images/0-banner.jpg")) { try edition.validate() }
+}
+
+// MARK: Vector catalogs
+
+@Test func svgHeadersReportTheRootViewBox() throws {
+    let icon = Data(
+        """
+        <!--
+        category: Health
+        -->
+        <svg
+          xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+          viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        ><path d="M8 12h.01" /></svg>
+        """.utf8)
+    #expect(
+        ImageHeader.read(icon)
+            == ImageHeader(mediaType: "image/svg+xml", widthPx: 24, heightPx: 24, hasICCProfile: false))
+    let ornament = Data(
+        """
+        <?xml version='1.0' encoding='utf-8'?>
+        <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772.3031722165755 1000.0"><g/></svg>
+        """.utf8)
+    #expect(ImageHeader.svgViewBox(ornament) == [0, 0, 772.3031722165755, 1000])
+    #expect(ImageHeader.read(ornament)?.widthPx == 772 && ImageHeader.read(ornament)?.heightPx == 1000)
+    #expect(ImageHeader.read(Data("<html><svg viewBox='0 0 1 1'/></html>".utf8)) == nil)
+}
+
+@Test func iconsKeepSemanticNamesAndNeverInventAVariant() throws {
+    let library = try IllustrationLibrary.bundled()
+    let icons = try #require(library.edition(EditionKey(series: "icon.tabler", edition: "1.0.0")))
+    #expect(icons.series.role == "icon" && icons.motifs.count == 611)
+    #expect(icons.motifs.flatMap(\.variants).count == 879)
+    #expect(Set(icons.distributedFiles.map(\.path)).count == 869)
+    #expect(icons.motifs.filter { $0.tier == "core" }.count == 157)
+    #expect(icons.rights.license == "MIT" && icons.rights.notices == ["LICENSE-tabler.txt"])
+    let braille = try #require(icons.motif("accessibility.braille"))
+    #expect(braille.sourceID == "braille" && braille.variants.map(\.name) == ["outline"])
+    #expect(braille.keywords?.contains("tactile") == true)
+    let reference = try library.reference(icons.key, motif: braille.id, policy: .includingCandidates)
+    let filled = IllustrationReference(
+        series: reference.series, edition: reference.edition, motif: reference.motif, variant: "filled")
+    #expect(library.resolve(filled, policy: .includingCandidates).availability == .variantMissing("filled"))
+    let outline = try #require(braille.variant(nil)?.delivery)
+    #expect(
+        outline.mediaType == "image/svg+xml" && outline.viewBox == [0, 0, 24, 24] && outline.sourceID == "TBL-01685")
+    #expect(braille.variant(nil)?.tint == "currentColor")
+    // One drawing under two names, as the curation records it.
+    let save = try #require(icons.motif("actions.save")?.variant(nil)?.delivery)
+    let floppy = try #require(icons.motif("devices.floppyDisk")?.variant(nil)?.delivery)
+    #expect(save == floppy && save.path == "outline/device-floppy.svg")
+}
+
+@Test func ornamentsChainTheirDeliveryToTheRawPublication() throws {
+    let library = try IllustrationLibrary.bundled()
+    let ornaments = try #require(library.edition(EditionKey(series: "ornament.vector", edition: "1.0.0")))
+    #expect(ornaments.motifs.map(\.sourceID) == ["fs-132353", "fs-45708", "fs-60061"])
+    for motif in ornaments.motifs {
+        let variant = try #require(motif.variant(nil))
+        let delivery = try #require(variant.delivery)
+        let staticCopy = try #require(variant.original)
+        let raw = try #require(variant.files.first { $0.sha256 == staticCopy.derivedFrom })
+        #expect(delivery.path?.hasSuffix("normalized.svg") == true && raw.path?.hasSuffix("source.svg") == true)
+        #expect(variant.tint == nil, "ornaments keep their own paint")
+    }
+    #expect(ornaments.rights.notices == ["NOTICE-ornaments.md"])
+}
+
+@Test func onlyRecordsOfOneUpstreamAssetMayShareAFile() throws {
+    var edition = try makeFixture().edition
+    var shared = try #require(edition.motifs[0].variants[0].delivery)
+    shared.sourceID = "UP-1"
+    edition.motifs[0].variants[0].files = [shared]
+    edition.motifs[1].variants[0].files = [shared]
+    try edition.validate()
+    shared.sourceID = nil
+    edition.motifs[0].variants[0].files = [shared]
+    edition.motifs[1].variants[0].files = [shared]
     #expect(throws: CatalogError.duplicateID("images/0-banner.jpg")) { try edition.validate() }
 }
