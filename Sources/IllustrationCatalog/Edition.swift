@@ -316,12 +316,13 @@ public struct Edition: Codable, Hashable, Sendable {
     public var status: ReleaseStatus
     public var rights: Rights
     public var provenance: Provenance
-    public var preview: EditionPreview?
+    /// Browsing images such as a contact sheet or a title specimen. Never selectable.
+    public var previews: [EditionPreview]
     public var motifs: [Motif]
 
     public init(
         series: Series, edition: String, status: ReleaseStatus, rights: Rights, provenance: Provenance,
-        preview: EditionPreview? = nil, motifs: [Motif]
+        previews: [EditionPreview] = [], motifs: [Motif]
     ) {
         format = Self.format
         self.series = series
@@ -329,7 +330,7 @@ public struct Edition: Codable, Hashable, Sendable {
         self.status = status
         self.rights = rights
         self.provenance = provenance
-        self.preview = preview
+        self.previews = previews
         self.motifs = motifs
     }
 
@@ -380,7 +381,7 @@ public struct Edition: Codable, Hashable, Sendable {
                 }
             }
         }
-        if let preview {
+        for preview in previews {
             guard !preview.selectable, preview.file.role == .preview else {
                 throw CatalogError.invalid("\(key): a preview is never selectable")
             }

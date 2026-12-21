@@ -20,7 +20,7 @@ and rhoe.artwork-edition.v2 (per-asset title treatment).
         [--check FILE] [--pixel-check] [--report FILE]
 
 --check compares with an existing file instead of printing. --pixel-check (needs Pillow)
-matches each tile of the edition preview to its delivery file. --report writes the per-item
+matches each tile of every edition preview to its delivery file (needs NumPy too). --report writes the per-item
 qualification report as Markdown.
 """
 import argparse
@@ -154,10 +154,9 @@ def report(edition: dict) -> str:
             f" {delivery['widthPx']}×{delivery['heightPx']} | {delivery['byteCount']} | `{delivery['sha256']}` |"
             f" `{original['sha256'][:16]}…` | x {rect['x']}, y {rect['y']}, w {rect['width']}, h {rect['height']}"
             f" ({area['tone']}) | {area['minContrast']} with {area['proofInk']} | {delivery['status']} |")
-    preview = edition.get("preview")
-    if preview:
+    for preview in edition["previews"]:
         f = preview["file"]
-        lines += ["", f"Preview `{f['path']}` ({f['widthPx']}×{f['heightPx']}, {f['byteCount']} bytes,"
+        lines += ["", f"Preview `{f['path']}` ({preview['role']}, {f['widthPx']}×{f['heightPx']}, {f['byteCount']} bytes,"
                   f" `{f['sha256'][:16]}…`) covers all {len(preview['covers'])} motifs in order;"
                   f" evidence: {preview['coversEvidence']}. It carries captions and is not selectable."]
     lines += [
@@ -173,30 +172,63 @@ def report(edition: dict) -> str:
 
 
 def pixel_check(preview: bytes, deliveries: list) -> list:
-    """Index of the best matching delivery file for each preview tile, in tile order."""
-    import io
-    from PIL import Image, ImageChops, ImageStat
+    """Index of the delivery file shown in each preview tile, in reading order.
 
-    sheet = Image.open(io.BytesIO(preview)).convert("L")
-    thumbs = [Image.open(io.BytesIO(d)).convert("L").resize((180, 60)) for d in deliveries]
-    matches = []
-    columns, pitch, tile = 2, 281, (714, 238)
-    for k in range(len(deliveries)):
-        row, column = divmod(k, columns)
-        x0, y0 = (24 if column == 0 else 762), 24 + pitch * row
+    Needs Pillow and NumPy. The sheet has two columns of 3:1 tiles separated by a gutter at the
+    centre; the tile width comes from the sheet, so captions and headers above or below the
+    tiles do not matter. Each delivery thumbnail is searched in colour down both columns. At
+    its position every other delivery must match at least one grey level worse, no two
+    deliveries may share a tile, and the tiles must show the deliveries in reading order.
+    """
+    import io
+    import numpy as np
+    from PIL import Image
+
+    sheet = Image.open(io.BytesIO(preview)).convert("RGB")
+    scale = 4
+    s = np.asarray(sheet.resize((sheet.width // scale, sheet.height // scale)), dtype=np.float32)
+    gray = s.mean(axis=2)
+    background = float(np.median(np.concatenate([gray[:3, :].ravel(), gray[:, :3].ravel()])))
+    columns = (np.abs(gray - background) > 6).mean(axis=0)
+    used = np.nonzero(columns > 0.05)[0]
+    left, right = int(used[0]), int(used[-1]) + 1
+    a = b = (left + right) // 2
+    while a > left and columns[a - 1] < 0.02:
+        a -= 1
+    while b < right and columns[b] < 0.02:
+        b += 1
+    if b - a < 2:
+        raise SystemExit("preview: no gutter between two tile columns")
+    width = min(a - left, right - b)
+    height = round(width / 3)
+    thumbs = [
+        np.asarray(Image.open(io.BytesIO(d)).convert("RGB").resize((width, height)), dtype=np.float32)
+        for d in deliveries
+    ]
+
+    def error(thumb, x, y):
+        return float(np.abs(s[y:y + height, x:x + width] - thumb).mean())
+
+    found = []
+    for thumb in thumbs:
         best = None
-        for dy in range(-8, 9, 2):
-            for dx in (-4, 0, 4):
-                crop = sheet.crop((x0 + dx, y0 + dy, x0 + dx + tile[0], y0 + dy + tile[1])).resize((180, 60))
-                errors = [ImageStat.Stat(ImageChops.difference(crop, t)).mean[0] for t in thumbs]
-                j = min(range(len(errors)), key=errors.__getitem__)
-                runner_up = sorted(errors)[1]
-                if best is None or errors[j] < best[1]:
-                    best = (j, errors[j], runner_up)
-        if not (best[1] < 4 and best[2] > 3 * best[1] + 4):
-            raise SystemExit(f"preview tile {k + 1}: no unambiguous match ({best})")
-        matches.append(best[0])
-    return matches
+        for x0 in (left, b):
+            for x in (x0 - 1, x0, x0 + 1):
+                if x < 0 or x + width > s.shape[1]:
+                    continue
+                for y in range(0, s.shape[0] - height):
+                    e = error(thumb, x, y)
+                    if best is None or e < best[0]:
+                        best = (e, x, y)
+        found.append(best)
+    for k, (e, x, y) in enumerate(found):
+        others = sorted(error(t, x, y) for j, t in enumerate(thumbs) if j != k)
+        if e > 16 or others[0] < e + 1:
+            raise SystemExit(f"preview: tile of delivery {k + 1} is ambiguous ({e:.1f} vs {others[0]:.1f})")
+    order = sorted(range(len(found)), key=lambda k: (round(found[k][2] / 8), found[k][1]))
+    if len({(x // 8, y // 8) for _, x, y in found}) != len(found):
+        raise SystemExit("preview: two deliveries matched the same tile")
+    return order
 
 
 def main() -> int:
@@ -254,14 +286,40 @@ def main() -> int:
             }],
         })
 
-    preview_bytes = pinned_bytes(args.source, commit, f"{base}/preview.jpg")
-    width, height, icc = jpeg_header(preview_bytes)
-    covers_evidence = "recorded"
-    if args.pixel_check:
-        matches = pixel_check(preview_bytes, deliveries)
-        if matches != list(range(len(deliveries))):
-            raise SystemExit(f"preview tiles map to {matches}")
-        covers_evidence = "pixel-compare"
+    previews = []
+    kinds = [("preview.jpg", "contact-sheet"), ("title-preview.jpg", "title-specimen"),
+             ("japanese-title-preview.jpg", "title-specimen-ja")]
+    for name, role in kinds:
+        try:
+            preview_bytes = pinned_bytes(args.source, commit, f"{base}/{name}")
+        except subprocess.CalledProcessError:
+            continue
+        width, height, icc = jpeg_header(preview_bytes)
+        covers_evidence = "recorded"
+        if args.pixel_check:
+            order = pixel_check(preview_bytes, deliveries)
+            if order != list(range(len(deliveries))):
+                raise SystemExit(f"{name}: tiles show deliveries in order {order}")
+            covers_evidence = "pixel-compare"
+        previews.append({
+            "role": role,
+            "selectable": False,
+            "covers": ids,
+            "coversEvidence": covers_evidence,
+            "embeddedText": True,
+            "file": {
+                "role": "preview",
+                "path": name,
+                "mediaType": "image/jpeg",
+                "widthPx": width,
+                "heightPx": height,
+                "byteCount": len(preview_bytes),
+                "sha256": sha256(preview_bytes),
+                "colorProfile": "embedded-icc-srgb" if icc else "none",
+                "evidence": "bytes",
+                "status": "candidate",
+            },
+        })
 
     provenance = catalog["provenance"]
     listing = subprocess.check_output(["git", "-C", str(args.source), "ls-tree", "--name-only", commit, base + "/"], text=True)
@@ -298,25 +356,7 @@ def main() -> int:
             },
             "hostOwned": ["calendarMapping", "presentationDefaults"],
         },
-        "preview": {
-            "role": "contact-sheet",
-            "selectable": False,
-            "covers": ids,
-            "coversEvidence": covers_evidence,
-            "embeddedText": True,
-            "file": {
-                "role": "preview",
-                "path": "preview.jpg",
-                "mediaType": "image/jpeg",
-                "widthPx": width,
-                "heightPx": height,
-                "byteCount": len(preview_bytes),
-                "sha256": sha256(preview_bytes),
-                "colorProfile": "embedded-icc-srgb" if icc else "none",
-                "evidence": "bytes",
-                "status": "candidate",
-            },
-        },
+        "previews": previews,
         "motifs": motifs,
     }
     text = json.dumps(edition, indent=2, ensure_ascii=False) + "\n"

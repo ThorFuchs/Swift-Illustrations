@@ -31,38 +31,40 @@
       "presentationDefaults"
     ]
   },
-  "preview": {
-    "role": "contact-sheet",
-    "selectable": false,
-    "covers": [
-      "art.seasonal-header.botanical-watercolor.01",
-      "art.seasonal-header.botanical-watercolor.02",
-      "art.seasonal-header.botanical-watercolor.03",
-      "art.seasonal-header.botanical-watercolor.04",
-      "art.seasonal-header.botanical-watercolor.05",
-      "art.seasonal-header.botanical-watercolor.06",
-      "art.seasonal-header.botanical-watercolor.07",
-      "art.seasonal-header.botanical-watercolor.08",
-      "art.seasonal-header.botanical-watercolor.09",
-      "art.seasonal-header.botanical-watercolor.10",
-      "art.seasonal-header.botanical-watercolor.11",
-      "art.seasonal-header.botanical-watercolor.12"
-    ],
-    "coversEvidence": "pixel-compare",
-    "embeddedText": true,
-    "file": {
-      "role": "preview",
-      "path": "preview.jpg",
-      "mediaType": "image/jpeg",
-      "widthPx": 1496,
-      "heightPx": 1712,
-      "byteCount": 560900,
-      "sha256": "facfe5abdb904949ec3cd117939fdff05754d5614af28b5d1599199e49be6221",
-      "colorProfile": "embedded-icc-srgb",
-      "evidence": "bytes",
-      "status": "candidate"
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.botanical-watercolor.01",
+        "art.seasonal-header.botanical-watercolor.02",
+        "art.seasonal-header.botanical-watercolor.03",
+        "art.seasonal-header.botanical-watercolor.04",
+        "art.seasonal-header.botanical-watercolor.05",
+        "art.seasonal-header.botanical-watercolor.06",
+        "art.seasonal-header.botanical-watercolor.07",
+        "art.seasonal-header.botanical-watercolor.08",
+        "art.seasonal-header.botanical-watercolor.09",
+        "art.seasonal-header.botanical-watercolor.10",
+        "art.seasonal-header.botanical-watercolor.11",
+        "art.seasonal-header.botanical-watercolor.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 560900,
+        "sha256": "facfe5abdb904949ec3cd117939fdff05754d5614af28b5d1599199e49be6221",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
     }
-  },
+  ],
   "motifs": [
     {
       "id": "art.seasonal-header.botanical-watercolor.01",

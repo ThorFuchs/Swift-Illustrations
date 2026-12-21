@@ -24,7 +24,8 @@ import Testing
     let expected = (1...12).map { String(format: "art.seasonal-header.botanical-watercolor.%02d", $0) }
     #expect(edition.motifs.map(\.id) == expected)
     #expect(edition.status == .candidate && edition.rights.review == "pending")
-    #expect(edition.preview?.covers == expected && edition.preview?.selectable == false)
+    #expect(edition.previews.count == 1)
+    #expect(edition.previews[0].covers == expected && !edition.previews[0].selectable)
     for motif in edition.motifs {
         let variant = try #require(motif.variant(nil))
         let delivery = try #require(variant.delivery)
@@ -224,23 +225,25 @@ struct Document: Codable, Equatable {
     var sheet = file
     sheet.role = .preview
     sheet.path = "preview.jpg"
-    edition.preview = EditionPreview(
-        role: "contact-sheet", selectable: false, covers: ["test.series.a", "test.series.zzz"],
-        coversEvidence: "recorded", embeddedText: true, file: sheet)
+    edition.previews = [
+        EditionPreview(
+            role: "contact-sheet", selectable: false, covers: ["test.series.a", "test.series.zzz"],
+            coversEvidence: "recorded", embeddedText: true, file: sheet)
+    ]
     #expect(throws: CatalogError.invalid("test.series@1.0.0 preview covers unknown motif test.series.zzz")) {
         try edition.validate()
     }
-    edition.preview?.covers = ["test.series.a", "test.series.a"]
+    edition.previews[0].covers = ["test.series.a", "test.series.a"]
     #expect(throws: CatalogError.invalid("test.series@1.0.0 preview covers a motif twice")) { try edition.validate() }
-    edition.preview?.covers = ["test.series.a", "test.series.b"]
-    edition.preview?.selectable = true
+    edition.previews[0].covers = ["test.series.a", "test.series.b"]
+    edition.previews[0].selectable = true
     #expect(throws: CatalogError.invalid("test.series@1.0.0: a preview is never selectable")) {
         try edition.validate()
     }
-    edition.preview?.selectable = false
-    edition.preview?.file.path = file.path
+    edition.previews[0].selectable = false
+    edition.previews[0].file.path = file.path
     #expect(throws: CatalogError.duplicateID(file.path ?? "")) { try edition.validate() }
-    edition.preview = nil
+    edition.previews = []
 
     edition.motifs[0].variants[0].placement = Placement(
         aspectRatio: [2, 1], focalPoint: NormalizedPoint(x: 0.5, y: 0.5))

@@ -12,15 +12,15 @@ Ready:
   model decodes and validates all 192 records with no duplicate ID.
 - Per-asset title areas, tones, proof inks and measured contrast map to `Placement.safeAreas`.
 - `LICENSE-d3-celestial.txt` of the two zodiac editions is recorded under `rights.notices`.
+- `--pixel-check` finds the tiles of any two-column contact sheet: all 31 previews of the 16
+  editions (`preview.jpg`, `title-preview.jpg`, the Fuji `japanese-title-preview.jpg`) map
+  to their twelve delivery files in reading order and are recorded as non-selectable previews.
 
 Still to do, per edition:
 
-1. Make the preview tile check independent of the Botanical contact-sheet geometry (the other
-   previews use other grids, so `--pixel-check` cannot match them yet). Also record
-   `title-preview.jpg` as a second non-selectable preview.
-2. Add `Sources/IllustrationCatalog/Catalog/<edition>-1.0.0.json`, a media target
+1. Add `Sources/IllustrationCatalog/Catalog/<edition>-1.0.0.json`, a media target
    `Sources/<Edition>/Media` and a product, copy the third-party notice next to the files.
-3. Extend the per-item qualification report, the provenance CI job and client 2's pattern
+2. Extend the per-item qualification report, the provenance CI job and client 2's pattern
    (one client per edition is not needed; one table-driven test over all media products is).
 
 Open decision before step 2: every SwiftPM consumer clones the whole repository, also for the

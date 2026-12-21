@@ -55,7 +55,7 @@ jobs:
           path: source
           fetch-depth: 0
           persist-credentials: false
-      - run: python3 -m pip install --user --break-system-packages pillow==13.0.0
+      - run: python3 -m pip install --user --break-system-packages pillow==13.0.0 numpy==2.5.3
       - name: Re-import Botanical Watercolor and compare
         run: |
           python3 Tools/import_artwork_edition.py --source source \

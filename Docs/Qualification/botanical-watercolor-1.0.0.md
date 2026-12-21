@@ -23,7 +23,7 @@ Every delivery file was read at that commit and checked for byte count, SHA-256,
 | `art.seasonal-header.botanical-watercolor.11` | `images/11-november.jpg` | image/jpeg | 2172×724 | 445601 | `164249c121494e9c82014f976880707dd2f804d8dcf64a845eff0ec7c21867bc` | `443d42db646b10b7…` | x 0.34, y 0.2, w 0.32, h 0.6 (light) | 10.296 with #282D25 | candidate |
 | `art.seasonal-header.botanical-watercolor.12` | `images/12-december.jpg` | image/jpeg | 2172×724 | 505098 | `e7c9f38145b0af5092254207cdee17af652db4276d270cea49ce7b2745ac14de` | `c6a2c009bf7a879c…` | x 0.34, y 0.2, w 0.32, h 0.6 (light) | 10.244 with #282D25 | candidate |
 
-Preview `preview.jpg` (1496×1712, 560900 bytes, `facfe5abdb904949…`) covers all 12 motifs in order; evidence: pixel-compare. It carries captions and is not selectable.
+Preview `preview.jpg` (contact-sheet, 1496×1712, 560900 bytes, `facfe5abdb904949…`) covers all 12 motifs in order; evidence: pixel-compare. It carries captions and is not selectable.
 
 ## Release blockers
 

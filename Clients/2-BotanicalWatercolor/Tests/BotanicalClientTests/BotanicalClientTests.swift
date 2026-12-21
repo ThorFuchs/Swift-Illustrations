@@ -30,7 +30,7 @@ func mediaCopy() throws -> DirectoryMedia {
         #expect(resolved.data.map(illustrationSHA256) == reference.sha256)
         #expect(resolved.data.flatMap(ImageHeader.read)?.widthPx == 2172)
     }
-    #expect(host.library.edition(BotanicalWatercolor.key)?.preview?.selectable == false)
+    #expect(host.library.edition(BotanicalWatercolor.key)?.previews.allSatisfy { !$0.selectable } == true)
 }
 
 @Test func aMissingVariantStaysVisible() throws {
