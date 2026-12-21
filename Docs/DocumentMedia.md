@@ -16,6 +16,7 @@ depend on Swift-Styles. The core package only writes that manifest
 | `catalogRevision` | edition version + source commit, e.g. `1.0.0+d9ffd41` |
 | item `id` | motif ID, e.g. `art.seasonal-header.botanical-watercolor.01` |
 | item `title`, `accessibilityLabel` | English editorial title, editorial description |
+| item `keywords` | motif keywords, where the source has them (icons: the upstream tags) |
 | item `status` | `admitted` only when the edition and file are admitted, else `candidate` |
 | item `license`, `provenance` | rights license; method, source repository, path and commit |
 | variant `name`, `file`, `sha256`, `mediaType`, `width`, `height`, `bytes` | delivery file, `role: "original"` |
@@ -45,3 +46,24 @@ status, and the registry's `admitting` decides whether they are shown.
 - **Content check:** `MediaRegistry.illustrations(admitting:)` reads the image header; a media
   type or pixel size that differs from the manifest is `invalidContent`.
 - The style never names, replaces or recolors a motif.
+
+## Icons and ornaments
+
+The optional `TablerIcons` (`icon.tabler`) and `VectorOrnaments` (`ornament.vector`) products
+register through the same adapter; there is no separate icon provider contract. Client 3 covers
+them in `VectorCatalogInteropTests`:
+
+- **Default selection:** no candidates; the candidate view lists all 611 icons and 3 ornaments.
+- **Missing filled icon:** `variantMissing("filled")`; no other drawing stands in.
+- **Shared file:** `actions.save` and `devices.floppyDisk` store the same digest under their
+  own IDs, and both IDs survive the round trip to `IllustrationReference`.
+- **Digest:** a changed SVG is `digestMismatch`.
+- **Provider missing:** the stored icon or ornament reference stays as saved.
+- **Own paint:** ornaments have no `tint`; the seal is delivered as `normalized.svg` with its
+  white ground. Raw and static files stay provenance records and are never selected, also
+  when the delivery file is missing (`fileMissing`).
+
+Contract version 1 carries `image/svg+xml` with `width`/`height` as the rounded viewBox extent.
+It has no field yet for the full `viewBox` (origin included) or for `tint`; both stay in the
+catalog (`IllustrationFile.viewBox`, `Variant.tint`). A generic renderer needs them as optional
+DocumentMedia metadata, added in Swift-Styles together with the export and a read-back test.
