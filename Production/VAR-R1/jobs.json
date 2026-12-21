@@ -20,9 +20,10 @@
     "printMinimumPx": [
       1600,
       2400
-    ]
+    ],
+    "upscale": "generate at the largest available size, then enlarge to at least printMinimumPx; record the step"
   },
-  "delivery": "JPEG quality 92, 4:4:4, embedded sRGB ICC; PNG master recorded by digest only",
+  "delivery": "JPEG quality 92, 4:4:4, embedded sRGB ICC, encoded from the upscaled master; generated and upscaled PNG masters recorded by digest only",
   "jobs": [
     {
       "id": "gentle-wildlife.portrait-2x3.01",

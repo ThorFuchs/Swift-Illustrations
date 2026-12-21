@@ -8,10 +8,13 @@ using the job's prompt and attaching only the job's reference banner. Compose ea
 the portrait; never crop, extend or outpaint the banner. Start with February (red squirrel),
 April (blue tit) and August (field hamster), check them, then continue with the other nine.
 
-Encode each accepted master as JPEG quality 92, 4:4:4, with an embedded sRGB ICC profile, at the
-job's `outputPath`. Do not commit the PNG masters; record their SHA-256, the verbatim prompt and
-the reference digest in `Production/VAR-R1/records/gentle-wildlife-portrait-2x3.json`. Run
-`python3 Tools/check_variant_delivery.py Production/VAR-R1/jobs.json --target screen` until it
+Generate at the largest size ImageGen offers for 2:3. Upscale each accepted master to at least
+1600 × 2400 (enlarge only, no repainting), then encode the upscaled master as JPEG quality 92,
+4:4:4, with an embedded sRGB ICC profile, at the job's `outputPath`. Do not commit PNG masters;
+record the verbatim prompt, the reference digest, the generated master's SHA-256 and size, and
+the upscaler, its version, the factor and the upscaled master's SHA-256 in
+`Production/VAR-R1/records/gentle-wildlife-portrait-2x3.json`. Run
+`python3 Tools/check_variant_delivery.py Production/VAR-R1/jobs.json` (print target) until it
 passes, and look at every warning. Measure a focal point per picture.
 
 Return a draft PR with the pictures, the record and the check report. Do not write the 1.1.0

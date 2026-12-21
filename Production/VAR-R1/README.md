@@ -39,17 +39,27 @@ calendar). With only `banner-3x1`, a 2:3, 3:4, 1:1 or 7:1 zone gets `nil`, which
 - **Data path as today:** delivery JPEG quality 92, 4:4:4, embedded sRGB ICC; the generated PNG
   master is recorded by SHA-256 only and not committed; `evidence: bytes`; status `candidate`
   until the rights review. Each variant gets a `focalPoint`, measured on the delivered picture.
-- **Prompts are provenance.** Record the verbatim prompt, the reference digests and the master
-  digest of every accepted picture in `records/<edition>-<variant>.json`.
+- **Prompts are provenance.** Record the verbatim prompt, the reference digests, the generated
+  master digest and the upscale step (see Resolution) of every accepted picture in
+  `records/<edition>-<variant>.json`.
 
 ## Resolution
 
 The 1.0.0 banners were generated at 2172 × 724. A generator at the same budget gives about
-1024 × 1536 for 2:3, which meets the screen minimum but not print. Print needs either a native
-render at the print size or a recorded upscale step (master digest → upscaled master digest →
-delivery). The check tool reports both targets: `--target screen` for the pilot review,
-`--target print` (default) for the release. Which route counts for print is the maintainer's
-decision before wave 2.
+1024 × 1536 for 2:3, which meets the screen minimum but not print.
+
+**Decision (maintainer, 2026-12-21): generate at the largest size the generator offers, then
+upscale.** The upscale is its own recorded step:
+
+- generated PNG master: SHA-256, size, prompt (not committed);
+- upscaled PNG master: SHA-256, size, upscaler name and version, scale factor (not committed);
+- delivery JPEG encoded from the upscaled master: `derivedFrom` is the upscaled master's digest,
+  and the record links that master to the generated one.
+
+The upscale only enlarges: no repainting, outpainting, recomposition or added detail beyond
+what the upscaler infers from the picture. The check tool reports both targets:
+`--target screen` for the review of the generated pictures, `--target print` (default) for the
+upscaled deliveries that enter the release.
 
 ## Order
 
