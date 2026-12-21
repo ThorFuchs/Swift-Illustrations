@@ -7,7 +7,7 @@ let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition
 
 @Test func theCatalogIsBrowsableWithoutMedia() throws {
     let library = try IllustrationLibrary.bundled()
-    #expect(library.series.count == 18 && library.series.map(\.id).contains(key.series))
+    #expect(library.series.count == 20 && library.series.map(\.id).contains(key.series))
     #expect(ModelOnly.rows(library, key, policy: .admittedOnly).isEmpty, "a candidate is not offered by default")
     let rows = ModelOnly.rows(library, key, policy: .includingCandidates)
     #expect(rows.count == 12)

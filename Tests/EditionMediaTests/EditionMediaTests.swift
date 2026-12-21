@@ -14,8 +14,10 @@ import NordicLight
 import OldAppleTree
 import PolarLights
 import SeasonalHarvest
+import TablerIcons
 import Testing
 import TwelveFacesOfFuji
+import VectorOrnaments
 import WoodlandBrook
 import WoodlandWhispers
 import YellowRiverMonths
@@ -42,6 +44,8 @@ let installed: [(EditionKey, DirectoryMedia)] = [
     (ZodiacStarlight.key, ZodiacStarlight.media),
     (YellowRiverSolarTerms.key, YellowRiverSolarTerms.media),
     (YellowRiverMonths.key, YellowRiverMonths.media),
+    (TablerIcons.key, TablerIcons.media),
+    (VectorOrnaments.key, VectorOrnaments.media),
 ]
 
 @Test func everyCatalogEditionHasExactlyOneMediaProduct() throws {

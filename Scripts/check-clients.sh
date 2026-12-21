@@ -5,7 +5,7 @@ set -eu
 cd "$(dirname "$0")/.."
 
 (cd Clients/1-ModelOnly && swift test)
-images=$(find Clients/1-ModelOnly/.build -name '*.jpg' -o -name '*.png' | wc -l | tr -d ' ')
+images=$(find Clients/1-ModelOnly/.build -name '*.jpg' -o -name '*.png' -o -name '*.svg' | wc -l | tr -d ' ')
 if [ "$images" != "0" ]; then
     echo "the model client build contains $images image files" >&2
     exit 1
