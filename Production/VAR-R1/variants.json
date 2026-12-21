@@ -1,0 +1,52 @@
+{
+  "schema": "swift-illustrations.variant-profiles/1",
+  "issue": "https://github.com/ThorFuchs/Swift-Illustrations/issues/6",
+  "maxDiscardedByHost": 0.45,
+  "profiles": [
+    {
+      "name": "banner-3x1",
+      "aspectRatio": [3, 1],
+      "priority": "high",
+      "exists": true,
+      "covers": {"2:1": 0.333, "4:1": 0.25, "5:1": 0.4},
+      "minimumPx": {"print": [3600, 1200], "screen": [2172, 724]},
+      "composition": "Mass at both outer edges, quiet light middle for an optional title area. Existing 1.0.0 deliveries stay; only the print resolution is new.",
+      "keepOut": null,
+      "safeAreas": "title, measured as in 1.0.0"
+    },
+    {
+      "name": "portrait-2x3",
+      "aspectRatio": [2, 3],
+      "priority": "high",
+      "exists": false,
+      "covers": {"3:4": 0.111, "1:1": 0.333},
+      "minimumPx": {"print": [1600, 2400], "screen": [1024, 1536]},
+      "composition": "Recomposed, never cut from the banner. Motif centred, colour running off every edge, no one-sided paper vignette, no title space: the heading sits outside the picture.",
+      "keepOut": "The subject stays whole inside the central square y 0.17-0.83, so a 1:1 crop keeps it.",
+      "safeAreas": "none"
+    },
+    {
+      "name": "banner-5x1",
+      "aspectRatio": [5, 1],
+      "priority": "medium",
+      "exists": false,
+      "covers": {"7:1": 0.286, "4:1": 0.2},
+      "minimumPx": {"print": [3600, 720], "screen": [2400, 480]},
+      "composition": "Recomposed. Mass at both outer edges like the 3:1 banner, quiet middle.",
+      "keepOut": "Nothing important in the top or bottom 10 %, so a 7:1 crop keeps it.",
+      "safeAreas": "title, measured on the delivered file"
+    },
+    {
+      "name": "square-1x1",
+      "aspectRatio": [1, 1],
+      "priority": "low",
+      "exists": false,
+      "optional": true,
+      "covers": {"3:4": 0.25},
+      "minimumPx": {"print": [2000, 2000], "screen": [1200, 1200]},
+      "composition": "Only if 1:1 cut from portrait-2x3 does not hold for year tiles. Motif centred, no title space.",
+      "keepOut": null,
+      "safeAreas": "none"
+    }
+  ]
+}
