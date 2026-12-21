@@ -28,6 +28,7 @@ public enum DocumentMediaManifest {
         var provenance: String
         var version: String
         var status: String
+        var keywords: [String]?
         var accessibilityLabel: String
         var variants: [Variant]
     }
@@ -66,7 +67,7 @@ public enum DocumentMediaManifest {
             return Item(
                 id: motif.id, title: motif.titles?["en"] ?? motif.description, license: edition.rights.license,
                 provenance: provenance, version: edition.edition, status: admitted ? "admitted" : "candidate",
-                accessibilityLabel: motif.description, variants: variants)
+                keywords: motif.keywords, accessibilityLabel: motif.description, variants: variants)
         }
         let catalogRevision = edition.provenance.source.map { "\(edition.edition)+\($0.commit.prefix(7))" }
         let manifest = Manifest(

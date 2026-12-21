@@ -2,8 +2,9 @@
 // SPDX-License-Identifier: Apache-2.0
 import PackageDescription
 
-// The Botanical Watercolor edition registered as an offline provider of Swift-Styles
-// DocumentMedia. Swift-Styles is pinned to DocumentMedia contract version 1 (18fa8ce).
+// The Botanical Watercolor edition and the optional icon and ornament catalogs registered as
+// offline providers of Swift-Styles DocumentMedia. Swift-Styles is pinned to DocumentMedia contract
+// version 1 (18fa8ce).
 let package = Package(
     name: "DocumentMediaInterop",
     platforms: [.macOS(.v15), .iOS(.v18)],
@@ -26,6 +27,8 @@ let package = Package(
                 "IllustrationDocumentMedia",
                 .product(name: "IllustrationCatalog", package: "Swift-Illustrations"),
                 .product(name: "BotanicalWatercolor", package: "Swift-Illustrations"),
+                .product(name: "TablerIcons", package: "Swift-Illustrations"),
+                .product(name: "VectorOrnaments", package: "Swift-Illustrations"),
                 .product(name: "DocumentMedia", package: "Swift-Styles"),
             ]),
     ],

@@ -111,7 +111,7 @@ unless the host opts in.
 | --- | --- |
 | [`Clients/1-ModelOnly`](Clients/1-ModelOnly) | Catalog only: browse, choose, resolve to metadata, reopen. The build must contain no image file. |
 | [`Clients/2-BotanicalWatercolor`](Clients/2-BotanicalWatercolor) | Exactly one series with its real files: offline selection, missing variant, changed file, duplicate ID, reopening with the same revision, missing IDs kept. Runnable: `swift run botanical-example 3`. |
-| [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | The edition registered as a Swift-Styles `OfflineMediaProvider` (Swift-Styles DocumentMedia contract v1, pinned at `18fa8ce`), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
+| [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | The Botanical edition and both vector catalogs registered as Swift-Styles `OfflineMediaProvider`s (Swift-Styles DocumentMedia contract v1, pinned at `18fa8ce`), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
 
 ```sh
 swift test
