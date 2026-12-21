@@ -109,6 +109,8 @@ public enum FileRole: String, Codable, Hashable, Sendable {
     case original
     /// A browsing image such as a contact sheet. Never selectable.
     case preview
+    /// An optional overlay drawn on top of a delivery file, such as an inscription plate.
+    case layer
 }
 
 /// Whether a file's properties were checked against its bytes or only taken from a record.
@@ -229,17 +231,49 @@ public struct Placement: Codable, Hashable, Sendable {
     public func safeArea(_ role: String) -> SafeArea? { safeAreas.first { $0.role == role } }
 }
 
+/// An optional overlay for a variant, such as a typeset inscription plate.
+///
+/// A layer is decoration, never the semantic heading: `text` says what the plate shows, for
+/// review and accessibility, and the host keeps its own heading outside the artwork. Where the
+/// plate sits is part of the host's composition, not of the layer.
+public struct Layer: Codable, Hashable, Sendable {
+    /// What the layer is, such as `inscription`.
+    public var role: String
+    /// BCP 47 tag of the script the plate is set in, such as `zh-Hant`.
+    public var language: String
+    /// The characters the plate shows.
+    public var text: String
+    /// `false`: the host shows it only on explicit opt-in.
+    public var defaultVisible: Bool
+    public var file: IllustrationFile
+
+    public init(role: String, language: String, text: String, defaultVisible: Bool, file: IllustrationFile) {
+        self.role = role
+        self.language = language
+        self.text = text
+        self.defaultVisible = defaultVisible
+        self.file = file
+    }
+}
+
 /// A named rendition of a motif.
 public struct Variant: Codable, Hashable, Sendable {
     public var name: String
     public var placement: Placement?
     public var files: [IllustrationFile]
+    /// Optional overlays. Two layers may share one file, for example where the Simplified
+    /// and Traditional characters agree.
+    public var layers: [Layer]?
 
-    public init(name: String, placement: Placement? = nil, files: [IllustrationFile]) {
+    public init(name: String, placement: Placement? = nil, files: [IllustrationFile], layers: [Layer]? = nil) {
         self.name = name
         self.placement = placement
         self.files = files
+        self.layers = layers
     }
+
+    /// The layers of one role, such as `inscription`, by language.
+    public func layers(_ role: String) -> [Layer] { (layers ?? []).filter { $0.role == role } }
 
     /// The bytes a document shows.
     public var delivery: IllustrationFile? { files.first { $0.role == .delivery && $0.isDistributed } }
@@ -250,9 +284,30 @@ public struct Variant: Codable, Hashable, Sendable {
     }
 }
 
+/// A motif whose picture another motif contributes to, such as the side of a composite.
+public struct Component: Codable, Hashable, Sendable {
+    /// The contributing motif, possibly in another edition of the library.
+    public var motif: String
+    /// SHA-256 of that motif's delivery file the composite was built from.
+    public var sha256: String
+    /// Which part of the composite it supplies, such as `left` or `right`.
+    public var region: String
+
+    public init(motif: String, sha256: String, region: String) {
+        self.motif = motif
+        self.sha256 = sha256
+        self.region = region
+    }
+}
+
 /// A motif with a stable ID across editions.
 public struct Motif: Codable, Hashable, Sendable {
     public var id: String
+    /// The ID the source used, where it was local to its catalog, such as `01-lichun`.
+    public var sourceID: String?
+    /// The motifs a composite was built from. A library checks that each exists and still has
+    /// the recorded delivery digest.
+    public var composedOf: [Component]?
     /// Order inside the edition. It carries no calendar meaning.
     public var ordinal: Int
     /// Editorial titles by BCP 47 language tag, as recorded in the source. The host picks the
@@ -264,9 +319,12 @@ public struct Motif: Codable, Hashable, Sendable {
     public var variants: [Variant]
 
     public init(
-        id: String, ordinal: Int, titles: [String: String]? = nil, description: String, variants: [Variant]
+        id: String, sourceID: String? = nil, composedOf: [Component]? = nil, ordinal: Int,
+        titles: [String: String]? = nil, description: String, variants: [Variant]
     ) {
         self.id = id
+        self.sourceID = sourceID
+        self.composedOf = composedOf
         self.ordinal = ordinal
         self.titles = titles
         self.description = description
@@ -357,7 +415,7 @@ public struct Edition: Codable, Hashable, Sendable {
         guard !motifs.isEmpty else { throw CatalogError.invalid("\(key): no motifs") }
         var ids = Set<String>()
         var ordinals = Set<Int>()
-        var paths = Set<String>()
+        var paths: [String: IllustrationFile] = [:]
         for motif in motifs {
             guard !motif.id.isEmpty else { throw CatalogError.invalid("\(key): empty motif ID") }
             guard ids.insert(motif.id).inserted else { throw CatalogError.duplicateID(motif.id) }
@@ -375,6 +433,13 @@ public struct Edition: Codable, Hashable, Sendable {
                 }
                 for file in variant.files {
                     try Self.check(file, in: "\(motif.id)/\(variant.name)", status: status, paths: &paths)
+                }
+                for layer in variant.layers ?? [] {
+                    let context = "\(motif.id)/\(variant.name) \(layer.role) \(layer.language)"
+                    guard layer.file.role == .layer, layer.file.isDistributed, !layer.text.isEmpty else {
+                        throw CatalogError.invalid("\(context): a layer needs a distributed layer file and its text")
+                    }
+                    try Self.check(layer.file, in: context, status: status, paths: &paths)
                 }
                 if let placement = variant.placement, let delivery = deliveries.first {
                     try Self.check(placement, of: delivery, in: "\(motif.id)/\(variant.name)")
@@ -417,7 +482,7 @@ public struct Edition: Codable, Hashable, Sendable {
     }
 
     private static func check(
-        _ file: IllustrationFile, in context: String, status: ReleaseStatus, paths: inout Set<String>
+        _ file: IllustrationFile, in context: String, status: ReleaseStatus, paths: inout [String: IllustrationFile]
     ) throws {
         guard file.sha256.count == 64, file.sha256.allSatisfy({ $0.isHexDigit && !$0.isUppercase }) else {
             throw CatalogError.invalid("\(context): SHA-256 must be 64 lowercase hex digits")
@@ -432,7 +497,11 @@ public struct Edition: Codable, Hashable, Sendable {
         guard let path = file.path, isSafeRelativePath(path) else {
             throw CatalogError.invalid("\(context): unsafe path \(file.path ?? "nil")")
         }
-        guard paths.insert(path).inserted else { throw CatalogError.duplicateID(path) }
+        if let earlier = paths[path] {
+            // Only layers may share bytes, and only when both records describe the same file.
+            guard earlier.role == .layer, earlier == file else { throw CatalogError.duplicateID(path) }
+        }
+        paths[path] = file
     }
 }
 

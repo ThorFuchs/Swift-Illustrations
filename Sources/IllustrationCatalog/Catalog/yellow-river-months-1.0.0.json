@@ -1,0 +1,501 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "solar-terms.yellow-river.months",
+    "role": "solar-term.gregorian-month",
+    "name": "Yellow River Seasons · Gregorian months"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer and native-language, artwork and cultural review are required before release.",
+    "attribution": "built-in ImageGen, 24 independent term generations from one project-owned style anchor; months composed from two term artworks each"
+  },
+  "provenance": {
+    "method": "built-in ImageGen",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/CalendarArt/solar-terms/yellow-river/v1",
+      "catalogSHA256": "d7409dc2bd303496f800e95615cf0846225a49966bbe6c21ec6f5b886051a664",
+      "qualificationSHA256": "7e4305818e4fe41d905c1452613b899338427a1714f9b2b9e9c4fa0a4171cd52",
+      "promptRecord": "Assets/CalendarArt/solar-terms/yellow-river/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "calendarSelection",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "solar-terms.yellow-river.months.01",
+        "solar-terms.yellow-river.months.02",
+        "solar-terms.yellow-river.months.03",
+        "solar-terms.yellow-river.months.04",
+        "solar-terms.yellow-river.months.05",
+        "solar-terms.yellow-river.months.06",
+        "solar-terms.yellow-river.months.07",
+        "solar-terms.yellow-river.months.08",
+        "solar-terms.yellow-river.months.09",
+        "solar-terms.yellow-river.months.10",
+        "solar-terms.yellow-river.months.11",
+        "solar-terms.yellow-river.months.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview-months.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1686,
+        "heightPx": 2050,
+        "byteCount": 644677,
+        "sha256": "2a661c176a4191d2f7f04a22a5c119012f1adbd3336bf0ee329f47690b7cecfa",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "solar-terms.yellow-river.months.01",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.23-xiaohan",
+          "sha256": "3f5a00644ef4213d832454fa46b438e959df5ecce6c4fe8566928c5f7c15ef79",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.24-dahan",
+          "sha256": "b886be34d89f9037d4c60366152a31a307c85470a8869c87b4388b10ae6344e7",
+          "region": "right"
+        }
+      ],
+      "ordinal": 1,
+      "description": "Left half from Minor Cold, right half from Major Cold, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/01.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 397643,
+              "sha256": "c5c89c843e4d37eed4056334fbe7630a636c091e9b2e12d5b3f785e2d69567b5",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.02",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.01-lichun",
+          "sha256": "2288ffb95eef0cac9d56cf53dd6033bbb204d4872bdb93702cf339034d3db7cd",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.02-yushui",
+          "sha256": "3237a232c632edd1d5ae15b754524e43c4c5395409ccf680d2a2d28d2ff8954a",
+          "region": "right"
+        }
+      ],
+      "ordinal": 2,
+      "description": "Left half from Beginning of Spring, right half from Rain Water, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/02.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 384609,
+              "sha256": "7afc05f34f3eaad20980528a6394a608dd512019a337533f05d80561bb267e23",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.03",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.03-jingzhe",
+          "sha256": "5270cf958047da6c3086aeb687c0b1c636ab4f4138b985211d6560c2cb046a9a",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.04-chunfen",
+          "sha256": "afd58bf7e1e225c4af98f43986d339228954e64538cbef89e0d4166621730289",
+          "region": "right"
+        }
+      ],
+      "ordinal": 3,
+      "description": "Left half from Awakening of Insects, right half from Spring Equinox, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/03.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 429100,
+              "sha256": "81b3ebab676f7d427af0760bc59acaea0b3008ee494d1279308e715f1f6902e3",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.04",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.05-qingming",
+          "sha256": "aa3a73f0552ebbc4e30e8288f2c7761af6d5f05540583e8a8b135b68b1120cea",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.06-guyu",
+          "sha256": "d22c2167b6a9b08d1e49d23de03c36c169df5d8791a1c07c05866d73fcc5c0ec",
+          "region": "right"
+        }
+      ],
+      "ordinal": 4,
+      "description": "Left half from Clear and Bright, right half from Grain Rain, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/04.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 432483,
+              "sha256": "5d0f7fa7617d367b1ff0fc84a271a9ae3159b65fd238ef98927c738dbdbf788d",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.05",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.07-lixia",
+          "sha256": "b072bbd43f3a42b2a29e8354bab8c415a0fc289cc79fcd3845e677352594fd00",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.08-xiaoman",
+          "sha256": "0b4a8831b7ba5b19a014467ea72dd38cd07aa5355881f31d67e0e2c00137abd0",
+          "region": "right"
+        }
+      ],
+      "ordinal": 5,
+      "description": "Left half from Beginning of Summer, right half from Grain Buds, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/05.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 409008,
+              "sha256": "1f1bc26208b73f9f4481a322caaf6b5e60dcd5aee5b72482c06e32685ee7277d",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.06",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.09-mangzhong",
+          "sha256": "1b6fbcdc091aef826234744e798b12731d78c9a325ecf3c94e7d413e148b45bb",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.10-xiazhi",
+          "sha256": "52bd334210f159347d18dbbaffb133579de609c47236bd5ab1cbeb3fc070e755",
+          "region": "right"
+        }
+      ],
+      "ordinal": 6,
+      "description": "Left half from Grain in Ear, right half from Summer Solstice, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/06.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 438247,
+              "sha256": "a083b9bce383f25a2e036b54af6f2e18e6f60fb79a57d08639129af96cdf6fd5",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.07",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.11-xiaoshu",
+          "sha256": "b552c45696bdcf4a1bdbe9c9f385ab851e58ffccfb4b9dacb28d909eb83e95e4",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.12-dashu",
+          "sha256": "ef385a5894181b30fbe8e403d5817ddab2055ae5532cc9583a0024eb33be15fe",
+          "region": "right"
+        }
+      ],
+      "ordinal": 7,
+      "description": "Left half from Minor Heat, right half from Major Heat, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/07.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 414055,
+              "sha256": "8299489b99c409a737d610677315a3970674a4fddea5529b697e9d1f856abce9",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.08",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.13-liqiu",
+          "sha256": "a222c6181544cdf53f9c293484da2044d5a4b5cef52c3ba1ffa3920cc46da2ba",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.14-chushu",
+          "sha256": "66b38116de7b661227e945ee6b51bb0efe21cdd8c53285a9f82482337fae6c65",
+          "region": "right"
+        }
+      ],
+      "ordinal": 8,
+      "description": "Left half from Beginning of Autumn, right half from End of Heat, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/08.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 415978,
+              "sha256": "423b88de46ad15e9d29982c37886a9514af2bdfbb4e264eefec897dafd42a1a3",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.09",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.15-bailu",
+          "sha256": "dbf0cd5078595c6cbe44f0793ad453df491d73d2e18ba818f7c5a44f3a1b732e",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.16-qiufen",
+          "sha256": "668a3e302da33fb3a230d924a7da3bccb9e087b63697da51395fdab1e64776bb",
+          "region": "right"
+        }
+      ],
+      "ordinal": 9,
+      "description": "Left half from White Dew, right half from Autumn Equinox, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/09.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 402196,
+              "sha256": "f990f99662a87abb60af6fcc28df9f3b2708fafc3983fe80e896761ef1b5cd70",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.10",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.17-hanlu",
+          "sha256": "b6e80b7c375e1653ce589e08749777f8d5dcd94825558daf928f4d9496bdc9c3",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.18-shuangjiang",
+          "sha256": "94fab607998f039df64feeb768a855aace2e1da5f69b33e4db43e90c414c6dba",
+          "region": "right"
+        }
+      ],
+      "ordinal": 10,
+      "description": "Left half from Cold Dew, right half from Frost Descent, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/10.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 431243,
+              "sha256": "59b260b4f030c70cd1fee330e60fb56d38b2061e64ca69b2ef9e1a357072f28c",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.11",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.19-lidong",
+          "sha256": "acdb50c4b45216b205d4b3dbf64a82ebe91e0d4762be0dc219c4861970c4e8db",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.20-xiaoxue",
+          "sha256": "297c7530735448aa47e13fa5d00fffbc462721032cfbe35a99ce7ba175833698",
+          "region": "right"
+        }
+      ],
+      "ordinal": 11,
+      "description": "Left half from Beginning of Winter, right half from Minor Snow, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/11.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 421911,
+              "sha256": "65e520cbe10f8a4deca115216467d34f94a6c69aef9e9f651ca9934daa5bd74e",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.months.12",
+      "composedOf": [
+        {
+          "motif": "solar-terms.yellow-river.21-daxue",
+          "sha256": "a80f11cd9060357a737a1a22ea64c38fa33f786b51c9448904f05f4aede696a6",
+          "region": "left"
+        },
+        {
+          "motif": "solar-terms.yellow-river.22-dongzhi",
+          "sha256": "35224047b0245e264725a5416c8d3ae963d3485186e5b1dd676e336521b6a38a",
+          "region": "right"
+        }
+      ],
+      "ordinal": 12,
+      "description": "Left half from Major Snow, right half from Winter Solstice, joined by a soft paper transition in the centre.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "months/12.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 426672,
+              "sha256": "eadb860d8a4675d6cb1a21b33297dfceecaef9a3a2db78654a2a4eb241e9d087",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

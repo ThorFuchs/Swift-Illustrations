@@ -286,8 +286,9 @@ struct Document: Codable, Equatable {
 
 @Test func theBundledCatalogHoldsAllSixteenSeasonalHeaderEditions() throws {
     let library = try IllustrationLibrary.bundled()
-    #expect(library.editions.count == 16 && library.series.count == 16)
-    let motifs = library.editions.flatMap(\.motifs)
+    let headers = library.editions.filter { $0.series.role == "seasonal.header" }
+    #expect(headers.count == 16)
+    let motifs = headers.flatMap(\.motifs)
     #expect(motifs.count == 192 && Set(motifs.map(\.id)).count == 192)
     #expect(library.editions.allSatisfy { $0.status == .candidate && $0.rights.review == "pending" })
     #expect(library.editions.allSatisfy { library.motifs(in: $0.key).isEmpty })
@@ -295,5 +296,86 @@ struct Document: Codable, Equatable {
     #expect(withNotices == ["art.seasonal-header.zodiac-celestial-figures", "art.seasonal-header.zodiac-starlight"])
     let fuji = try #require(library.editions.first { $0.series.id == "art.seasonal-header.twelve-faces-of-fuji" })
     #expect(fuji.previews.map(\.role) == ["contact-sheet", "title-specimen", "title-specimen-ja"])
-    #expect(library.editions.allSatisfy { $0.previews.allSatisfy { $0.coversEvidence == "pixel-compare" } })
+    #expect(headers.allSatisfy { $0.previews.allSatisfy { $0.coversEvidence == "pixel-compare" } })
+}
+
+// MARK: Solar terms: layers and composites
+
+@Test func solarTermsKeepSourceIDsNamesAndOptionalInscriptions() throws {
+    let library = try IllustrationLibrary.bundled()
+    let terms = try #require(library.edition(EditionKey(series: "solar-terms.yellow-river", edition: "1.0.0")))
+    #expect(terms.series.role == "solar-term.artwork" && terms.motifs.count == 24)
+    let jingzhe = try #require(terms.motif("solar-terms.yellow-river.03-jingzhe"))
+    #expect(jingzhe.sourceID == "03-jingzhe" && jingzhe.ordinal == 3)
+    #expect(jingzhe.titles?["zh-Hant"] == "驚蟄" && jingzhe.titles?["zh-Hans"] == "惊蛰")
+    #expect(jingzhe.titles?["zh-Latn-pinyin"] == "Jīngzhé" && jingzhe.titles?["de"] == "Erwachen der Insekten")
+    let inscriptions = try #require(jingzhe.variant(nil)).layers("inscription")
+    #expect(inscriptions.map(\.language) == ["zh-Hans", "zh-Hant"])
+    #expect(inscriptions.allSatisfy { !$0.defaultVisible && $0.file.mediaType == "image/png" })
+    // Where Simplified and Traditional agree, both layers share one plate.
+    let lichun = try #require(terms.motif("solar-terms.yellow-river.01-lichun")?.variant(nil)).layers("inscription")
+    #expect(Set(lichun.map(\.file.path)) == ["inscriptions/01-lichun-zh-Hant.png"])
+    #expect(terms.distributedFiles.filter { $0.role == .layer }.count == 29)
+    #expect(terms.provenance.hostOwned?.contains("calendarSelection") == true)
+    let specimen = try #require(terms.previews.first { $0.role == "inscription-specimen" })
+    #expect(specimen.covers.isEmpty && !specimen.selectable)
+}
+
+@Test func monthCompositesNameTheTermsTheyWereBuiltFrom() throws {
+    let library = try IllustrationLibrary.bundled()
+    let months = try #require(
+        library.edition(EditionKey(series: "solar-terms.yellow-river.months", edition: "1.0.0")))
+    #expect(months.series.role == "solar-term.gregorian-month" && months.motifs.count == 12)
+    let january = try #require(months.motif("solar-terms.yellow-river.months.01"))
+    #expect(
+        january.composedOf?.map(\.motif) == [
+            "solar-terms.yellow-river.23-xiaohan", "solar-terms.yellow-river.24-dahan",
+        ])
+    #expect(january.composedOf?.map(\.region) == ["left", "right"])
+}
+
+@Test func aCompositeWhoseSourceChangedIsRejected() throws {
+    let fixture = try makeFixture()
+    let source = fixture.edition.motifs[0]
+    let digest = try #require(source.variant(nil)?.delivery?.sha256)
+    var composite = try makeFixture(series: "test.composite", motifIDs: ["test.composite.a", "test.composite.b"])
+        .edition
+    composite.motifs[0].composedOf = [Component(motif: source.id, sha256: digest, region: "left")]
+    #expect(try IllustrationLibrary([fixture.edition, composite]).editions.count == 2)
+    #expect(
+        throws: CatalogError.invalid(
+            "test.composite.a: composed of test.series.a \(digest.prefix(12)), not in the library")
+    ) {
+        try IllustrationLibrary([composite])
+    }
+    let changed = String(repeating: "0", count: 64)
+    composite.motifs[0].composedOf = [Component(motif: source.id, sha256: changed, region: "left")]
+    #expect(
+        throws: CatalogError.invalid("test.composite.a: composed of test.series.a 000000000000, not in the library")
+    ) {
+        try IllustrationLibrary([fixture.edition, composite])
+    }
+}
+
+@Test func onlyIdenticalLayersMayShareAFile() throws {
+    var edition = try makeFixture().edition
+    let plate = IllustrationFile(
+        role: .layer, path: "images/plate.png", mediaType: "image/png", widthPx: 10, heightPx: 20, byteCount: 5,
+        sha256: String(repeating: "a", count: 64), evidence: .bytes, status: .admitted)
+    let layers = ["zh-Hans", "zh-Hant"].map {
+        Layer(role: "inscription", language: $0, text: "立春", defaultVisible: false, file: plate)
+    }
+    edition.motifs[0].variants[0].layers = layers
+    try edition.validate()
+    #expect(edition.distributedFiles.filter { $0.role == .layer }.count == 1)
+    var other = plate
+    other.sha256 = String(repeating: "b", count: 64)
+    edition.motifs[0].variants[0].layers?[1].file = other
+    #expect(throws: CatalogError.duplicateID("images/plate.png")) { try edition.validate() }
+    // A delivery path may never be reused, not even by a layer.
+    var reused = plate
+    reused.path = "images/0-banner.jpg"
+    edition.motifs[0].variants[0].layers = [layers[0]]
+    edition.motifs[0].variants[0].layers?[0].file = reused
+    #expect(throws: CatalogError.duplicateID("images/0-banner.jpg")) { try edition.validate() }
 }

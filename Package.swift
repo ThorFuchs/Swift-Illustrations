@@ -13,6 +13,7 @@ let mediaEditions = [
     "GentleWildlife", "JapaneseSeasons", "MediterraneanLight", "NordicLight",
     "OldAppleTree", "PolarLights", "SeasonalHarvest", "TwelveFacesOfFuji",
     "WoodlandBrook", "WoodlandWhispers", "ZodiacCelestialFigures", "ZodiacStarlight",
+    "YellowRiverSolarTerms", "YellowRiverMonths",
 ]
 
 let package = Package(

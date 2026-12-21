@@ -90,6 +90,19 @@ public struct IllustrationLibrary: Sendable {
                 owner[motif.id] = edition.series.id
             }
         }
+        // A composite must name motifs this library knows, with the bytes it was built from.
+        let deliveries = Set(
+            editions.flatMap {
+                $0.motifs.flatMap { m in m.variants.compactMap { $0.delivery.map { "\(m.id) \($0.sha256)" } } }
+            })
+        for edition in editions {
+            for motif in edition.motifs {
+                for part in motif.composedOf ?? [] where !deliveries.contains("\(part.motif) \(part.sha256)") {
+                    throw CatalogError.invalid(
+                        "\(motif.id): composed of \(part.motif) \(part.sha256.prefix(12)), not in the library")
+                }
+            }
+        }
         self.editions = editions.sorted { a, b in
             if a.series.id != b.series.id { return a.series.id < b.series.id }
             return a.edition.compare(b.edition, options: .numeric) == .orderedAscending

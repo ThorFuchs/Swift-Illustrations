@@ -1,0 +1,1805 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "solar-terms.yellow-river",
+    "role": "solar-term.artwork",
+    "name": "Yellow River Seasons"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer and native-language, artwork and cultural review are required before release. Inscriptions: real Songti typeset decorative glyphs; not commissioned handwritten calligraphy; fonts Songti TC Regular and Songti SC Regular, not distributed.",
+    "attribution": "built-in ImageGen, 24 independent term generations from one project-owned style anchor"
+  },
+  "provenance": {
+    "method": "built-in ImageGen",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/CalendarArt/solar-terms/yellow-river/v1",
+      "catalogSHA256": "d7409dc2bd303496f800e95615cf0846225a49966bbe6c21ec6f5b886051a664",
+      "qualificationSHA256": "7e4305818e4fe41d905c1452613b899338427a1714f9b2b9e9c4fa0a4171cd52",
+      "promptRecord": "Assets/CalendarArt/solar-terms/yellow-river/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "calendarSelection",
+      "presentationDefaults",
+      "inscriptionPlacement"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "solar-terms.yellow-river.01-lichun",
+        "solar-terms.yellow-river.02-yushui",
+        "solar-terms.yellow-river.03-jingzhe",
+        "solar-terms.yellow-river.04-chunfen",
+        "solar-terms.yellow-river.05-qingming",
+        "solar-terms.yellow-river.06-guyu",
+        "solar-terms.yellow-river.07-lixia",
+        "solar-terms.yellow-river.08-xiaoman",
+        "solar-terms.yellow-river.09-mangzhong",
+        "solar-terms.yellow-river.10-xiazhi",
+        "solar-terms.yellow-river.11-xiaoshu",
+        "solar-terms.yellow-river.12-dashu",
+        "solar-terms.yellow-river.13-liqiu",
+        "solar-terms.yellow-river.14-chushu",
+        "solar-terms.yellow-river.15-bailu",
+        "solar-terms.yellow-river.16-qiufen",
+        "solar-terms.yellow-river.17-hanlu",
+        "solar-terms.yellow-river.18-shuangjiang",
+        "solar-terms.yellow-river.19-lidong",
+        "solar-terms.yellow-river.20-xiaoxue",
+        "solar-terms.yellow-river.21-daxue",
+        "solar-terms.yellow-river.22-dongzhi",
+        "solar-terms.yellow-river.23-xiaohan",
+        "solar-terms.yellow-river.24-dahan"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview-terms.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1686,
+        "heightPx": 4078,
+        "byteCount": 1185063,
+        "sha256": "7e46fff5fc778cb2d757fe9ce2cb975436a4bf8f9e071c6320e48938047e57f6",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "inscription-specimen",
+      "selectable": false,
+      "covers": [],
+      "coversEvidence": "none",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview-inscriptions.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1080,
+        "heightPx": 1536,
+        "byteCount": 364178,
+        "sha256": "119fa40bee577ed773be749cd32e84acd024cfb4d889477718756822cb092a6f",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "solar-terms.yellow-river.01-lichun",
+      "sourceID": "01-lichun",
+      "ordinal": 1,
+      "titles": {
+        "zh-Hant": "立春",
+        "zh-Hans": "立春",
+        "zh-Latn-pinyin": "Lìchūn",
+        "en": "Beginning of Spring",
+        "de": "Frühlingsbeginn"
+      },
+      "description": "Left: a small early plum branch with delicate blush blossom buds. Right: tiny newly emerging willow buds and a pair of open spring blossoms.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/01-lichun.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 400148,
+              "sha256": "2288ffb95eef0cac9d56cf53dd6033bbb204d4872bdb93702cf339034d3db7cd",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "cd20a5da0bfe84e97cacadde6ca8112510e1faa31bd9602c6889439c8fe600bf"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "立春",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/01-lichun-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5700,
+                "sha256": "2a87c7e7320cfed8239a3a2d2152cdcc518f0649cbb51ea495d71ee3e103ab29",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "立春",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/01-lichun-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5700,
+                "sha256": "2a87c7e7320cfed8239a3a2d2152cdcc518f0649cbb51ea495d71ee3e103ab29",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.02-yushui",
+      "sourceID": "02-yushui",
+      "ordinal": 2,
+      "titles": {
+        "zh-Hant": "雨水",
+        "zh-Hans": "雨水",
+        "zh-Latn-pinyin": "Yǔshuǐ",
+        "en": "Rain Water",
+        "de": "Regenwasser"
+      },
+      "description": "Left: delicate budding willow twigs with small raindrops. Right: soft young green leaves and a few clear rain droplets falling into a small ripple.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/02-yushui.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 395915,
+              "sha256": "3237a232c632edd1d5ae15b754524e43c4c5395409ccf680d2a2d28d2ff8954a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9f6770f2c861360a51d01a73f33476a9182f1edc8aa880b35bfb498e9faa93e9"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "雨水",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/02-yushui-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5972,
+                "sha256": "5f4c13452eaa7dbd9e43c7837e0170d4bd09aab5b07ce961732680dd9ef4d7fc",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "雨水",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/02-yushui-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5972,
+                "sha256": "5f4c13452eaa7dbd9e43c7837e0170d4bd09aab5b07ce961732680dd9ef4d7fc",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.03-jingzhe",
+      "sourceID": "03-jingzhe",
+      "ordinal": 3,
+      "titles": {
+        "zh-Hant": "驚蟄",
+        "zh-Hans": "惊蛰",
+        "zh-Latn-pinyin": "Jīngzhé",
+        "en": "Awakening of Insects",
+        "de": "Erwachen der Insekten"
+      },
+      "description": "Left: a tender branch of apricot blossoms and young leaf buds. Right: a tiny gentle honeybee beside newly opening flowers, no other insects.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/03-jingzhe.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 412956,
+              "sha256": "5270cf958047da6c3086aeb687c0b1c636ab4f4138b985211d6560c2cb046a9a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b854d47baf33396143e3ffa9b800775dfa7e843313f49dafa6a153d09a9259bd"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "惊蛰",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/03-jingzhe-zh-Hans.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6947,
+                "sha256": "ac52b21bf62ba8be365f67518f7c950e457fcf388ce4fd6885dce6b485faf237",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "驚蟄",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/03-jingzhe-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 8063,
+                "sha256": "c57add9538621c411adff98bc58a37e038b04b9b76c0113b692201a35353d093",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.04-chunfen",
+      "sourceID": "04-chunfen",
+      "ordinal": 4,
+      "titles": {
+        "zh-Hant": "春分",
+        "zh-Hans": "春分",
+        "zh-Latn-pinyin": "Chūnfēn",
+        "en": "Spring Equinox",
+        "de": "Frühlings-Tagundnachtgleiche"
+      },
+      "description": "Left: a small swallow in motion beside a fresh branch with white blossoms. Right: two branches of balanced fresh green leaves with delicate pink peach blossoms.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/04-chunfen.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 447967,
+              "sha256": "afd58bf7e1e225c4af98f43986d339228954e64538cbef89e0d4166621730289",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b4d6901fd1f4a98e223133df5b469d3025986bf1a4b8e37ef4554ded09bba1c8"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "春分",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/04-chunfen-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6313,
+                "sha256": "513e64c7f7efa0e3fbb04637ed377644f1670cd93309f07034053ebff1171e16",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "春分",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/04-chunfen-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6313,
+                "sha256": "513e64c7f7efa0e3fbb04637ed377644f1670cd93309f07034053ebff1171e16",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.05-qingming",
+      "sourceID": "05-qingming",
+      "ordinal": 5,
+      "titles": {
+        "zh-Hant": "清明",
+        "zh-Hans": "清明",
+        "zh-Latn-pinyin": "Qīngmíng",
+        "en": "Clear and Bright",
+        "de": "Klarheit und Helligkeit"
+      },
+      "description": "Left: fine cascading willow leaves and fresh buds. Right: a modest white chrysanthemum-like wild flower and a tiny suggestion of soft rain clearing, clear droplets.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/05-qingming.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 423649,
+              "sha256": "aa3a73f0552ebbc4e30e8288f2c7761af6d5f05540583e8a8b135b68b1120cea",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "2eb24335e29b4ef6389a311731d4155154c83b1faa9f2deeb41b2a2d192bac2b"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "清明",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/05-qingming-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5851,
+                "sha256": "88f2b4920cbca014d1e0f1d5da860abe1763f856379d051e3f4258164008e8d2",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "清明",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/05-qingming-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5851,
+                "sha256": "88f2b4920cbca014d1e0f1d5da860abe1763f856379d051e3f4258164008e8d2",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.06-guyu",
+      "sourceID": "06-guyu",
+      "ordinal": 6,
+      "titles": {
+        "zh-Hant": "穀雨",
+        "zh-Hans": "谷雨",
+        "zh-Latn-pinyin": "Gǔyǔ",
+        "en": "Grain Rain",
+        "de": "Getreideregen"
+      },
+      "description": "Left: tiny wheat seedlings with droplets on their leaves. Right: a delicate tree peony bloom and a few dew-covered leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/06-guyu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 414541,
+              "sha256": "d22c2167b6a9b08d1e49d23de03c36c169df5d8791a1c07c05866d73fcc5c0ec",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "2892298c18cb2a4b20934c92cedd6fce4f7be05c8de6903a41e14de170f519f6"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "谷雨",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/06-guyu-zh-Hans.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6038,
+                "sha256": "8ba30f9891f5cfaf08d3d807eb1092dac6edf72ae4c36dbabd73251a7c4502db",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "穀雨",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/06-guyu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 7080,
+                "sha256": "dbfe5f68206232351ce46731667b098fada773d216a1793809afa4be4f6786c2",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.07-lixia",
+      "sourceID": "07-lixia",
+      "ordinal": 7,
+      "titles": {
+        "zh-Hant": "立夏",
+        "zh-Hans": "立夏",
+        "zh-Latn-pinyin": "Lìxià",
+        "en": "Beginning of Summer",
+        "de": "Sommerbeginn"
+      },
+      "description": "Left: a fresh young mulberry branch and a few dark berries. Right: a single emerging lotus leaf and tiny green water plants.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/07-lixia.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 400120,
+              "sha256": "b072bbd43f3a42b2a29e8354bab8c415a0fc289cc79fcd3845e677352594fd00",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "aef1bed82e99d9fc11aa1530ecef812795cf0b63be1920273c03659daa916cfb"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "立夏",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/07-lixia-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5749,
+                "sha256": "afe9db76a7cb048776f913163d6870d20177c1c50436a6f4ad49f5912c779546",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "立夏",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/07-lixia-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5749,
+                "sha256": "afe9db76a7cb048776f913163d6870d20177c1c50436a6f4ad49f5912c779546",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.08-xiaoman",
+      "sourceID": "08-xiaoman",
+      "ordinal": 8,
+      "titles": {
+        "zh-Hant": "小滿",
+        "zh-Hans": "小满",
+        "zh-Latn-pinyin": "Xiǎomǎn",
+        "en": "Grain Buds",
+        "de": "Beginnende Kornfüllung"
+      },
+      "description": "Left: a few plump but still green immature wheat ears. Right: another small cluster of fresh barley and slender curved leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/08-xiaoman.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 403707,
+              "sha256": "0b4a8831b7ba5b19a014467ea72dd38cd07aa5355881f31d67e0e2c00137abd0",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "f1248474cb9c942ef39271e57973e111200b1112843e36366d45907359b2f145"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "小满",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/08-xiaoman-zh-Hans.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6456,
+                "sha256": "462ada45ac281d46e5f285a6ffbe907e0b20b4e4d997c90c54ce104a47627f36",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "小滿",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/08-xiaoman-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6379,
+                "sha256": "e4843d5ed549fd85cf329adf55e11d901ee8fa9655d4027dcc4be2e36a70dbde",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.09-mangzhong",
+      "sourceID": "09-mangzhong",
+      "ordinal": 9,
+      "titles": {
+        "zh-Hant": "芒種",
+        "zh-Hans": "芒种",
+        "zh-Latn-pinyin": "Mángzhòng",
+        "en": "Grain in Ear",
+        "de": "Ährenzeit"
+      },
+      "description": "Left: a small sheaf of ripening bearded golden wheat. Right: a few slender wheat ears with long awns and loose individual grains.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/09-mangzhong.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 445679,
+              "sha256": "1b6fbcdc091aef826234744e798b12731d78c9a325ecf3c94e7d413e148b45bb",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "d792eb8f23e4318569c2a2968cb1c2776006a28c6772b2d221f613ddd3cf1a76"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "芒种",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/09-mangzhong-zh-Hans.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5551,
+                "sha256": "3988a83da9d6a40cd04401d65c669557b5212553ad75d39471b1e8ff64457a64",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "芒種",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/09-mangzhong-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5946,
+                "sha256": "894615114c41dca8687efc1bbd03cb7a3a61bdfee72fcea2b95ed836c91b3764",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.10-xiazhi",
+      "sourceID": "10-xiazhi",
+      "ordinal": 10,
+      "titles": {
+        "zh-Hant": "夏至",
+        "zh-Hans": "夏至",
+        "zh-Latn-pinyin": "Xiàzhì",
+        "en": "Summer Solstice",
+        "de": "Sommersonnenwende"
+      },
+      "description": "Left: delicate green lotus leaves and pale sunlit lotus bud. Right: one open soft pink lotus blossom with gentle leaf and small subtle sun-glow wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/10-xiazhi.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 406881,
+              "sha256": "52bd334210f159347d18dbbaffb133579de609c47236bd5ab1cbeb3fc070e755",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "0146e801906bcd50b701f8d99f56e2c0c371443ef852532205a2f00dea7b5202"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "夏至",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/10-xiazhi-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5770,
+                "sha256": "bbcb5825917dc66cb55e10cf345ad46151c76742b60a26e2eac05da667540a31",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "夏至",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/10-xiazhi-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5770,
+                "sha256": "bbcb5825917dc66cb55e10cf345ad46151c76742b60a26e2eac05da667540a31",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.11-xiaoshu",
+      "sourceID": "11-xiaoshu",
+      "ordinal": 11,
+      "titles": {
+        "zh-Hant": "小暑",
+        "zh-Hans": "小暑",
+        "zh-Latn-pinyin": "Xiǎoshǔ",
+        "en": "Minor Heat",
+        "de": "Kleine Hitze"
+      },
+      "description": "Left: a fresh blue-green lotus leaf with a single bead of water. Right: tender bamboo leaves gently bending in the summer breeze.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/11-xiaoshu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 392279,
+              "sha256": "b552c45696bdcf4a1bdbe9c9f385ab851e58ffccfb4b9dacb28d909eb83e95e4",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "940f98c09b0b9d3925876d671a94a08cc6615cb13086af36a719ce67e57a86d0"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "小暑",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/11-xiaoshu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5544,
+                "sha256": "71045babf1bb7680a9795d02764a92532dfbb4d1980a71878b366d44086eaa28",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "小暑",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/11-xiaoshu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5544,
+                "sha256": "71045babf1bb7680a9795d02764a92532dfbb4d1980a71878b366d44086eaa28",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.12-dashu",
+      "sourceID": "12-dashu",
+      "ordinal": 12,
+      "titles": {
+        "zh-Hant": "大暑",
+        "zh-Hans": "大暑",
+        "zh-Latn-pinyin": "Dàshǔ",
+        "en": "Major Heat",
+        "de": "Große Hitze"
+      },
+      "description": "Left: an opened ripe watermelon wedge, pale delicate rose pulp and green rind. Right: lotus seed pod, elegant curved leaves and a smaller slice of watermelon.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/12-dashu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 444357,
+              "sha256": "ef385a5894181b30fbe8e403d5817ddab2055ae5532cc9583a0024eb33be15fe",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "6290178bcc0cc2b0d5f795b72061e8de19452a1b2dc6aa443c5753ba973317cc"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "大暑",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/12-dashu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5737,
+                "sha256": "5b29bd797c4e13325a46f1ec954c92349f2ebd4594237015d1143398062fee7d",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "大暑",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/12-dashu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5737,
+                "sha256": "5b29bd797c4e13325a46f1ec954c92349f2ebd4594237015d1143398062fee7d",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.13-liqiu",
+      "sourceID": "13-liqiu",
+      "ordinal": 13,
+      "titles": {
+        "zh-Hant": "立秋",
+        "zh-Hans": "立秋",
+        "zh-Latn-pinyin": "Lìqiū",
+        "en": "Beginning of Autumn",
+        "de": "Herbstbeginn"
+      },
+      "description": "Left: a small branch with the first warm yellow leaf amid green leaves. Right: a cluster of early ripe millet heads and delicate grasses.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/13-liqiu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 435279,
+              "sha256": "a222c6181544cdf53f9c293484da2044d5a4b5cef52c3ba1ffa3920cc46da2ba",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "790eb1c82ffcb22ee8a24b07e54dccddfb9dd4424b6b6344d20266fbecdedadb"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "立秋",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/13-liqiu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6387,
+                "sha256": "ad920af02aa50723c3b5d648a595f34e34e74550e6ac1c2699b35442279dcf89",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "立秋",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/13-liqiu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6387,
+                "sha256": "ad920af02aa50723c3b5d648a595f34e34e74550e6ac1c2699b35442279dcf89",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.14-chushu",
+      "sourceID": "14-chushu",
+      "ordinal": 14,
+      "titles": {
+        "zh-Hant": "處暑",
+        "zh-Hans": "处暑",
+        "zh-Latn-pinyin": "Chǔshǔ",
+        "en": "End of Heat",
+        "de": "Ende der Hitze"
+      },
+      "description": "Left: a few gently ripening pear fruits and their delicate leaves. Right: a little spray of mature millet and cooling green leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/14-chushu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 418044,
+              "sha256": "66b38116de7b661227e945ee6b51bb0efe21cdd8c53285a9f82482337fae6c65",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e0b0570b97636f7d8decfdfc31ada4c1ed9a1921c4dbb02d5155788088f2ac58"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "处暑",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/14-chushu-zh-Hans.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6347,
+                "sha256": "b70d3abc4fd47bf0efd45132f45b323d18ff4dcf5bbf76649785e7bb19caa858",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "處暑",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/14-chushu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6776,
+                "sha256": "637bd917be51378800921c766bb6f5c46dafb9637396a18aab03bde386fc9a48",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.15-bailu",
+      "sourceID": "15-bailu",
+      "ordinal": 15,
+      "titles": {
+        "zh-Hant": "白露",
+        "zh-Hans": "白露",
+        "zh-Latn-pinyin": "Báilù",
+        "en": "White Dew",
+        "de": "Weißer Tau"
+      },
+      "description": "Left: silvery grass stems with clear little drops of dew. Right: pale reed seed heads and fine jade leaves with pearl-like dew.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/15-bailu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 381378,
+              "sha256": "dbf0cd5078595c6cbe44f0793ad453df491d73d2e18ba818f7c5a44f3a1b732e",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "14db6feff70d4c1a88ebe90fb3a2df29fba8308999ef8e9b98170deeba960c10"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "白露",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/15-bailu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5804,
+                "sha256": "3f6c1a1e51a805cbd8639253746c8cbede5cce29718b430f25c489c703332a25",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "白露",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/15-bailu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5804,
+                "sha256": "3f6c1a1e51a805cbd8639253746c8cbede5cce29718b430f25c489c703332a25",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.16-qiufen",
+      "sourceID": "16-qiufen",
+      "ordinal": 16,
+      "titles": {
+        "zh-Hant": "秋分",
+        "zh-Hans": "秋分",
+        "zh-Latn-pinyin": "Qiūfēn",
+        "en": "Autumn Equinox",
+        "de": "Herbst-Tagundnachtgleiche"
+      },
+      "description": "Left: a few warm ochre maple leaves and an unobtrusive little seed pod. Right: two ripe persimmons attached to a subtle sprig with red-orange autumn leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/16-qiufen.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 429622,
+              "sha256": "668a3e302da33fb3a230d924a7da3bccb9e087b63697da51395fdab1e64776bb",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b32d7228bbaea9d094a2622d1250c821788a089ff08a164e3fda8267311235b4"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "秋分",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/16-qiufen-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 7022,
+                "sha256": "e848e8664f86d3562c889c4d4733363e0389b46cc941fd86e1ecce0067178bf0",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "秋分",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/16-qiufen-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 7022,
+                "sha256": "e848e8664f86d3562c889c4d4733363e0389b46cc941fd86e1ecce0067178bf0",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.17-hanlu",
+      "sourceID": "17-hanlu",
+      "ordinal": 17,
+      "titles": {
+        "zh-Hant": "寒露",
+        "zh-Hans": "寒露",
+        "zh-Latn-pinyin": "Hánlù",
+        "en": "Cold Dew",
+        "de": "Kalter Tau"
+      },
+      "description": "Left: a tender aged branch with deep rust leaves and tiny dew droplets. Right: a modest cluster of flowering yellow chrysanthemums and cool translucent dew.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/17-hanlu.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 450976,
+              "sha256": "b6e80b7c375e1653ce589e08749777f8d5dcd94825558daf928f4d9496bdc9c3",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "5236b46e922740b49892db964a251d5cc7a69a912ae65f2cb521f6503506e099"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "寒露",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/17-hanlu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 7240,
+                "sha256": "faf5aec49e7eeab12ea782ced40cfea048d239dc2c83f5058fec97453e51379a",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "寒露",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/17-hanlu-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 7240,
+                "sha256": "faf5aec49e7eeab12ea782ced40cfea048d239dc2c83f5058fec97453e51379a",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.18-shuangjiang",
+      "sourceID": "18-shuangjiang",
+      "ordinal": 18,
+      "titles": {
+        "zh-Hant": "霜降",
+        "zh-Hans": "霜降",
+        "zh-Latn-pinyin": "Shuāngjiàng",
+        "en": "Frost Descent",
+        "de": "Frosteinbruch"
+      },
+      "description": "Left: muted scarlet and ochre maple leaves with a delicate white frosted edge. Right: a small branch bearing a ripe persimmon and light hoarfrost on leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/18-shuangjiang.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 431401,
+              "sha256": "94fab607998f039df64feeb768a855aace2e1da5f69b33e4db43e90c414c6dba",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e1496075c2bd2096d77f8ef4afacbdf3f94bfbf5606a3bea764052af158b8edf"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "霜降",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/18-shuangjiang-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6973,
+                "sha256": "dea007e980bd16319ec46ec31dcc627129fc03d1808f578b57b0ee13341aa133",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "霜降",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/18-shuangjiang-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6973,
+                "sha256": "dea007e980bd16319ec46ec31dcc627129fc03d1808f578b57b0ee13341aa133",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.19-lidong",
+      "sourceID": "19-lidong",
+      "ordinal": 19,
+      "titles": {
+        "zh-Hant": "立冬",
+        "zh-Hans": "立冬",
+        "zh-Latn-pinyin": "Lìdōng",
+        "en": "Beginning of Winter",
+        "de": "Winterbeginn"
+      },
+      "description": "Left: a spare pine branch with tiny pinecones and dry grass. Right: slender bare twig with a few ochre leaves and tiny winter berries.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/19-lidong.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 420030,
+              "sha256": "acdb50c4b45216b205d4b3dbf64a82ebe91e0d4762be0dc219c4861970c4e8db",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "f25358ceb7feafa44cecb1840e27fcd4ed3bcd0da1ec99f2f4d24fc6688a4bbc"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "立冬",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/19-lidong-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5993,
+                "sha256": "f6cfc6dd11e41e5beab88e0308ba8689f71d6a75e35824756bd26d79ff001f74",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "立冬",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/19-lidong-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5993,
+                "sha256": "f6cfc6dd11e41e5beab88e0308ba8689f71d6a75e35824756bd26d79ff001f74",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.20-xiaoxue",
+      "sourceID": "20-xiaoxue",
+      "ordinal": 20,
+      "titles": {
+        "zh-Hant": "小雪",
+        "zh-Hans": "小雪",
+        "zh-Latn-pinyin": "Xiǎoxuě",
+        "en": "Minor Snow",
+        "de": "Kleiner Schnee"
+      },
+      "description": "Left: a quiet pine sprig dusted with the first delicate snow. Right: a twig of red winter berries under sparse soft flakes.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/20-xiaoxue.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 421649,
+              "sha256": "297c7530735448aa47e13fa5d00fffbc462721032cfbe35a99ce7ba175833698",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "2837018dcd7aeea314b46e7f392c2444e01b72e03000f1cfd72b8ef815467eb7"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "小雪",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/20-xiaoxue-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5296,
+                "sha256": "c0153765fb896760311b7dcc94e0b845ee733cd0334e54ead5c9acbec0901b34",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "小雪",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/20-xiaoxue-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5296,
+                "sha256": "c0153765fb896760311b7dcc94e0b845ee733cd0334e54ead5c9acbec0901b34",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.21-daxue",
+      "sourceID": "21-daxue",
+      "ordinal": 21,
+      "titles": {
+        "zh-Hant": "大雪",
+        "zh-Hans": "大雪",
+        "zh-Latn-pinyin": "Dàxuě",
+        "en": "Major Snow",
+        "de": "Großer Schnee"
+      },
+      "description": "Left: a gracefully curving snow-laden pine branch with soft powder. Right: a bare deciduous twig with a few lingering red berries, more substantial snow piled on the branch.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/21-daxue.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 445163,
+              "sha256": "a80f11cd9060357a737a1a22ea64c38fa33f786b51c9448904f05f4aede696a6",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c0dd8b55ccd53c9ec57c6e63fbd4c7ea1f66041aa20d240d9a09c984c0b1e687"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "大雪",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/21-daxue-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5469,
+                "sha256": "98a5fb67fc96b168fcd4db8a43e420cf81f6b9faa0fe83bdfa3b9b5f674aaf63",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "大雪",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/21-daxue-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 5469,
+                "sha256": "98a5fb67fc96b168fcd4db8a43e420cf81f6b9faa0fe83bdfa3b9b5f674aaf63",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.22-dongzhi",
+      "sourceID": "22-dongzhi",
+      "ordinal": 22,
+      "titles": {
+        "zh-Hant": "冬至",
+        "zh-Hans": "冬至",
+        "zh-Latn-pinyin": "Dōngzhì",
+        "en": "Winter Solstice",
+        "de": "Wintersonnenwende"
+      },
+      "description": "Left: a slender snowy winter plum branch with a few red buds. Right: a small understated ceramic bowl of round pale tangyuan with a single tiny steam wisp, quiet winter warmth.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/22-dongzhi.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 392229,
+              "sha256": "35224047b0245e264725a5416c8d3ae963d3485186e5b1dd676e336521b6a38a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c6af9385ae73449bf74fdb5964c21d400334ba864b9e0d676d69696ea32aa9e9"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "冬至",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/22-dongzhi-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6042,
+                "sha256": "f542b2033f4e7dcd1400c89c5226810bc1ac1bcf7430d32925ddf06614953734",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "冬至",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/22-dongzhi-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6042,
+                "sha256": "f542b2033f4e7dcd1400c89c5226810bc1ac1bcf7430d32925ddf06614953734",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.23-xiaohan",
+      "sourceID": "23-xiaohan",
+      "ordinal": 23,
+      "titles": {
+        "zh-Hant": "小寒",
+        "zh-Hans": "小寒",
+        "zh-Latn-pinyin": "Xiǎohán",
+        "en": "Minor Cold",
+        "de": "Kleine Kälte"
+      },
+      "description": "Left: a delicate bare twig with small frost crystals and lingering red berries. Right: one little sparrow resting on an understated snowy pine branch.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/23-xiaohan.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 429099,
+              "sha256": "3f5a00644ef4213d832454fa46b438e959df5ecce6c4fe8566928c5f7c15ef79",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "955b57c67b8fd98f555e1e468686035c55f0ab58fc9335b716261ace24726665"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "小寒",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/23-xiaohan-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6163,
+                "sha256": "fd3d6c6d16443438bc02c28fef814f57a9e9cf661d0583378f321d1d78d48445",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "小寒",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/23-xiaohan-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6163,
+                "sha256": "fd3d6c6d16443438bc02c28fef814f57a9e9cf661d0583378f321d1d78d48445",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "solar-terms.yellow-river.24-dahan",
+      "sourceID": "24-dahan",
+      "ordinal": 24,
+      "titles": {
+        "zh-Hant": "大寒",
+        "zh-Hans": "大寒",
+        "zh-Latn-pinyin": "Dàhán",
+        "en": "Major Cold",
+        "de": "Große Kälte"
+      },
+      "description": "Left: a dignified cold-weather pine branch dusted in heavy frost and snow. Right: a small winter plum branch preparing to bloom with closed rosy buds among snow.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "files": [
+            {
+              "role": "delivery",
+              "path": "terms/24-dahan.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 425894,
+              "sha256": "b886be34d89f9037d4c60366152a31a307c85470a8869c87b4388b10ae6344e7",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e10334c9591ca3129aa5e79c3e01ed8a02cd1c80c2be7e497bb6db3df1a129ac"
+            }
+          ],
+          "layers": [
+            {
+              "role": "inscription",
+              "language": "zh-Hans",
+              "text": "大寒",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/24-dahan-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6333,
+                "sha256": "310ca1c1ed1ed1b54dc29282159779ae7bd60e0cf648594bd6530dd8d9647c17",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            },
+            {
+              "role": "inscription",
+              "language": "zh-Hant",
+              "text": "大寒",
+              "defaultVisible": false,
+              "file": {
+                "role": "layer",
+                "path": "inscriptions/24-dahan-zh-Hant.png",
+                "mediaType": "image/png",
+                "widthPx": 92,
+                "heightPx": 176,
+                "byteCount": 6333,
+                "sha256": "310ca1c1ed1ed1b54dc29282159779ae7bd60e0cf648594bd6530dd8d9647c17",
+                "colorProfile": "embedded-icc-srgb",
+                "evidence": "bytes",
+                "status": "candidate"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
