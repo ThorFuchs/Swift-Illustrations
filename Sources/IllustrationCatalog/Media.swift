@@ -75,9 +75,9 @@ public struct EditionCheck: Equatable, Sendable {
 }
 
 extension Edition {
-    /// Every distributed file: delivery files and the preview.
+    /// Every distributed file: delivery files and previews.
     public var distributedFiles: [IllustrationFile] {
-        motifs.flatMap { $0.variants.flatMap { $0.files.filter(\.isDistributed) } } + (preview.map { [$0.file] } ?? [])
+        motifs.flatMap { $0.variants.flatMap { $0.files.filter(\.isDistributed) } } + previews.map(\.file)
     }
 
     /// Checks all distributed files offline.

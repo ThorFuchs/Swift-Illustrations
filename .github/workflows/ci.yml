@@ -41,7 +41,7 @@ jobs:
         run: Scripts/check-clients.sh --without-interop
 
   provenance:
-    name: Manifest matches its pinned source
+    name: Source audit and manifest provenance
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -51,17 +51,24 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ThorFuchs/Swift-Graphics-Design
-          ref: d9ffd4192cd54e6f4bfc2b68f0223b368e38b221
+          ref: f37d13760d7980f4716add0dc89656b4e5244676
           path: source
           fetch-depth: 0
           persist-credentials: false
-      - run: python3 -m pip install --user --break-system-packages pillow==13.0.0
+      - run: python3 -m pip install --user --break-system-packages pillow==13.0.0 numpy==2.5.3
       - name: Re-import Botanical Watercolor and compare
         run: |
           python3 Tools/import_artwork_edition.py --source source \
             --edition Assets/SeasonalHeaders/botanical-watercolor/v1 \
             --commit d9ffd4192cd54e6f4bfc2b68f0223b368e38b221 --name "Botanical Watercolor" \
-            --pixel-check --check Sources/IllustrationCatalog/Catalog/botanical-watercolor-1.0.0.json
+            --pixel-check --report Docs/Qualification/botanical-watercolor-1.0.0.md \
+            --check Sources/IllustrationCatalog/Catalog/botanical-watercolor-1.0.0.json
+          git diff --exit-code Docs/Qualification
+      - name: Source inventory audit is current
+        run: |
+          python3 Tools/audit_source_inventory.py --source source \
+            --commit f37d13760d7980f4716add0dc89656b4e5244676 > Docs/Audit/Swift-Graphics-Design-f37d137.md
+          git diff --exit-code Docs/Audit
       - name: Shipped media are byte-identical to the source
         run: |
           for f in source/Assets/SeasonalHeaders/botanical-watercolor/v1/images/*.jpg; do

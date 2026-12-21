@@ -3,7 +3,7 @@
 import PackageDescription
 
 // The Botanical Watercolor edition registered as an offline provider of Swift-Styles
-// DocumentMedia. Swift-Styles is pinned to the revision that introduced the provider format.
+// DocumentMedia. Swift-Styles is pinned to DocumentMedia contract version 1 (18fa8ce).
 let package = Package(
     name: "DocumentMediaInterop",
     platforms: [.macOS(.v15), .iOS(.v18)],
@@ -11,16 +11,23 @@ let package = Package(
         .package(name: "Swift-Illustrations", path: "../.."),
         .package(
             url: "https://github.com/ThorFuchs/Swift-Styles.git",
-            revision: "44bff36ce5a94d65b93cd2ccc84f9ced8907da44"),
+            revision: "18fa8cec691300d80b9268a5207e73cfe596c7b1"),
     ],
     targets: [
+        .target(
+            name: "IllustrationDocumentMedia",
+            dependencies: [
+                .product(name: "IllustrationCatalog", package: "Swift-Illustrations"),
+                .product(name: "DocumentMedia", package: "Swift-Styles"),
+            ]),
         .testTarget(
             name: "DocumentMediaInteropTests",
             dependencies: [
+                "IllustrationDocumentMedia",
                 .product(name: "IllustrationCatalog", package: "Swift-Illustrations"),
                 .product(name: "BotanicalWatercolor", package: "Swift-Illustrations"),
                 .product(name: "DocumentMedia", package: "Swift-Styles"),
-            ])
+            ]),
     ],
     swiftLanguageModes: [.v6]
 )

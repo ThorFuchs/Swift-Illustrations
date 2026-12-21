@@ -1,5 +1,5 @@
 {
-  "originHash" : "dfaeb7660be20e75c7d95656eb2b2f66a0670497b3d1d82964954e3c2af45ca8",
+  "originHash" : "f912ac5f3594c1d43db51071368de97bccdefb5ee57f116835b825c10f6eac14",
   "pins" : [
     {
       "identity" : "swift-color",
@@ -15,7 +15,7 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/ThorFuchs/Swift-Styles.git",
       "state" : {
-        "revision" : "44bff36ce5a94d65b93cd2ccc84f9ced8907da44"
+        "revision" : "18fa8cec691300d80b9268a5207e73cfe596c7b1"
       }
     }
   ],
