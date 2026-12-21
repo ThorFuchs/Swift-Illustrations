@@ -56,26 +56,16 @@ jobs:
           fetch-depth: 0
           persist-credentials: false
       - run: python3 -m pip install --user --break-system-packages pillow==13.0.0 numpy==2.5.3
-      - name: Re-import Botanical Watercolor and compare
+      - name: Re-import all editions and media, and compare
         run: |
-          python3 Tools/import_artwork_edition.py --source source \
-            --edition Assets/SeasonalHeaders/botanical-watercolor/v1 \
-            --commit d9ffd4192cd54e6f4bfc2b68f0223b368e38b221 --name "Botanical Watercolor" \
-            --pixel-check --report Docs/Qualification/botanical-watercolor-1.0.0.md \
-            --check Sources/IllustrationCatalog/Catalog/botanical-watercolor-1.0.0.json
-          git diff --exit-code Docs/Qualification
+          python3 Tools/sync_editions.py --source source --pixel-check
+          git status --porcelain -- Sources Docs/Qualification
+          test -z "$(git status --porcelain -- Sources Docs/Qualification)"
       - name: Source inventory audit is current
         run: |
           python3 Tools/audit_source_inventory.py --source source \
             --commit f37d13760d7980f4716add0dc89656b4e5244676 > Docs/Audit/Swift-Graphics-Design-f37d137.md
           git diff --exit-code Docs/Audit
-      - name: Shipped media are byte-identical to the source
-        run: |
-          for f in source/Assets/SeasonalHeaders/botanical-watercolor/v1/images/*.jpg; do
-            cmp "$f" "Sources/BotanicalWatercolor/Media/images/$(basename "$f")"
-          done
-          cmp source/Assets/SeasonalHeaders/botanical-watercolor/v1/preview.jpg \
-            Sources/BotanicalWatercolor/Media/preview.jpg
 
   macos:
     name: macOS / Xcode 27.2

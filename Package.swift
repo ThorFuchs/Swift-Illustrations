@@ -6,17 +6,27 @@ import PackageDescription
 //
 // IllustrationCatalog holds the edition manifests and the model, without image data.
 // Each edition's media are a separate product, so a client links only the series it shows.
+// Tools/sync_editions.py writes the media targets and checks this list against
+// Tools/editions.json.
+let mediaEditions = [
+    "AlpineReverie", "ArtNouveauSeasons", "BotanicalWatercolor", "CelestialNocturne",
+    "GentleWildlife", "JapaneseSeasons", "MediterraneanLight", "NordicLight",
+    "OldAppleTree", "PolarLights", "SeasonalHarvest", "TwelveFacesOfFuji",
+    "WoodlandBrook", "WoodlandWhispers", "ZodiacCelestialFigures", "ZodiacStarlight",
+]
+
 let package = Package(
     name: "Swift-Illustrations",
     platforms: [.macOS(.v13), .iOS(.v16), .tvOS(.v16), .watchOS(.v9), .visionOS(.v1)],
-    products: [
-        .library(name: "IllustrationCatalog", targets: ["IllustrationCatalog"]),
-        .library(name: "BotanicalWatercolor", targets: ["BotanicalWatercolor"]),
-    ],
+    products: [.library(name: "IllustrationCatalog", targets: ["IllustrationCatalog"])]
+        + mediaEditions.map { .library(name: $0, targets: [$0]) },
     targets: [
         .target(name: "IllustrationCatalog", resources: [.copy("Catalog")]),
-        .target(name: "BotanicalWatercolor", dependencies: ["IllustrationCatalog"], resources: [.copy("Media")]),
         .testTarget(name: "IllustrationCatalogTests", dependencies: ["IllustrationCatalog"]),
-    ],
+        .testTarget(
+            name: "EditionMediaTests",
+            dependencies: ["IllustrationCatalog"] + mediaEditions.map { .target(name: $0) }),
+    ]
+        + mediaEditions.map { .target(name: $0, dependencies: ["IllustrationCatalog"], resources: [.copy("Media")]) },
     swiftLanguageModes: [.v6]
 )

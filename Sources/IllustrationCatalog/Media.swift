@@ -80,13 +80,17 @@ extension Edition {
         motifs.flatMap { $0.variants.flatMap { $0.files.filter(\.isDistributed) } } + previews.map(\.file)
     }
 
-    /// Checks all distributed files offline.
+    /// Checks all distributed files offline, and that every third-party notice is installed.
     public func check(_ media: any IllustrationMedia) -> EditionCheck {
         var result = EditionCheck(key: key, verified: [], problems: [:])
         for file in distributedFiles {
             guard let path = file.path else { continue }
             let check = FileCheck.check(media.bytes(at: path), against: file)
             if case .verified = check { result.verified.append(path) } else { result.problems[path] = check }
+        }
+        // A third-party notice has no recorded digest, but the files may not ship without it.
+        for notice in rights.notices ?? [] where media.bytes(at: notice)?.isEmpty ?? true {
+            result.problems[notice] = .missing
         }
         return result
     }

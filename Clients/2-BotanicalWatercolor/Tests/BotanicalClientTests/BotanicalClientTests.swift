@@ -58,7 +58,7 @@ func mediaCopy() throws -> DirectoryMedia {
 }
 
 @Test func aDuplicateIDIsRejected() throws {
-    let edition = try IllustrationLibrary.bundled().editions[0]
+    let edition = try #require(try IllustrationLibrary.bundled().edition(BotanicalWatercolor.key))
     var duplicate = edition
     duplicate.motifs[11].id = duplicate.motifs[0].id
     #expect(throws: CatalogError.duplicateID(ids[0])) { try IllustrationLibrary([duplicate]) }
@@ -106,7 +106,7 @@ struct Page: Codable, Equatable {
 
 @Test func theEditionCanServeAsDocumentMediaProvider() throws {
     let copy = try mediaCopy()
-    let edition = try IllustrationLibrary.bundled().editions[0]
+    let edition = try #require(try IllustrationLibrary.bundled().edition(BotanicalWatercolor.key))
     let manifest = try DocumentMediaManifest.data(for: edition, policy: .includingCandidates)
     try manifest.write(to: copy.directory.appendingPathComponent(DocumentMediaManifest.fileName))
     struct Probe: Decodable {

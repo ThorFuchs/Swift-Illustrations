@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.art-nouveau-seasons",
+    "role": "seasonal.header",
+    "name": "Art Nouveau Seasons"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, April style anchor; generated 2026-12-17"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, April style anchor",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/art-nouveau-seasons/v1",
+      "catalogSHA256": "601e634a254b5a04bfd5dde522c2597437d1f35d935f296810e2b158005a4d14",
+      "qualificationSHA256": "3665e2b1bf26291847b668f5c57cd91ffb03f9d4e647e89737646f0e7e11b115",
+      "promptRecord": "Assets/SeasonalHeaders/art-nouveau-seasons/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.art-nouveau-seasons.01",
+        "art.seasonal-header.art-nouveau-seasons.02",
+        "art.seasonal-header.art-nouveau-seasons.03",
+        "art.seasonal-header.art-nouveau-seasons.04",
+        "art.seasonal-header.art-nouveau-seasons.05",
+        "art.seasonal-header.art-nouveau-seasons.06",
+        "art.seasonal-header.art-nouveau-seasons.07",
+        "art.seasonal-header.art-nouveau-seasons.08",
+        "art.seasonal-header.art-nouveau-seasons.09",
+        "art.seasonal-header.art-nouveau-seasons.10",
+        "art.seasonal-header.art-nouveau-seasons.11",
+        "art.seasonal-header.art-nouveau-seasons.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 808320,
+        "sha256": "6de5b51413bb083e12a642df143bd713f703355bf3583a36388acc52cd29256d",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.art-nouveau-seasons.01",
+        "art.seasonal-header.art-nouveau-seasons.02",
+        "art.seasonal-header.art-nouveau-seasons.03",
+        "art.seasonal-header.art-nouveau-seasons.04",
+        "art.seasonal-header.art-nouveau-seasons.05",
+        "art.seasonal-header.art-nouveau-seasons.06",
+        "art.seasonal-header.art-nouveau-seasons.07",
+        "art.seasonal-header.art-nouveau-seasons.08",
+        "art.seasonal-header.art-nouveau-seasons.09",
+        "art.seasonal-header.art-nouveau-seasons.10",
+        "art.seasonal-header.art-nouveau-seasons.11",
+        "art.seasonal-header.art-nouveau-seasons.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 835218,
+        "sha256": "ed96e602855e94c018cc4b5ebcde7cd3ffa2190628e9ad64de1f14fc735c9383",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Winter filigree",
+        "de": "Winterfiligran"
+      },
+      "description": "Snowdrops and crystalline winter ornament in ivory, silver and blue.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.016
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 553047,
+              "sha256": "4803fb7aa2583e58837bc72da2f0d8ca417e4678d6c6270b0c7822a5c093b173",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "f50640e6f41fe7af85943115b25adf926d4184381a55e08f3ca99fe1268fca4a"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2645341,
+              "sha256": "f50640e6f41fe7af85943115b25adf926d4184381a55e08f3ca99fe1268fca4a",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Hellebore scroll",
+        "de": "Christrosenornament"
+      },
+      "description": "Dusty pink and burgundy hellebores intertwined with elegant scrollwork.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.372
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 526571,
+              "sha256": "2173ca04d1b79414ab3f4be4bf29840970146de07dffee0d32353c2dd812fcdb",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9dbf18a636bcfcff72c108a00104661ea4868a7232fcf8536253bac38a569301"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2565661,
+              "sha256": "9dbf18a636bcfcff72c108a00104661ea4868a7232fcf8536253bac38a569301",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Daffodil curves",
+        "de": "Narzissenornament"
+      },
+      "description": "Golden daffodils framed by flowing spring linework.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.02
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 536696,
+              "sha256": "5eaffe347b571810235d1378dda1b215cb7a4646ad17a66970aa7f4990718dfa",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "101f723ae41758b6401b1d289937e2e0cb5a14215ff4d03655b786641f07f26f"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2531748,
+              "sha256": "101f723ae41758b6401b1d289937e2e0cb5a14215ff4d03655b786641f07f26f",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Iris arabesque",
+        "de": "Iris-Arabeske"
+      },
+      "description": "Elegant spring iris blossoms intertwined with sinuous stems and restrained golden ornament.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 5.539
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 607178,
+              "sha256": "fcffa8fe0d54a634ce08ec541e7b7dca5710bae8ddbde30f14ece07bab2e0f87",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b4bbd44634aac998090d2f55d8706e3c318608fc14731787dfc11068b3d1fea3"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2917149,
+              "sha256": "b4bbd44634aac998090d2f55d8706e3c318608fc14731787dfc11068b3d1fea3",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Wisteria cascade",
+        "de": "Blauregenkaskade"
+      },
+      "description": "Hanging wisteria blossoms with delicately flowing ornamental lines.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.351
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 542528,
+              "sha256": "51ae0082baf5d5486ac1cee55b52f49bf84ddd47e946f97e54ceba7b04d0994d",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "d448af3da36e52ddbf165cd8059bf2291ee7ffda4248887ac0848474093d4c1f"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2608053,
+              "sha256": "d448af3da36e52ddbf165cd8059bf2291ee7ffda4248887ac0848474093d4c1f",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Rose arabesque",
+        "de": "Rosenarabeske"
+      },
+      "description": "Blush roses and curling ornamental foliage.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.25,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.86
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 605684,
+              "sha256": "95048b0eac79e8c6621dbf7be7892ff75ebe1fff6673a0e04d3a2ffb4b2d996c",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "3fb0928bc18122378d98883ea9fb829e792767fba1fdcd77fd3d42690e3d9bcd"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2792270,
+              "sha256": "3fb0928bc18122378d98883ea9fb829e792767fba1fdcd77fd3d42690e3d9bcd",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Golden lilies",
+        "de": "Goldene Lilien"
+      },
+      "description": "Pale lilies with elegant gilded lines and sinuous leaves.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.286
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 576368,
+              "sha256": "718ed20035bf6c8d9ab38f44a6fc1972b705d54cedfdf77337341040b28765f7",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "84f9ec8c4133a5109a15d864df89311e1c5d6a3ca54ea00f35e3ca5235bf8c4d"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2590882,
+              "sha256": "84f9ec8c4133a5109a15d864df89311e1c5d6a3ca54ea00f35e3ca5235bf8c4d",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Sunflower enamel",
+        "de": "Sonnenblumenornament"
+      },
+      "description": "Gold and bronze stylized sunflowers on flowing green stems.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.024
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 603822,
+              "sha256": "1702e1077914581f5b4922f67550a3fe0798d96a8078ec74ca7efe7f5f03913d",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "c014295de43f3b58696ed3cc0c9f579fa5211033211c60cfd50d8cb1400fb5b1"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2746680,
+              "sha256": "c014295de43f3b58696ed3cc0c9f579fa5211033211c60cfd50d8cb1400fb5b1",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Vine tendrils",
+        "de": "Weinranken"
+      },
+      "description": "Purple grapes and elegant turning vine leaves in ornamental linework.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.298
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 594533,
+              "sha256": "f29514222756f87c110cdd1177dc0139db420fc2f6070cefdbec56103c3dab7f",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "5cbf4cb360d731f697b24b849eca0e16aa74f60c1c9bd76bdf8d259082257236"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2678806,
+              "sha256": "5cbf4cb360d731f697b24b849eca0e16aa74f60c1c9bd76bdf8d259082257236",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Chrysanthemum curves",
+        "de": "Chrysanthemenornament"
+      },
+      "description": "Rust and golden chrysanthemum petal whorls.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.25,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.016
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 666839,
+              "sha256": "18e62c30a7a53b438137ed8bfb37fea714f04a44f0a665116b589b25af28304e",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "0cf993818e7cc50a2947faa0dcf6b02e483858209590d119be87cf19aeffbf54"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2841541,
+              "sha256": "0cf993818e7cc50a2947faa0dcf6b02e483858209590d119be87cf19aeffbf54",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Oak and acorn",
+        "de": "Eichenlaub und Eicheln"
+      },
+      "description": "Ornamental oak leaves and acorns in muted autumn colors.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.437
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 505237,
+              "sha256": "51c5a72840194ea5a96cbe6b1be5883f965cf4d4861951328dc434cee90ec7ee",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "604c0f7adf163685303d4289fd3011990a1a4454b449ca470e30cf16cba1f768"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2489007,
+              "sha256": "604c0f7adf163685303d4289fd3011990a1a4454b449ca470e30cf16cba1f768",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Holly and evergreen",
+        "de": "Stechpalme und Immergrün"
+      },
+      "description": "Evergreen needles, holly berries and restrained gold winter ornament.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.2
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 566902,
+              "sha256": "5e153cf0b376c78dcb95236b0e6ead060c2f2ef6670fb18bcb7f6150b8525c74",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9bbb64ad2925e5faad62ade9f7f14047619cfd7a448a5a337db55959d2713693"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2689730,
+              "sha256": "9bbb64ad2925e5faad62ade9f7f14047619cfd7a448a5a337db55959d2713693",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "sourceRepository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+  "editions": [
+    {
+      "slug": "alpine-reverie",
+      "source": "Assets/SeasonalHeaders/alpine-reverie/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "AlpineReverie"
+    },
+    {
+      "slug": "art-nouveau-seasons",
+      "source": "Assets/SeasonalHeaders/art-nouveau-seasons/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "ArtNouveauSeasons"
+    },
+    {
+      "slug": "botanical-watercolor",
+      "source": "Assets/SeasonalHeaders/botanical-watercolor/v1",
+      "commit": "d9ffd4192cd54e6f4bfc2b68f0223b368e38b221",
+      "target": "BotanicalWatercolor"
+    },
+    {
+      "slug": "celestial-nocturne",
+      "source": "Assets/SeasonalHeaders/celestial-nocturne/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "CelestialNocturne"
+    },
+    {
+      "slug": "gentle-wildlife",
+      "source": "Assets/SeasonalHeaders/gentle-wildlife/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "GentleWildlife"
+    },
+    {
+      "slug": "japanese-seasons",
+      "source": "Assets/SeasonalHeaders/japanese-seasons/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "JapaneseSeasons"
+    },
+    {
+      "slug": "mediterranean-light",
+      "source": "Assets/SeasonalHeaders/mediterranean-light/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "MediterraneanLight"
+    },
+    {
+      "slug": "nordic-light",
+      "source": "Assets/SeasonalHeaders/nordic-light/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "NordicLight"
+    },
+    {
+      "slug": "old-apple-tree",
+      "source": "Assets/SeasonalHeaders/old-apple-tree/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "OldAppleTree"
+    },
+    {
+      "slug": "polar-lights",
+      "source": "Assets/SeasonalHeaders/polar-lights/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "PolarLights"
+    },
+    {
+      "slug": "seasonal-harvest",
+      "source": "Assets/SeasonalHeaders/seasonal-harvest/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "SeasonalHarvest"
+    },
+    {
+      "slug": "twelve-faces-of-fuji",
+      "source": "Assets/SeasonalHeaders/twelve-faces-of-fuji/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "TwelveFacesOfFuji"
+    },
+    {
+      "slug": "woodland-brook",
+      "source": "Assets/SeasonalHeaders/woodland-brook/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "WoodlandBrook"
+    },
+    {
+      "slug": "woodland-whispers",
+      "source": "Assets/SeasonalHeaders/woodland-whispers/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "WoodlandWhispers"
+    },
+    {
+      "slug": "zodiac-celestial-figures",
+      "source": "Assets/SeasonalHeaders/zodiac-celestial-figures/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "ZodiacCelestialFigures"
+    },
+    {
+      "slug": "zodiac-starlight",
+      "source": "Assets/SeasonalHeaders/zodiac-starlight/v1",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "target": "ZodiacStarlight"
+    }
+  ]
+}

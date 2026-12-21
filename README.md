@@ -4,9 +4,9 @@ Independently versioned illustration series, editions and variants for documents
 The catalog works offline and carries no image data; each edition's media are a separate
 product that a host links only when it shows that series.
 
-**Status: development, no release.** The first edition, Botanical Watercolor 1.0.0, is a
-**candidate**: its rights and provenance review is pending, so it is offered only to hosts that
-opt in with `SelectionPolicy.includingCandidates`.
+**Status: development, no release.** The catalog holds 16 seasonal-header editions with 192
+motifs. Every edition is a **candidate**: its rights and provenance review is pending, so it is
+offered only to hosts that opt in with `SelectionPolicy.includingCandidates`.
 
 ## Model
 
@@ -25,7 +25,8 @@ heading stays outside the artwork.
 
 A variant has exactly one distributed **delivery** file. Its **original** (the generated PNG
 master) is recorded by digest and size only and is not distributed; `derivedFrom` links the two.
-The edition **preview** is a contact sheet with its own captions. It is never selectable, and
+An edition's **previews** (contact sheet, title specimen, Japanese title specimen for Fuji)
+carry their own captions. It is never selectable, and
 `covers` lists the motifs of its tiles in reading order.
 
 Each file says whether its properties were checked against the bytes (`evidence: bytes`) or only
@@ -42,7 +43,11 @@ in the pinned source catalog.
 | Product | Contents |
 | --- | --- |
 | `IllustrationCatalog` | Model, edition manifests (`Catalog/*.json`), offline resolution, file checks, JPEG/PNG header reader, projection to the Swift-Styles DocumentMedia provider format. No image data. |
-| `BotanicalWatercolor` | The twelve delivery JPEGs and the contact sheet of Botanical Watercolor 1.0.0, exposed as `BotanicalWatercolor.media`. |
+| one per edition: `AlpineReverie`, `ArtNouveauSeasons`, `BotanicalWatercolor`, `CelestialNocturne`, `GentleWildlife`, `JapaneseSeasons`, `MediterraneanLight`, `NordicLight`, `OldAppleTree`, `PolarLights`, `SeasonalHarvest`, `TwelveFacesOfFuji`, `WoodlandBrook`, `WoodlandWhispers`, `ZodiacCelestialFigures`, `ZodiacStarlight` | The twelve delivery JPEGs, the previews and any third-party notice of that edition, exposed as `<Product>.media` with its `<Product>.key`. |
+
+A product carries about 4 to 12 MB of images. SwiftPM still clones the whole repository (about
+125 MB of media) for any client, also a catalog-only one; only the linked products end up in
+the app.
 
 ```swift
 import IllustrationCatalog
@@ -85,34 +90,37 @@ swift test
 Scripts/check-clients.sh
 ```
 
-CI runs both on Linux (Swift 6.4.2 and 6.0) and macOS, and re-imports the manifest from its
-pinned source to compare.
+`swift test` includes `EditionMediaTests`, one table-driven check over all 16 media products:
+every installed file matches its manifest byte for byte, notices are present and every motif
+resolves offline. CI runs all of it on Linux (Swift 6.4.2 and 6.0) and macOS, and re-imports
+every manifest, report and media file from the pinned source to compare.
 
 ## Documentation
 
 - [Discovery audit](Docs/Discovery-Audit.md) of the artwork in Swift-Graphics-Design, with the
   [generated inventory report](Docs/Audit/Swift-Graphics-Design-f37d137.md)
-- [Qualification report](Docs/Qualification/botanical-watercolor-1.0.0.md) per item, with release blockers
+- [Qualification reports](Docs/Qualification) per edition and item, with release blockers
 - [DocumentMedia mapping](Docs/DocumentMedia.md)
-- [Expansion plan](Docs/Expansion.md) for the other 15 editions, calendar studies, icons and ornaments
+- [Expansion plan](Docs/Expansion.md) for calendar studies, icons and ornaments
 
 ## Provenance
 
-Botanical Watercolor 1.0.0 comes from
-[Swift-Graphics-Design at d9ffd41](https://github.com/ThorFuchs/Swift-Graphics-Design/tree/d9ffd4192cd54e6f4bfc2b68f0223b368e38b221/Assets/SeasonalHeaders/botanical-watercolor/v1)
-(ART-R0). [`Tools/import_artwork_edition.py`](Tools/import_artwork_edition.py) reads the source
-catalog and qualification at that commit, checks byte count, SHA-256, JPEG size and embedded ICC
-profile of every delivery file, matches each preview tile to its delivery file
-(`--pixel-check`, needs Pillow), writes the manifest and, with `--report`, the per-item
-qualification report. Existing IDs are kept exactly. The
-media files in `Sources/BotanicalWatercolor/Media` are byte-identical to the source.
+All editions come from
+[Swift-Graphics-Design](https://github.com/ThorFuchs/Swift-Graphics-Design) at pinned commits,
+listed in [`Tools/editions.json`](Tools/editions.json): Botanical Watercolor at `d9ffd41`
+(ART-R0, unchanged since), the other fifteen at `f37d137`.
+[`Tools/sync_editions.py`](Tools/sync_editions.py) runs
+[`Tools/import_artwork_edition.py`](Tools/import_artwork_edition.py) for each: it reads the
+source catalog and qualification at that commit, checks byte count, SHA-256, JPEG size and
+embedded ICC profile of every delivery file, matches each preview tile to its delivery file
+(`--pixel-check`, needs Pillow and NumPy), and writes the manifest, the qualification report and
+the media product with byte-identical files. Existing IDs are kept exactly.
 
-The artwork is AI-generated (built-in ImageGen, 2026-12-16); prompts are recorded in the source
-repository. The intended license is the repository's Apache-2.0. The edition stays a candidate
-until the maintainer's rights and provenance review.
-
-The other fifteen candidate editions of the source (180 further headers) follow after this
-first edition has been compared in the clients above; see the [expansion plan](Docs/Expansion.md).
+The artwork is AI-generated (built-in ImageGen, December 2026); prompts are recorded in the
+source repository. The intended license is the repository's Apache-2.0. The two zodiac editions
+also use star and constellation data under BSD-3-Clause; `LICENSE-d3-celestial.txt` ships in
+their media folder, and the offline check reports it missing if it is not installed. Every
+edition stays a candidate until the maintainer's rights and provenance review.
 
 ## License
 

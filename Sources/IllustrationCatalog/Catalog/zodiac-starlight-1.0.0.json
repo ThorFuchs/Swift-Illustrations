@@ -1,0 +1,885 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.zodiac-starlight",
+    "role": "seasonal.header",
+    "name": "Zodiac Starlight"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "Original ImageGen watercolor backgrounds; January style anchor; deterministic astronomical coordinate projection and zodiac glyph composite masters; generated 2026-12-17",
+    "notices": [
+      "LICENSE-d3-celestial.txt"
+    ]
+  },
+  "provenance": {
+    "method": "Original ImageGen watercolor backgrounds; January style anchor; deterministic astronomical coordinate projection and zodiac glyph composite masters",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/zodiac-starlight/v1",
+      "catalogSHA256": "e7daa00556b2379d610db0fcf860953f0bf931323a11fc4fdda263c2bb1cbdb6",
+      "qualificationSHA256": "00723109ced39529581702a7b7c08ab4673edddfacb5ff6f5971551ab12d2ee1",
+      "promptRecord": "Assets/SeasonalHeaders/zodiac-starlight/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.zodiac-starlight.01",
+        "art.seasonal-header.zodiac-starlight.02",
+        "art.seasonal-header.zodiac-starlight.03",
+        "art.seasonal-header.zodiac-starlight.04",
+        "art.seasonal-header.zodiac-starlight.05",
+        "art.seasonal-header.zodiac-starlight.06",
+        "art.seasonal-header.zodiac-starlight.07",
+        "art.seasonal-header.zodiac-starlight.08",
+        "art.seasonal-header.zodiac-starlight.09",
+        "art.seasonal-header.zodiac-starlight.10",
+        "art.seasonal-header.zodiac-starlight.11",
+        "art.seasonal-header.zodiac-starlight.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 548612,
+        "sha256": "3e5bdbc3d58bf888a251aba9b72fe6aff576449eafab44641e727806554a8d2d",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.zodiac-starlight.01",
+        "art.seasonal-header.zodiac-starlight.02",
+        "art.seasonal-header.zodiac-starlight.03",
+        "art.seasonal-header.zodiac-starlight.04",
+        "art.seasonal-header.zodiac-starlight.05",
+        "art.seasonal-header.zodiac-starlight.06",
+        "art.seasonal-header.zodiac-starlight.07",
+        "art.seasonal-header.zodiac-starlight.08",
+        "art.seasonal-header.zodiac-starlight.09",
+        "art.seasonal-header.zodiac-starlight.10",
+        "art.seasonal-header.zodiac-starlight.11",
+        "art.seasonal-header.zodiac-starlight.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 572418,
+        "sha256": "e0c03ff297fc99ce5cf6c707c095844bd8d0d6b4f06ffbf9362afaf9d9a3c236",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.zodiac-starlight.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Taurus — Winter Indigo",
+        "de": "Stier — Winterindigo"
+      },
+      "description": "Taurus (♉), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: Deep velvety indigo, blue-black and slate blue, frozen silver-blue at the margins..",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 13.592
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 438419,
+              "sha256": "cf22966a51ba067250e81f3f769473602f05df51cf181c06aac17490c2551a39",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "f478ec4e4bcd8616272ce93f8d005749e55cad90a6cfe32540ac21141046e280"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2329349,
+              "sha256": "f478ec4e4bcd8616272ce93f8d005749e55cad90a6cfe32540ac21141046e280",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Gemini — Pearl of Winter",
+        "de": "Zwillinge — Winternacht in Perlblau"
+      },
+      "description": "Gemini (♊), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep Prussian blue, smoky violet and cold silvery lavender veils; a whisper of frost-lit diffuse clouds hugging the far right and bottom.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 11.494
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 443871,
+              "sha256": "4ee647c5a650879cb04c556d58d7c1a56389cc379628820353e12711f31c81f0",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "4098890264d01dc0aff2027cb4a6343ad3247708c0a5db32000a148ad7a0332e"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2394032,
+              "sha256": "4098890264d01dc0aff2027cb4a6343ad3247708c0a5db32000a148ad7a0332e",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Cancer — First Violet Twilight",
+        "de": "Krebs — Erstes violettes Zwielicht"
+      },
+      "description": "Cancer (♋), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: ink plum, muted mauve and deep periwinkle; a diffuse dusty rose and pale lilac afterglow concentrated at the lower right, distinctly softer and brighter than January.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 7.835
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 406749,
+              "sha256": "e794e871750c62cd4d7b9a102d9ba95a8870e6b29474aa743de1568a22984919",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "df7c8f7865ed5c13e64ee88df3531e5af488f7f74a899722007c94eb344c9138"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2354532,
+              "sha256": "df7c8f7865ed5c13e64ee88df3531e5af488f7f74a899722007c94eb344c9138",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Leo — Blue Hour in Bloom",
+        "de": "Löwe — Blaue Stunde im Frühling"
+      },
+      "description": "Leo (♌), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep dusky cobalt and violet-blue blending into a tender blush apricot and pale lavender dusk near the lower margin and right edge; a delicate early spring evening.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 10.771
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 473292,
+              "sha256": "dd81cd9d9ce2388fa709849074a1dbd1e5616759ecd8b8834c7d130d211698dd",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e0df2bb603e38a953b02ba64ed891c99369d11e15323f3c6b2adef63b0847988"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2481241,
+              "sha256": "e0df2bb603e38a953b02ba64ed891c99369d11e15323f3c6b2adef63b0847988",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Virgo — Velvet Spring Sky",
+        "de": "Jungfrau — Samtener Frühlingshimmel"
+      },
+      "description": "Virgo (♍), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: dark desaturated petrol-teal and midnight aquamarine with an airy, softly granulated mint-turquoise and pearl blue atmospheric wash towards the lower right; quiet spring night.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 8.142
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 472737,
+              "sha256": "9d83a6e916591d0601d76ca0bfd94aea00550e461779ad1cf8c903a8a6667254",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "cd71c8c389330c19559df048629bc419d38fedbf03ad890078a309ec2b0f0b7d"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2346283,
+              "sha256": "cd71c8c389330c19559df048629bc419d38fedbf03ad890078a309ec2b0f0b7d",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Libra — Midsummer Afterglow",
+        "de": "Waage — Mittsommernachglühen"
+      },
+      "description": "Libra (♎), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep faded ultramarine, muted lilac and warm dusty coral-peach in the low horizon-like wash at the lower right; conspicuously luminous summer blue hour, not pitch black.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 5.86
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 481438,
+              "sha256": "33faa16b8e94bbfa0b5f91c715e4138b7ddb420acd5e9b4b7ca2971ed13b8aac",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "5b149b98d706e2ca90990f29854c5ae60d35cbbc7977c07f99984d302bea2bdd"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2456015,
+              "sha256": "5b149b98d706e2ca90990f29854c5ae60d35cbbc7977c07f99984d302bea2bdd",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Scorpius — Ember of Summer",
+        "de": "Skorpion — Sommerglut"
+      },
+      "description": "Scorpius (♏), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep warm indigo and dark aubergine transitioning to a restrained antique-gold, dusky copper, and rosewood glow along the bottom and far right, serene warm summer night.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 14.343
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 392849,
+              "sha256": "74e8eca867d577c3903b05ad3436ffab223b488b5c3083c84e9e55f35d2fb10a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b6fbd63390e0b6791951b8d1d6fa9273d2160fd13546faa5cafa01617ac1766d"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2283277,
+              "sha256": "b6fbd63390e0b6791951b8d1d6fa9273d2160fd13546faa5cafa01617ac1766d",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Sagittarius — Warm Starry Dusk",
+        "de": "Schütze — Warmer Sternenabend"
+      },
+      "description": "Sagittarius (♐), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep dusty peacock blue with soft sunset gold and warm amber, with touches of dusty apricot and terracotta in luminous diluted pigments along the far lower right, late-summer dusk in a gentle palette.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 8.784
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 485469,
+              "sha256": "0c4ae96377e778d4faea62af4d4d43003f256b35b960ca684e31f88e418d5865",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9df26acb5b0e2202301a2dc6e23784bbfd1577f89fd0b54bf7c7e6fd16925bb5"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2444233,
+              "sha256": "9df26acb5b0e2202301a2dc6e23784bbfd1577f89fd0b54bf7c7e6fd16925bb5",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Capricornus — Autumn Sapphires",
+        "de": "Steinbock — Herbstliche Saphire"
+      },
+      "description": "Capricornus (♑), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: dark sapphire and slate blue, cool pine-green blue and pale misty steel blue at the margins with hints of neutral honey ochre, a serene clear early autumn night.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 13.213
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 457425,
+              "sha256": "61c9864bf86eccd9b71e9a004e9ed67fe6c060e85f7bd4a4d0be95f0fcd71684",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "f4dcf9f6d715943070f8bc56cd96ba3427643c43e5fd4c927c6396a1b24529a7"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2338383,
+              "sha256": "f4dcf9f6d715943070f8bc56cd96ba3427643c43e5fd4c927c6396a1b24529a7",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Aquarius — Amethyst Evening",
+        "de": "Wassermann — Amethystabend"
+      },
+      "description": "Aquarius (♒), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep eggplant, soft smoky violet and desaturated mauve with a muted rosewood and mauve watercolor glow on the bottom and far right, cool deepening autumn dusk.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 13.288
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 354124,
+              "sha256": "ba3319cd16620dec469751638366dc45331a3e2e31a3a066a88d9a8fe9b08533",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "b3abba24fee3f3ba386d2c4e0a3ff8befdf68289e12e7e062aa92620c69e425b"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2189479,
+              "sha256": "b3abba24fee3f3ba386d2c4e0a3ff8befdf68289e12e7e062aa92620c69e425b",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Pisces — Mist Before Dawn",
+        "de": "Fische — Nebel vor der Morgenröte"
+      },
+      "description": "Pisces (♓), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: slate-indigo, stormy blue-gray and subdued lavender with a distinctly luminous silvery, faded blush peach predawn wash at the lower right, softly mist-like but no fog landscape.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 8.238
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 450498,
+              "sha256": "6a28b3c5432eca69bd09dabc6b1d3c4de86a049d461edc78df9420e77599c778",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "5adbf3dcbdb47bd53490bd9115696e0b76460f5a5a96a5a95ce060b14a58adc0"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2407681,
+              "sha256": "5adbf3dcbdb47bd53490bd9115696e0b76460f5a5a96a5a95ce060b14a58adc0",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.zodiac-starlight.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Aries — The Quiet Midnight",
+        "de": "Widder — Stille Mitternacht"
+      },
+      "description": "Aries (♈), a projected J2000 constellation figure with real surrounding catalogue stars and a symbolic zodiac mark over an independent gentle watercolor atmosphere: deep sophisticated indigo black and plum, a veiled wash of silver blue-green and muted icy lilac subtly pooling at far right and bottom, luminous cold winter midnight, rich soft granulation.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.5
+                },
+                "tone": "dark",
+                "proofInk": "#F8FAFC",
+                "minContrast": 12.343
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 430836,
+              "sha256": "79bb0edb311f77e9193f70259671ff20269b73672a9fd1fdd84717acd64bcde1",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "a3d757e5b01f71ca0111e987532b06bfbf760b7ed94264441959bb99d7fb4498"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2398956,
+              "sha256": "a3d757e5b01f71ca0111e987532b06bfbf760b7ed94264441959bb99d7fb4498",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

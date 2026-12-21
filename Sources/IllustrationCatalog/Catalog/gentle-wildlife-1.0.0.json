@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.gentle-wildlife",
+    "role": "seasonal.header",
+    "name": "Gentle Wildlife"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, January wildlife vignette style anchor; generated 2026-12-17"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January wildlife vignette style anchor",
+    "generatedOn": "2026-12-17",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/gentle-wildlife/v1",
+      "catalogSHA256": "aae364f277bde360351c9afb7a6d11fa028abe8a5ecdc74592e6c17313b983b7",
+      "qualificationSHA256": "eca90190be626044fe8235afa594420fbd76a2dc4c195013a0fbb8aed19b666d",
+      "promptRecord": "Assets/SeasonalHeaders/gentle-wildlife/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.gentle-wildlife.01",
+        "art.seasonal-header.gentle-wildlife.02",
+        "art.seasonal-header.gentle-wildlife.03",
+        "art.seasonal-header.gentle-wildlife.04",
+        "art.seasonal-header.gentle-wildlife.05",
+        "art.seasonal-header.gentle-wildlife.06",
+        "art.seasonal-header.gentle-wildlife.07",
+        "art.seasonal-header.gentle-wildlife.08",
+        "art.seasonal-header.gentle-wildlife.09",
+        "art.seasonal-header.gentle-wildlife.10",
+        "art.seasonal-header.gentle-wildlife.11",
+        "art.seasonal-header.gentle-wildlife.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 636604,
+        "sha256": "d57de125f94ab1ae3a1795667af79b883a719c1aac4946662a983486ffb58510",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.gentle-wildlife.01",
+        "art.seasonal-header.gentle-wildlife.02",
+        "art.seasonal-header.gentle-wildlife.03",
+        "art.seasonal-header.gentle-wildlife.04",
+        "art.seasonal-header.gentle-wildlife.05",
+        "art.seasonal-header.gentle-wildlife.06",
+        "art.seasonal-header.gentle-wildlife.07",
+        "art.seasonal-header.gentle-wildlife.08",
+        "art.seasonal-header.gentle-wildlife.09",
+        "art.seasonal-header.gentle-wildlife.10",
+        "art.seasonal-header.gentle-wildlife.11",
+        "art.seasonal-header.gentle-wildlife.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 656904,
+        "sha256": "c39cd59345f6e9d0f738eca253a35dad1d115577acb128213541737e70177f99",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.gentle-wildlife.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Red Fox",
+        "de": "Rotfuchs"
+      },
+      "description": "A peaceful red fox with a white chest and luxuriant tail in a tiny snow-dusted vignette, balanced by frosted grasses and twigs.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.686
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 487083,
+              "sha256": "2372afba6d95834957c242b0976a870c2cd7d674fbe670d3d6b9c20a546eb5e9",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "1a3a72fbd2cf75d959683faab458a42a4db5d8a8962bdd8461d1d644aa4b6ae4"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2710223,
+              "sha256": "1a3a72fbd2cf75d959683faab458a42a4db5d8a8962bdd8461d1d644aa4b6ae4",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Red Squirrel",
+        "de": "Eichhörnchen"
+      },
+      "description": "A red squirrel holds a small hazelnut beside winter pine twigs and cones, with cotton-paper frost wash.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.563
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 480996,
+              "sha256": "3cda8b0333b4d129468c3d613935a1e9325793aeb55a9e800dcb231ef12372b4",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e195ad6b053aa28dc65c717830a39369b5fe643f64139274625c09716be26957"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2587696,
+              "sha256": "e195ad6b053aa28dc65c717830a39369b5fe643f64139274625c09716be26957",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "Brown Hare",
+        "de": "Feldhase"
+      },
+      "description": "A brown hare alert but calm beside early crocuses, dry grasses and emerging spring shoots.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.791
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 455205,
+              "sha256": "a594d08f9a39d37a5d72fc858a472f4c956267c7285a28fe8050c8970149a278",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9e9c756fe198c8ffe59a32a14ee9e2d6af1493aad3ae5a3bad6d5c22bc3a78dd"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2556999,
+              "sha256": "9e9c756fe198c8ffe59a32a14ee9e2d6af1493aad3ae5a3bad6d5c22bc3a78dd",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Blue Tit",
+        "de": "Blaumeise"
+      },
+      "description": "A bright little blue tit perched upon a spring blossom branch.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.794
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 450431,
+              "sha256": "ab8a469e93555f520088760ca930ad7472c5b07b4915be36812b0316e4c7ca5e",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e31bc90ffa69ec70f23491292ee3f6160941bccf62280897d7167290d3ed6756"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2435752,
+              "sha256": "e31bc90ffa69ec70f23491292ee3f6160941bccf62280897d7167290d3ed6756",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Orange-tip Butterfly",
+        "de": "Aurorafalter"
+      },
+      "description": "An orange-tip butterfly rests among white and pale lilac meadow blossoms.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.919
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 444185,
+              "sha256": "ba370ff53314a09b58d7d196f248ce172d4080f40fd6f3f194a241370a6e2e62",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "bf01b84b231febcf8674818cee722b4295317e3c1a9c68e0e86746c25f256c6f"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2427475,
+              "sha256": "bf01b84b231febcf8674818cee722b4295317e3c1a9c68e0e86746c25f256c6f",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Hedgehog",
+        "de": "Igel"
+      },
+      "description": "A gentle brown hedgehog among fresh ferns and summer meadow flowers.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.754
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 533110,
+              "sha256": "e1050ddec3d8cec3a46cbe1d4488d3b49aee6ae4f6cc8d0b92a82fbbaa22d1be",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "3e2687138294ff8f8221534adf9951f31463773636c5644998e63ffab16cc033"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2701813,
+              "sha256": "3e2687138294ff8f8221534adf9951f31463773636c5644998e63ffab16cc033",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Roe Deer Fawn",
+        "de": "Rehkitz"
+      },
+      "description": "A peaceful spotted roe deer fawn rests on a little patch of summer meadow with flowers and grasses.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.546
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 530630,
+              "sha256": "fd613a115fc92015c0b02a289c3070a4e0d2286e06ed57805434be77a7603ccf",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "404b3547324a0bd0daac5128605d70763a97f419b990c1120615e2c72aa63da1"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2593133,
+              "sha256": "404b3547324a0bd0daac5128605d70763a97f419b990c1120615e2c72aa63da1",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "European Hamster",
+        "de": "Feldhamster"
+      },
+      "description": "A compact European field hamster among golden ripe wheat ears and a few field flowers.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.898
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 559989,
+              "sha256": "7e869de2c05f714a69ac7595a6014b9f5f72e4c0add335ba2fe72c9bd0c6352f",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e689e97294f51e0a9c7f15887fecd3714bf9dd572b78f30421b6d0f718785a22"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2643933,
+              "sha256": "e689e97294f51e0a9c7f15887fecd3714bf9dd572b78f30421b6d0f718785a22",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Kingfisher",
+        "de": "Eisvogel"
+      },
+      "description": "A jewel-blue kingfisher perched on a low twig over a tiny suggestion of water and reeds.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.898
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 479705,
+              "sha256": "aa645c914972e9cfbe05f594ee32df4673e6b9f43aa035c2b59b87fc16778516",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9ba13448d5b950317afbe8834e4d307b52599c200d1993a71532286be6005d36"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2493712,
+              "sha256": "9ba13448d5b950317afbe8834e4d307b52599c200d1993a71532286be6005d36",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "European Badger",
+        "de": "Dachs"
+      },
+      "description": "A peaceful European badger sits among fallen oak leaves and tiny acorns.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.281
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 526608,
+              "sha256": "a1c13a78964773fee3da14c451452f0227d15d497e7c83a49a9b4b33f1ba2306",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "4fe21c69b1991934136b59f9dbcce36bcdce75dec1b939e5a2f67025ceb7b80b"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2713498,
+              "sha256": "4fe21c69b1991934136b59f9dbcce36bcdce75dec1b939e5a2f67025ceb7b80b",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Tawny Owl",
+        "de": "Waldkauz"
+      },
+      "description": "A tawny owl perches quietly on an autumn oak branch in silvery mist.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.606
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 424598,
+              "sha256": "14f0196ea72d729539ae7e93ecc231cf98eba26ecb3cc76cb4f590d4a8087e8b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "1946cab6e54e440b90b0ec18a73b13e0a8e81c257de0a1c7b8cfb05ee66b7657"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2484613,
+              "sha256": "1946cab6e54e440b90b0ec18a73b13e0a8e81c257de0a1c7b8cfb05ee66b7657",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "European Robin",
+        "de": "Rotkehlchen"
+      },
+      "description": "A little robin with a warm red-orange breast perches among frosted branches and winter berries.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 10.472
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 455002,
+              "sha256": "8dceb6d356936c15603ca771fde166a099d761c3ec1c4e09212a86ce6346c7e5",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "efd0ee060c0254977a5123374470304862ce29232b0322c0ad891297ba6c6b17"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2539006,
+              "sha256": "efd0ee060c0254977a5123374470304862ce29232b0322c0ad891297ba6c6b17",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

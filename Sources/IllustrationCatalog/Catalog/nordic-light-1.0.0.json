@@ -1,0 +1,882 @@
+{
+  "format": "swift-illustrations.edition/1",
+  "series": {
+    "id": "art.seasonal-header.nordic-light",
+    "role": "seasonal.header",
+    "name": "Nordic Light"
+  },
+  "edition": "1.0.0",
+  "status": "candidate",
+  "rights": {
+    "license": "Apache-2.0",
+    "review": "pending",
+    "note": "AI-generated artwork. Rights and provenance review by the repository maintainer is required before release (source: repository-maintainer-review-required-before-release).",
+    "attribution": "AI-generated artwork; built-in ImageGen, May style anchor; generated 2026-12-16"
+  },
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, May style anchor",
+    "generatedOn": "2026-12-16",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "originalsDistributed": false,
+    "source": {
+      "repository": "https://github.com/ThorFuchs/Swift-Graphics-Design",
+      "commit": "f37d13760d7980f4716add0dc89656b4e5244676",
+      "path": "Assets/SeasonalHeaders/nordic-light/v1",
+      "catalogSHA256": "f1052b3a046e90d0b43e7c3f1e0fd46f06e02c3a12c7f0117118cdd62cf6fe2b",
+      "qualificationSHA256": "710a308871003118b81dd5a32e48c17c4d3b54b2b416198acd831ceb9cf2057b",
+      "promptRecord": "Assets/SeasonalHeaders/nordic-light/v1/prompts.md"
+    },
+    "hostOwned": [
+      "calendarMapping",
+      "presentationDefaults"
+    ]
+  },
+  "previews": [
+    {
+      "role": "contact-sheet",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.nordic-light.01",
+        "art.seasonal-header.nordic-light.02",
+        "art.seasonal-header.nordic-light.03",
+        "art.seasonal-header.nordic-light.04",
+        "art.seasonal-header.nordic-light.05",
+        "art.seasonal-header.nordic-light.06",
+        "art.seasonal-header.nordic-light.07",
+        "art.seasonal-header.nordic-light.08",
+        "art.seasonal-header.nordic-light.09",
+        "art.seasonal-header.nordic-light.10",
+        "art.seasonal-header.nordic-light.11",
+        "art.seasonal-header.nordic-light.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 462855,
+        "sha256": "e328c1af6d68692df8f7e51e8c05c36f0d8af371f436d76a7bdb85e80be194b9",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    },
+    {
+      "role": "title-specimen",
+      "selectable": false,
+      "covers": [
+        "art.seasonal-header.nordic-light.01",
+        "art.seasonal-header.nordic-light.02",
+        "art.seasonal-header.nordic-light.03",
+        "art.seasonal-header.nordic-light.04",
+        "art.seasonal-header.nordic-light.05",
+        "art.seasonal-header.nordic-light.06",
+        "art.seasonal-header.nordic-light.07",
+        "art.seasonal-header.nordic-light.08",
+        "art.seasonal-header.nordic-light.09",
+        "art.seasonal-header.nordic-light.10",
+        "art.seasonal-header.nordic-light.11",
+        "art.seasonal-header.nordic-light.12"
+      ],
+      "coversEvidence": "pixel-compare",
+      "embeddedText": true,
+      "file": {
+        "role": "preview",
+        "path": "title-preview.jpg",
+        "mediaType": "image/jpeg",
+        "widthPx": 1496,
+        "heightPx": 1712,
+        "byteCount": 471233,
+        "sha256": "a6173b3a2de1b2463bb3c79a1e5060979e3237fad6424fa07ada8a9391b5c13b",
+        "colorProfile": "embedded-icc-srgb",
+        "evidence": "bytes",
+        "status": "candidate"
+      }
+    }
+  ],
+  "motifs": [
+    {
+      "id": "art.seasonal-header.nordic-light.01",
+      "ordinal": 1,
+      "titles": {
+        "en": "Winter silence",
+        "de": "Winterstille"
+      },
+      "description": "a serene broad Nordic snow-covered fjord with quiet white slopes on the far left, one small grouping of frosted spruce at each edge, distant softly silhouetted blue-gray mountain ridges and a soft pearly winter sky",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.435
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/01-january.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 287640,
+              "sha256": "4392b4c9a1d19ff4204b7114075c878df9329fb38e4e81a9de702d50f35fc5f0",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "d77851caef4cff5cae8d4965d9948f28c4219e4b746bda19395150e5a2f08562"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 1967760,
+              "sha256": "d77851caef4cff5cae8d4965d9948f28c4219e4b746bda19395150e5a2f08562",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.02",
+      "ordinal": 2,
+      "titles": {
+        "en": "Blue frost",
+        "de": "Blauer Frost"
+      },
+      "description": "frozen Swedish lake with crystalline ice near the edges, delicate bare birch trunks and thin winter reeds, hazy distant snowy forest, soft pale blue midwinter dawn",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.975
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/02-february.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 403656,
+              "sha256": "4ddf1378a622227af76a58956beee183a1dae4a890781f1365f244e1a94879a6",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "559f6542aa055953caed7012ef2e160e5a772eb1e27e78384a346cfea995da04"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2304919,
+              "sha256": "559f6542aa055953caed7012ef2e160e5a772eb1e27e78384a346cfea995da04",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.03",
+      "ordinal": 3,
+      "titles": {
+        "en": "The first thaw",
+        "de": "Erstes Tauwetter"
+      },
+      "description": "melting snow drifts on rocky lake shores, slender birch trunks with buds, meltwater opening into a tranquil blue lake, distant low mountains softened by luminous mist",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.887
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/03-march.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 430695,
+              "sha256": "6c4d56a339597092d62dfe9d6d4ce872d915a4fa24e30b28954114b264613c27",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "4a61c91ebebef3761a0576715e4e287d393d25c213ce7a199f42ec6c7353a9d1"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2265137,
+              "sha256": "4a61c91ebebef3761a0576715e4e287d393d25c213ce7a199f42ec6c7353a9d1",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.04",
+      "ordinal": 4,
+      "titles": {
+        "en": "Spring coast",
+        "de": "Frühlingsküste"
+      },
+      "description": "quiet Scandinavian coastal inlet with smooth granite rocks, fresh green moss and tender new birch leaves, distant islands lost in spring mist, mild clear light",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.327
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/04-april.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 430411,
+              "sha256": "6d5a086dc016f5b80b28487fbddb10c99e5c7c57deaa5ada5e8036c7b048970a",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "050a1179685e6a8a40f0ac3e7f75a486f7ad385f73c8392b9e93a3c5c04d186a"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2273114,
+              "sha256": "050a1179685e6a8a40f0ac3e7f75a486f7ad385f73c8392b9e93a3c5c04d186a",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.05",
+      "ordinal": 5,
+      "titles": {
+        "en": "Spring fjord",
+        "de": "Frühlingsfjord"
+      },
+      "description": "A luminous Nordic fjord at late spring, fresh birches, moss, serene water and hazy distant peaks.",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.836
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/05-may.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 365389,
+              "sha256": "57a379488940b0f4eded5212d9e5d113bd63a5b248e10e741f17080b1fc154df",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "e15b2ccbda1444054219140a0254ac0cda1aea6ae599b7ddeb6cd6ccf5292fff"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2213741,
+              "sha256": "e15b2ccbda1444054219140a0254ac0cda1aea6ae599b7ddeb6cd6ccf5292fff",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.06",
+      "ordinal": 6,
+      "titles": {
+        "en": "Midsummer light",
+        "de": "Mittsommerlicht"
+      },
+      "description": "a wide still northern coast at midsummer, with open sea, smooth low rocky islands, white wildflowers and meadow grasses tucked into the lower corners, exceptionally pale gold evening sun glow reflected in quiet water; no birches, no mountains dominating the center",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 5.148
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/06-june.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 308009,
+              "sha256": "7e707402c9381fc08c35a5207e8b67b3fac45f77a1f07880527ddf9e9d31815b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "1dda8f2a6728cbfbabb1bb9827cdc3884847c2eb7840c4b65f200bd9a2e43eb7"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 1977842,
+              "sha256": "1dda8f2a6728cbfbabb1bb9827cdc3884847c2eb7840c4b65f200bd9a2e43eb7",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.07",
+      "ordinal": 7,
+      "titles": {
+        "en": "Summer meadow",
+        "de": "Sommerwiese"
+      },
+      "description": "an airy Scandinavian mountainside meadow with delicate purple lupine-like wildflowers and soft grass at the far edges, distant mountain plateau silhouettes under a broad cool luminous sky, tranquil summer morning; no lake or framing birches needed",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.461
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/07-july.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 349877,
+              "sha256": "6f5662776858b00c330b2b6e551d896b6066e64cfbb292951876c19ee5856af0",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "f7383f232119767d86d5dd5b87610710f1c91cbdcfb69aafa3ad91694a6fe55e"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2133002,
+              "sha256": "f7383f232119767d86d5dd5b87610710f1c91cbdcfb69aafa3ad91694a6fe55e",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.08",
+      "ordinal": 8,
+      "titles": {
+        "en": "Amber coast",
+        "de": "Bernsteinküste"
+      },
+      "description": "wind-softened Nordic sandy dunes, tufts of golden beach grass at left and right, smooth pale coastal sea and a quiet late-summer sky, a faint warm golden haze, open coast instead of the reference fjord",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.821
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/08-august.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 351850,
+              "sha256": "5dd63f0db81b5893e4efdb290d8eb6b99ad68d71d436dd1735254b25bd230b00",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "0d9211c945026436faea43480189a88b762e0f5d8ccf4ca1c8f2bd8eacffcfad"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2077515,
+              "sha256": "0d9211c945026436faea43480189a88b762e0f5d8ccf4ca1c8f2bd8eacffcfad",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.09",
+      "ordinal": 9,
+      "titles": {
+        "en": "Golden birches",
+        "de": "Goldene Birken"
+      },
+      "description": "a gentle northern inland lake valley with mature gold and copper birch foliage, heather and moss on the banks, pale autumn mist over the still water, distant mountains, restrained golden colors",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.102
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/09-september.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 523952,
+              "sha256": "d2069494da617abfb0e5dab79fa3c461d30c62db28351e3d4b53ac26a751ff1b",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "ac20b5ab41b98188bdb0f16c6d95d775bd2aa00a522fcbc8249edbc623d72780"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2460200,
+              "sha256": "ac20b5ab41b98188bdb0f16c6d95d775bd2aa00a522fcbc8249edbc623d72780",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.10",
+      "ordinal": 10,
+      "titles": {
+        "en": "Autumn mist",
+        "de": "Herbstnebel"
+      },
+      "description": "a quiet Scandinavian highland moor, clumps of muted russet heather and sparse turning mountain ash at the extreme edges, gently layered blue-gray hills vanishing into pale mist, no lake needed, soft overcast autumn light",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 8.168
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/10-october.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 412078,
+              "sha256": "c8b4a54048b9ffc700e374027a3336cc07f4f0651f261bb8831340719852eabf",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "68a194bc6b67509d33e8f6149629e833810227b18fd69e30feb6d3f59950274d"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2291951,
+              "sha256": "68a194bc6b67509d33e8f6149629e833810227b18fd69e30feb6d3f59950274d",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.11",
+      "ordinal": 11,
+      "titles": {
+        "en": "Sea of mist",
+        "de": "Nebelmeer"
+      },
+      "description": "a peaceful remote Nordic rocky coast in late autumn, silhouettes of low rocky islands in layers of silvery mist and a few fine dry grasses at the edges, broadly pale overcast sky, quiet rain-washed sea; no snow, no birch trees",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 9.238
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/11-november.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 278852,
+              "sha256": "35a6f7cadb143ff71d4122d8ae5de337c302737e142145c49cf742d2328f1b99",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "9c3b3a6122e077d135f8e8c8fbb0f8311bf539a2b19de7c26640ff5c4d829fd3"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2000544,
+              "sha256": "9c3b3a6122e077d135f8e8c8fbb0f8311bf539a2b19de7c26640ff5c4d829fd3",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.12",
+      "ordinal": 12,
+      "titles": {
+        "en": "Winter glow",
+        "de": "Winterleuchten"
+      },
+      "description": "a snowy Scandinavian pine forest opening toward a wide quiet frozen lake, snow-laden spruce and pines chiefly at far sides, tiny warm golden glow just near the distant horizon, pale dusk pink and icy blue above the snow. A peaceful natural winter scene, no religious decorations or houses",
+      "variants": [
+        {
+          "name": "banner-3x1",
+          "placement": {
+            "aspectRatio": [
+              3,
+              1
+            ],
+            "focalPoint": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "safeAreas": [
+              {
+                "role": "title",
+                "rect": {
+                  "x": 0.34,
+                  "y": 0.2,
+                  "width": 0.32,
+                  "height": 0.6
+                },
+                "tone": "light",
+                "proofInk": "#282D25",
+                "minContrast": 7.426
+              }
+            ]
+          },
+          "files": [
+            {
+              "role": "delivery",
+              "path": "images/12-december.jpg",
+              "mediaType": "image/jpeg",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 418635,
+              "sha256": "9f40a4be72afe38919b47c3bb67017af988bd142b8e17877cce37e8e1458d251",
+              "colorProfile": "embedded-icc-srgb",
+              "evidence": "bytes",
+              "status": "candidate",
+              "derivedFrom": "3792ac04461f9d19b839f5896b6fc642826fac2e914485c02b800c720399b5c2"
+            },
+            {
+              "role": "original",
+              "mediaType": "image/png",
+              "widthPx": 2172,
+              "heightPx": 724,
+              "byteCount": 2290133,
+              "sha256": "3792ac04461f9d19b839f5896b6fc642826fac2e914485c02b800c720399b5c2",
+              "colorProfile": "untagged-rgb-as-srgb",
+              "evidence": "recorded",
+              "status": "candidate",
+              "distributed": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
