@@ -1,6 +1,7 @@
 #!/bin/sh
 # Builds and tests the client packages. The model client must not carry any image, the Botanical
 # client only its own edition.
+# Needs Python 3 for the media check.
 # Usage: Scripts/check-clients.sh [--without-interop]
 set -eu
 cd "$(dirname "$0")/.."
