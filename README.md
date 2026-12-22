@@ -7,7 +7,9 @@ product that a host links only when it shows that series.
 **Status: development, no release.** The catalog holds 20 editions: 16 seasonal-header editions
 with 192 motifs, the Yellow River solar-term edition with 24 term artworks and its 12
 Gregorian month composites, 611 curated Tabler icons and three vector ornaments. Every edition is a **candidate**: its rights and provenance review is pending, so it is
-offered only to hosts that opt in with `SelectionPolicy.includingCandidates`.
+offered only to hosts that opt in with `SelectionPolicy.includingCandidates`, in review mode. An
+empty default offer is therefore the correct state today. [Docs/Release.md](Docs/Release.md) says
+what a package release and a media approval each decide.
 
 ## Model
 
@@ -74,8 +76,9 @@ in the pinned source catalog.
 | `VectorOrnaments` | Three ornaments (oval flourish frame, botanical corner, geometric seal), each as normalized SVG with its source-faithful derivative and raw publication, and the provenance notice. |
 
 A product carries about 4 to 12 MB of images. SwiftPM still clones the whole repository (about
-125 MB of media) for any client, also a catalog-only one; only the linked products end up in
-the app.
+140 MB of files, plus Git history) for any client, also a catalog-only one; only the linked products
+end up in the app. `Scripts/check-client-media.sh` measures the second part: the model client embeds
+the 1.5 MB of manifests and no image, the Botanical client adds its own 6.3 MB and nothing else.
 
 ```swift
 import IllustrationCatalog
@@ -109,16 +112,16 @@ unless the host opts in.
 
 | Client | Checks |
 | --- | --- |
-| [`Clients/1-ModelOnly`](Clients/1-ModelOnly) | Catalog only: browse, choose, resolve to metadata, reopen. The build must contain no image file. |
-| [`Clients/2-BotanicalWatercolor`](Clients/2-BotanicalWatercolor) | Exactly one series with its real files: offline selection, missing variant, changed file, duplicate ID, reopening with the same revision, missing IDs kept. Runnable: `swift run botanical-example 3`. |
-| [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | The Botanical edition and both vector catalogs registered as Swift-Styles `OfflineMediaProvider`s (Swift-Styles DocumentMedia contract v1, pinned at `18fa8ce`), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
+| [`Clients/1-ModelOnly`](Clients/1-ModelOnly) | Catalog only: browse, choose, resolve to metadata, reopen. The build must contain no image, checked by content. |
+| [`Clients/2-BotanicalWatercolor`](Clients/2-BotanicalWatercolor) | Exactly one series with its real files: offline selection, missing variant, changed file, duplicate ID, reopening with the same revision, missing IDs kept. Runnable: `swift run botanical-example --review 3`; without `--review` it goes on without a picture. |
+| [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | A seasonal header, a calendar month, a Tabler icon and the vector ornaments registered as Swift-Styles `OfflineMediaProvider`s (Swift-Styles DocumentMedia contract v1, pinned at main `0943f07` with Swift-Color 0.2.0), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
 
 ```sh
 swift test
 Scripts/check-clients.sh
 ```
 
-`swift test` includes `EditionMediaTests`, one table-driven check over all 16 media products:
+`swift test` includes `EditionMediaTests`, one table-driven check over all 20 media products:
 every installed file matches its manifest byte for byte, notices are present and every motif
 resolves offline. CI runs all of it on Linux (Swift 6.4.2 and 6.0) and macOS, and re-imports
 every manifest, report and media file from the pinned source to compare.
@@ -129,6 +132,7 @@ every manifest, report and media file from the pinned source to compare.
   [generated inventory report](Docs/Audit/Swift-Graphics-Design-f37d137.md)
 - [Qualification reports](Docs/Qualification) per edition and item, with release blockers
 - [DocumentMedia mapping](Docs/DocumentMedia.md)
+- [Release scope](Docs/Release.md): package release and media approval
 - [Expansion plan](Docs/Expansion.md) for calendar studies, icons and ornaments
 - [VAR-R1 brief](Production/VAR-R1/README.md): calendar variants and print resolution (issue #6)
 

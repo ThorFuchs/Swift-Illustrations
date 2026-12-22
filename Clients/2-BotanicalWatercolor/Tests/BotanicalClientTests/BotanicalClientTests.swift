@@ -13,8 +13,18 @@ func mediaCopy() throws -> DirectoryMedia {
     return DirectoryMedia(BotanicalWatercolor.key, directory: target)
 }
 
-@Test func everyFileOfTheEditionIsVerifiedOffline() throws {
+@Test func withoutReviewModeTheHostRunsWithAnEmptyOffer() throws {
     let host = try BotanicalHost()
+    #expect(host.library.motifs(in: BotanicalWatercolor.key, policy: host.policy).isEmpty)
+    #expect(throws: SelectionError.self) { try host.choose(ids[0]) }
+    // A document saved by a review build keeps its reference; the installed file is not shown.
+    let stored = try BotanicalHost(policy: .includingCandidates).choose(ids[0])
+    let resolved = host.open(stored)
+    #expect(resolved.availability == .candidate && resolved.data == nil && resolved.reference == stored)
+}
+
+@Test func everyFileOfTheEditionIsVerifiedOffline() throws {
+    let host = try BotanicalHost(policy: .includingCandidates)
     let edition = try #require(host.library.edition(BotanicalWatercolor.key))
     let check = edition.check(BotanicalWatercolor.media)
     #expect(check.problems.isEmpty, "\(check.problems.keys.sorted())")
@@ -22,7 +32,7 @@ func mediaCopy() throws -> DirectoryMedia {
 }
 
 @Test func offlineSelectionShowsTheChosenBytes() throws {
-    let host = try BotanicalHost()
+    let host = try BotanicalHost(policy: .includingCandidates)
     for id in ids {
         let reference = try host.choose(id)
         let resolved = host.open(reference)
@@ -34,7 +44,7 @@ func mediaCopy() throws -> DirectoryMedia {
 }
 
 @Test func aMissingVariantStaysVisible() throws {
-    let host = try BotanicalHost()
+    let host = try BotanicalHost(policy: .includingCandidates)
     #expect(throws: SelectionError.self) { try host.choose(ids[0], variant: "square") }
     let stored = IllustrationReference(
         series: BotanicalWatercolor.key.series, edition: "1.0.0", motif: ids[0], variant: "square")
@@ -44,7 +54,7 @@ func mediaCopy() throws -> DirectoryMedia {
 
 @Test func aChangedFileIsRefused() throws {
     let copy = try mediaCopy()
-    let host = try BotanicalHost(media: copy)
+    let host = try BotanicalHost(media: copy, policy: .includingCandidates)
     let reference = try host.choose(ids[2])
     #expect(host.open(reference).availability == .available)
     let url = copy.directory.appendingPathComponent("images/03-march.jpg")
@@ -76,7 +86,7 @@ struct Page: Codable, Equatable {
 }
 
 @Test func reopeningWithTheSameRevisionShowsTheSameFiles() throws {
-    let host = try BotanicalHost()
+    let host = try BotanicalHost(policy: .includingCandidates)
     let pages = [
         Page(heading: "Januar", header: try host.choose(ids[0])),
         Page(
@@ -93,7 +103,7 @@ struct Page: Codable, Equatable {
     encoder.outputFormatting = .sortedKeys
     let saved = try encoder.encode(pages)
 
-    let reopenedHost = try BotanicalHost()
+    let reopenedHost = try BotanicalHost(policy: .includingCandidates)
     let reopened = try JSONDecoder().decode([Page].self, from: saved)
     #expect(reopened == pages)
     let before = pages.compactMap(\.header).map(host.open)

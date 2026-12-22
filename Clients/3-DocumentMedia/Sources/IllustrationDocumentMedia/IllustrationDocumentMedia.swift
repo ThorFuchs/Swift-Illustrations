@@ -53,10 +53,13 @@ extension MediaRegistry {
     /// Registers one installed edition as an offline provider.
     ///
     /// Writes `media-provider.json` into the edition's media folder, which therefore has to be
-    /// writable (a copy, for bundled media). Candidates are listed with their status, so the
-    /// registry's `admitting` decides whether they are shown.
-    public mutating func register(_ edition: Edition, media directory: URL) throws {
-        let manifest = try DocumentMediaManifest.data(for: edition, policy: .includingCandidates)
+    /// writable (a copy, for bundled media). By default only admitted motifs are listed, so a
+    /// production provider may be empty. A review host passes `.includingCandidates`; candidates
+    /// then carry their status and the registry's `admitting` still decides whether they are shown.
+    public mutating func register(
+        _ edition: Edition, media directory: URL, policy: SelectionPolicy = .admittedOnly
+    ) throws {
+        let manifest = try DocumentMediaManifest.data(for: edition, policy: policy)
         try manifest.write(to: directory.appendingPathComponent(OfflineMediaProvider.manifestName))
         register(try OfflineMediaProvider(directory: directory))
     }

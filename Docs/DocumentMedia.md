@@ -1,7 +1,7 @@
 # Using an edition through Swift-Styles DocumentMedia
 
 Swift-Styles' `DocumentMedia` (contract version 1 at
-[`18fa8ce`](https://github.com/ThorFuchs/Swift-Styles/blob/18fa8cec691300d80b9268a5207e73cfe596c7b1/Docs/DocumentMedia.md))
+[`0943f07`](https://github.com/ThorFuchs/Swift-Styles/blob/0943f077de7a445ade621cc8d240355e854bcd0a/Docs/DocumentMedia.md))
 reads offline providers from a folder with `media-provider.json`. Swift-Illustrations does not
 depend on Swift-Styles. The core package only writes that manifest
 (`DocumentMediaManifest.data(for:policy:)`). The adapter lives in the integration client
@@ -22,8 +22,10 @@ depend on Swift-Styles. The core package only writes that manifest
 | variant `name`, `file`, `sha256`, `mediaType`, `width`, `height`, `bytes` | delivery file, `role: "original"` |
 
 With the default policy candidates are left out entirely, which is also safe for readers of
-the first DocumentMedia version (they ignore `status`). The adapter writes candidates with their
-status, and the registry's `admitting` decides whether they are shown.
+the first DocumentMedia version (they ignore `status`). The adapter does the same:
+`register(_:media:)` lists admitted motifs only. A review host calls
+`register(_:media:policy: .includingCandidates)`; candidates are then written with their status, and
+the registry's `admitting` still decides whether they are shown. Both steps are needed.
 
 ## Stored selection
 
@@ -33,8 +35,13 @@ status, and the registry's `admitting` decides whether they are shown.
 
 ## Behaviour (tested in client 3)
 
-- **Candidates:** hidden by default (`notAdmitted(.candidate)`, no search hits); visible with
-  `admitting: [.admitted, .candidate]`.
+- **Production:** the provider lists nothing while no edition is admitted. That is a valid state:
+  the offer is empty, a stored reference is kept and reported as `itemMissing`.
+- **Candidates:** registered in review mode but not admitted by the registry, they are
+  `notAdmitted(.candidate)` with no search hits; visible with `admitting: [.admitted, .candidate]`.
+- **Theme change:** neither the reference nor the bytes change, and no file is read. The style has no
+  access to the selection.
+- **Offline reopen:** the saved document resolves to the same bytes once the provider is there again.
 - **Provider missing:** `providerMissing`; the stored reference stays as saved.
 - **Other edition stored:** `revisionUnavailable(stored:installed:)`; the catalog reports
   `editionMissing`. Nothing is substituted.
@@ -51,7 +58,8 @@ status, and the registry's `admitting` decides whether they are shown.
 
 The optional `TablerIcons` (`icon.tabler`) and `VectorOrnaments` (`ornament.vector`) products
 register through the same adapter; there is no separate icon provider contract. Client 3 covers
-them in `VectorCatalogInteropTests`:
+them in `VectorCatalogInteropTests`, and in `RepresentativeMediaTests` together with a seasonal header
+and a calendar month:
 
 - **Default selection:** no candidates; the candidate view lists all 611 icons and 3 ornaments.
 - **Missing filled icon:** `variantMissing("filled")`; no other drawing stands in.
@@ -59,7 +67,9 @@ them in `VectorCatalogInteropTests`:
   own IDs, and both IDs survive the round trip to `IllustrationReference`.
 - **Digest:** a changed SVG is `digestMismatch`.
 - **Provider missing:** the stored icon or ornament reference stays as saved.
-- **Own paint:** ornaments have no `tint`; the seal is delivered as `normalized.svg` with its
+- **Geometry:** the delivered SVG has the exact `viewBox` the catalog records.
+- **Own paint:** the fill, stroke and style values of each ornament equal those of its unchanged
+  publication. Ornaments have no `tint`; the seal is delivered as `normalized.svg` with its
   white ground. Raw and static files stay provenance records and are never selected, also
   when the delivery file is missing (`fileMissing`).
 

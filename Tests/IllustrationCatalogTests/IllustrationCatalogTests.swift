@@ -61,6 +61,18 @@ import Testing
     #expect(resolved.file?.path == "images/01-january.jpg")
 }
 
+/// The catalog lists 20 editions; that is not 20 releases. Admitting one is a rights decision and
+/// changes this list on purpose.
+@Test func noBundledEditionIsAdmittedAndTheDefaultOfferIsEmpty() throws {
+    let library = try IllustrationLibrary.bundled()
+    #expect(library.editions.count == 20)
+    #expect(library.editions.filter { $0.status == .admitted || $0.rights.isApproved }.map(\.key.description) == [])
+    #expect(library.editions.allSatisfy { library.motifs(in: $0.key).isEmpty })
+    // Every edition names its license and origin while it waits for review.
+    #expect(library.editions.allSatisfy { !$0.rights.license.isEmpty && $0.rights.attribution?.isEmpty == false })
+    #expect(library.editions.allSatisfy { $0.provenance.source?.commit.count == 40 })
+}
+
 @Test func theDocumentMediaProjectionHidesCandidatesByDefault() throws {
     let key = EditionKey(series: "art.seasonal-header.botanical-watercolor", edition: "1.0.0")
     let edition = try #require(try IllustrationLibrary.bundled().edition(key))
