@@ -13,7 +13,7 @@ func installed(admitting: Set<MediaStatus>) throws -> (registry: MediaRegistry, 
     try FileManager.default.copyItem(at: BotanicalWatercolor.directory, to: folder)
     let edition = try #require(try IllustrationLibrary.bundled().edition(BotanicalWatercolor.key))
     var registry = MediaRegistry.illustrations(admitting: admitting)
-    try registry.register(edition, media: folder)
+    try registry.register(edition, media: folder, policy: .includingCandidates)
     return (registry, folder, edition)
 }
 

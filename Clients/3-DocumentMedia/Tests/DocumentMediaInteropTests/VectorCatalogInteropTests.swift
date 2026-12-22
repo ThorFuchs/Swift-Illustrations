@@ -18,7 +18,7 @@ func installedVectors(admitting: Set<MediaStatus>) throws -> (registry: MediaReg
     ] {
         let folder = FileManager.default.temporaryDirectory.appendingPathComponent("vectors-\(UUID().uuidString)")
         try FileManager.default.copyItem(at: directory, to: folder)
-        try registry.register(try #require(library.edition(key)), media: folder)
+        try registry.register(try #require(library.edition(key)), media: folder, policy: .includingCandidates)
         folders.append(folder)
     }
     return (registry, folders[0], folders[1])
