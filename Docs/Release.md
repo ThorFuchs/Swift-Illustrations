@@ -23,16 +23,15 @@ builds and tests, where the host names it.
 
 ## Tested with
 
-| | Commit |
+| | Version |
 | --- | --- |
-| Swift-Styles DocumentMedia contract v1 | `0943f07` (main, successor of `1607c11`) |
+| Swift-Styles DocumentMedia contract v1 | 0.1.0 (`0943f07`) |
 | Swift-Color, through Swift-Styles | 0.2.0 |
 | Swift | 6.4.2 and 6.0 on Linux, Xcode 27.2 on macOS (client 3 needs 6.1 or later) |
 
 ## Before a tag
 
-Swift-Styles has no tag. When it has one, `Clients/3-DocumentMedia` moves from the commit to a version
-range and its `Package.resolved` is refreshed. The products do not depend on Swift-Styles, so this
-blocks the adapter's qualification, not `IllustrationCatalog`.
+No dependency is open: client 3 uses the Swift-Styles 0.1.x releases, and the products depend on
+nothing. Tagging is the maintainer's decision, and it approves no edition.
 
 Out of scope here: the original catalogue work (#1) and further aspect ratios (#6).

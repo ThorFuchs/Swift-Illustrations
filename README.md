@@ -114,7 +114,7 @@ unless the host opts in.
 | --- | --- |
 | [`Clients/1-ModelOnly`](Clients/1-ModelOnly) | Catalog only: browse, choose, resolve to metadata, reopen. The build must contain no image, checked by content. |
 | [`Clients/2-BotanicalWatercolor`](Clients/2-BotanicalWatercolor) | Exactly one series with its real files: offline selection, missing variant, changed file, duplicate ID, reopening with the same revision, missing IDs kept. Runnable: `swift run botanical-example --review 3`; without `--review` it goes on without a picture. |
-| [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | A seasonal header, a calendar month, a Tabler icon and the vector ornaments registered as Swift-Styles `OfflineMediaProvider`s (Swift-Styles DocumentMedia contract v1, pinned at main `0943f07` with Swift-Color 0.2.0), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
+| [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | A seasonal header, a calendar month, a Tabler icon and the vector ornaments registered as Swift-Styles `OfflineMediaProvider`s (Swift-Styles DocumentMedia contract v1, Swift-Styles 0.1.x with Swift-Color 0.2.0), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
 
 ```sh
 swift test

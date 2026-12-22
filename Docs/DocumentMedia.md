@@ -1,7 +1,7 @@
 # Using an edition through Swift-Styles DocumentMedia
 
 Swift-Styles' `DocumentMedia` (contract version 1 at
-[`0943f07`](https://github.com/ThorFuchs/Swift-Styles/blob/0943f077de7a445ade621cc8d240355e854bcd0a/Docs/DocumentMedia.md))
+[0.1.0](https://github.com/ThorFuchs/Swift-Styles/blob/0.1.0/Docs/DocumentMedia.md))
 reads offline providers from a folder with `media-provider.json`. Swift-Illustrations does not
 depend on Swift-Styles. The core package only writes that manifest
 (`DocumentMediaManifest.data(for:policy:)`). The adapter lives in the integration client
