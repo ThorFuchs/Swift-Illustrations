@@ -3,9 +3,9 @@
 import PackageDescription
 
 // The Botanical Watercolor edition and the optional icon and ornament catalogs registered as
-// offline providers of Swift-Styles DocumentMedia (contract version 1). Swift-Styles has no tag yet, so
-// the client pins the merged main commit 0943f07 (Swift-Color 0.2.0). Replace it with a version
-// range once a tag exists. The root package stays independent of Swift-Styles.
+// offline providers of Swift-Styles DocumentMedia (contract version 1). Before 1.0
+// a minor version of Swift-Styles may break its API, so the range ends at the next one;
+// Package.resolved records the tested version. The root package stays independent of Swift-Styles.
 let package = Package(
     name: "DocumentMediaInterop",
     platforms: [.macOS(.v15), .iOS(.v18)],
@@ -13,7 +13,7 @@ let package = Package(
         .package(name: "Swift-Illustrations", path: "../.."),
         .package(
             url: "https://github.com/ThorFuchs/Swift-Styles.git",
-            revision: "0943f077de7a445ade621cc8d240355e854bcd0a"),
+            .upToNextMinor(from: "0.1.0")),
     ],
     targets: [
         .target(
