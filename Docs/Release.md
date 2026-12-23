@@ -7,7 +7,7 @@ manifests and the adapter contract are ready to depend on. It approves no pictur
 | --- | --- | --- |
 | Decides | Maintainer, by tagging a commit | Maintainer, per edition, in its manifest (`status`, `rights.review`) |
 | Gate | CI on Linux and macOS, clients, compatible dependencies | Rights and provenance review; for solar terms also language, artwork and cultural review |
-| State | Candidate, no tag | **0 of 20** editions admitted |
+| State | 0.1.0 (`0440275`) | **0 of 20** editions admitted |
 
 The 20 catalog editions are 20 candidates, not 20 production releases. With the default
 `SelectionPolicy.admittedOnly` every edition offers nothing, `reference` throws `.candidate`, and a
@@ -29,7 +29,7 @@ builds and tests, where the host names it.
 | Swift-Color, through Swift-Styles | 0.2.0 |
 | Swift | 6.4.2 and 6.0 on Linux, Xcode 27.2 on macOS (client 3 needs 6.1 or later) |
 
-## Before a tag
+## Before the next tag
 
 No dependency is open: client 3 uses the Swift-Styles 0.1.x releases, and the products depend on
 nothing. Tagging is the maintainer's decision, and it approves no edition.

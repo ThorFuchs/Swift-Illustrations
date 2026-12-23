@@ -4,7 +4,7 @@ Independently versioned illustration series, editions and variants for documents
 The catalog works offline and carries no image data; each edition's media are a separate
 product that a host links only when it shows that series.
 
-**Status: development, no release.** The catalog holds 20 editions: 16 seasonal-header editions
+**Status: package 0.1.0, no edition approved.** The catalog holds 20 editions: 16 seasonal-header editions
 with 192 motifs, the Yellow River solar-term edition with 24 term artworks and its 12
 Gregorian month composites, 611 curated Tabler icons and three vector ornaments. Every edition is a **candidate**: its rights and provenance review is pending, so it is
 offered only to hosts that opt in with `SelectionPolicy.includingCandidates`, in review mode. An
@@ -67,6 +67,11 @@ placement are not part of the catalog. They stay with the host and remain readab
 in the pinned source catalog.
 
 ## Products
+
+```swift
+.package(url: "https://github.com/ThorFuchs/Swift-Illustrations.git", .upToNextMinor(from: "0.1.0"))
+// target: .product(name: "IllustrationCatalog", package: "Swift-Illustrations")
+```
 
 | Product | Contents |
 | --- | --- |
