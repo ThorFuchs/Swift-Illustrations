@@ -25,7 +25,7 @@ let package = Package(
     products: [.library(name: "IllustrationCatalog", targets: ["IllustrationCatalog"])]
         + (mediaEditions + vectorCatalogs).map { .library(name: $0, targets: [$0]) },
     targets: [
-        .target(name: "IllustrationCatalog", resources: [.copy("Catalog")]),
+        .target(name: "IllustrationCatalog", resources: [.copy("Catalog"), .copy("delivery-index.json")]),
         .testTarget(name: "IllustrationCatalogTests", dependencies: ["IllustrationCatalog"]),
         .testTarget(
             name: "EditionMediaTests",
