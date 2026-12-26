@@ -26,6 +26,8 @@ jobs:
       - run: swift test
       - name: Model client, one-series client and DocumentMedia interop
         run: Scripts/check-clients.sh
+      - name: Delivery index and loading an edition
+        run: Scripts/check-delivery.sh
 
   linux-minimum:
     name: Linux / Swift 6.0 (tools version)
@@ -91,6 +93,8 @@ jobs:
       - run: swift test
       - name: Model client, one-series client and DocumentMedia interop
         run: Scripts/check-clients.sh
+      - name: Delivery index and loading an edition
+        run: Scripts/check-delivery.sh
       - name: Build for iOS
         run: |
           xcodebuild build -scheme Swift-Illustrations-Package -destination 'generic/platform=iOS' \

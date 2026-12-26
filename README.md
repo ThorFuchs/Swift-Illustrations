@@ -120,10 +120,12 @@ unless the host opts in.
 | [`Clients/1-ModelOnly`](Clients/1-ModelOnly) | Catalog only: browse, choose, resolve to metadata, reopen. The build must contain no image, checked by content. |
 | [`Clients/2-BotanicalWatercolor`](Clients/2-BotanicalWatercolor) | Exactly one series with its real files: offline selection, missing variant, changed file, duplicate ID, reopening with the same revision, missing IDs kept. Runnable: `swift run botanical-example --review 3`; without `--review` it goes on without a picture. |
 | [`Clients/3-DocumentMedia`](Clients/3-DocumentMedia) | A seasonal header, a calendar month, a Tabler icon and the vector ornaments registered as Swift-Styles `OfflineMediaProvider`s (Swift-Styles DocumentMedia contract v1, Swift-Styles 0.1.x with Swift-Color 0.2.0), with the reference adapter and an image-header content check. See [Docs/DocumentMedia.md](Docs/DocumentMedia.md). |
+| [`Clients/4-ResourceDelivery`](Clients/4-ResourceDelivery) | Two editions installed on request with Swift-Styles `ResourceDelivery` instead of being linked: files, notices and a stored choice before and after. Run by `Scripts/check-delivery.sh`. See [Docs/Delivery.md](Docs/Delivery.md). |
 
 ```sh
 swift test
 Scripts/check-clients.sh
+Scripts/check-delivery.sh
 ```
 
 `swift test` includes `EditionMediaTests`, one table-driven check over all 20 media products:
@@ -137,6 +139,7 @@ every manifest, report and media file from the pinned source to compare.
   [generated inventory report](Docs/Audit/Swift-Graphics-Design-f37d137.md)
 - [Qualification reports](Docs/Qualification) per edition and item, with release blockers
 - [DocumentMedia mapping](Docs/DocumentMedia.md)
+- [Delivering single editions](Docs/Delivery.md) from a file server
 - [Release scope](Docs/Release.md): package release and media approval
 - [Expansion plan](Docs/Expansion.md) for calendar studies, icons and ornaments
 - [VAR-R1 brief](Production/VAR-R1/README.md): calendar variants and print resolution (issue #6)

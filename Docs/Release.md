@@ -15,6 +15,9 @@ stored reference resolves to `.candidate` without bytes. That is valid behaviour
 without artwork and keeps the reference. `SelectionPolicy.includingCandidates` belongs in review
 builds and tests, where the host names it.
 
+The delivery index follows the same decision: it lists admitted editions only, see
+[Delivery.md](Delivery.md).
+
 ## Supported products
 
 - `IllustrationCatalog`: model and manifests, no images, no dependency.
