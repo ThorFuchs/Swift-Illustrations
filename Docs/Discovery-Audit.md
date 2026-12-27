@@ -4,8 +4,8 @@ Audit of the artwork inventory that moves to Swift-Illustrations, at Swift-Graph
 [`f37d137`](https://github.com/ThorFuchs/Swift-Graphics-Design/tree/f37d13760d7980f4716add0dc89656b4e5244676).
 The machine-generated part with every catalog, file count, size and finding is
 [Audit/Swift-Graphics-Design-f37d137.md](Audit/Swift-Graphics-Design-f37d137.md), produced by
-`Tools/audit_source_inventory.py` from Git objects at that commit. CI regenerates it and fails
-when it drifts. The source repository is only read.
+`Tools/audit_source_inventory.py` from the record of that commit in `Tools/RecordedSource`. CI
+regenerates it and fails when it drifts. The source repository is not needed for that.
 
 ## What exists
 

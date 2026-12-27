@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""Import every edition listed in Tools/editions.json from a Swift-Graphics-Design checkout.
+"""Import every edition listed in Tools/editions.json from the recorded source.
 
-For each edition this writes, from the git objects at the pinned commit (never the
-working tree):
+The source is Swift-Graphics-Design at pinned commits, kept in this repository as described in
+recorded_source.py. Every file is checked against its Git blob ID there. For each edition this
+writes:
 
 - Sources/IllustrationCatalog/Catalog/<slug>-<version>.json via import_artwork_edition.py, or
   import_solar_term_edition.py for `"kind": "solar-term"` (one `"part"` per edition)
@@ -15,7 +16,7 @@ working tree):
 The output is deterministic, so CI runs this and fails on `git diff`. Package.swift lists
 the media targets by hand; this script fails when that list and editions.json differ.
 
-    python3 Tools/sync_editions.py --source ../Swift-Graphics-Design [--pixel-check] [--only SLUG]
+    python3 Tools/sync_editions.py [--pixel-check] [--only SLUG]
 """
 import argparse
 import json
@@ -23,6 +24,10 @@ import pathlib
 import re
 import subprocess
 import sys
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import recorded_source  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 IMPORTERS = {
@@ -64,22 +69,18 @@ The edition is a candidate: rights and provenance review is pending.
 {notices}"""
 
 
-def git(source: pathlib.Path, *args: str) -> bytes:
-    return subprocess.check_output(["git", "-C", str(source), *args])
-
-
 def write(path: pathlib.Path, data: bytes) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists() or path.read_bytes() != data:
         path.write_bytes(data)
 
 
-def sync(source: pathlib.Path, entry: dict, pixel_check: bool) -> dict:
+def sync(entry: dict, pixel_check: bool) -> dict:
     slug, target, commit, base = entry["slug"], entry["target"], entry["commit"], entry["source"]
     catalog_path = ROOT / "Sources/IllustrationCatalog/Catalog" / f"{slug}-1.0.0.json"
     report_path = ROOT / "Docs/Qualification" / f"{slug}-1.0.0.md"
     kind = entry.get("kind", "seasonal-header")
-    command = [sys.executable, str(IMPORTERS[kind]), "--source", str(source), "--edition", base,
+    command = [sys.executable, str(IMPORTERS[kind]), "--edition", base,
                "--commit", commit, "--report", str(report_path)]
     if "part" in entry:
         command += ["--part", entry["part"]]
@@ -100,7 +101,7 @@ def sync(source: pathlib.Path, entry: dict, pixel_check: bool) -> dict:
     paths += [p["file"]["path"] for p in edition["previews"]]
     notices = edition["rights"].get("notices", [])
     for path in paths + notices:
-        write(media / path, git(source, "show", f"{commit}:{base}/{path}"))
+        write(media / path, recorded_source.read(commit, f"{base}/{path}"))
         wanted.add(path)
     notice_text = ""
     if notices:
@@ -126,7 +127,6 @@ def sync(source: pathlib.Path, entry: dict, pixel_check: bool) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--source", required=True, type=pathlib.Path)
     parser.add_argument("--pixel-check", action="store_true")
     parser.add_argument("--only", action="append", default=[])
     args = parser.parse_args()
@@ -141,7 +141,7 @@ def main() -> int:
     for entry in listing["editions"]:
         if args.only and entry["slug"] not in args.only:
             continue
-        result = sync(args.source, entry, args.pixel_check)
+        result = sync(entry, args.pixel_check)
         print(f"{result['target']}: {result['motifs']} motifs, {result['files']} files"
               + (f", notices {result['notices']}" if result["notices"] else ""))
     return 0

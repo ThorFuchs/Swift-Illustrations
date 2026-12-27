@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "nativeSolarTerms": 24,
+  "derivedGregorianMonths": 12,
+  "unchangedOuterRegionsBeforeEncoding": true,
+  "optionalInscriptionFiles": 29,
+  "worstReplayMeanAbsoluteChannelError": 0.1234,
+  "maxDarkCenterFraction": 0.000407,
+  "semanticHeadingDefault": "outside-artwork",
+  "legacyGregorianInventory": 192
+}

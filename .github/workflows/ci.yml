@@ -52,17 +52,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: ThorFuchs/Swift-Graphics-Design
-          ref: f37d13760d7980f4716add0dc89656b4e5244676
-          path: source
-          fetch-depth: 0
-          persist-credentials: false
       - run: python3 -m pip install --user --break-system-packages pillow==13.0.0 numpy==2.5.3
       - name: Re-import all editions and media, and compare
         run: |
-          python3 Tools/sync_editions.py --source source --pixel-check
+          python3 Tools/sync_editions.py --pixel-check
           git status --porcelain -- Sources Docs/Qualification
           test -z "$(git status --porcelain -- Sources Docs/Qualification)"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -76,8 +69,7 @@ jobs:
         run: python3 Tools/verify_tabler_icons.py --tabler tabler
       - name: Source inventory audit is current
         run: |
-          python3 Tools/audit_source_inventory.py --source source \
-            --commit f37d13760d7980f4716add0dc89656b4e5244676 > Docs/Audit/Swift-Graphics-Design-f37d137.md
+          python3 Tools/audit_source_inventory.py > Docs/Audit/Swift-Graphics-Design-f37d137.md
           git diff --exit-code Docs/Audit
 
   macos:

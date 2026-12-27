@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.japanese-seasons",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Japanese Seasons Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "temperate-japan-seasonal-landscapes",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, April style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.japanese-seasons.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter pine",
+        "de": "Winterkiefern"
+      },
+      "description": "Snow-laden Japanese pines and distant snowy foothills in brush-painted winter mist.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 359077,
+      "sha256": "da8490573ca7f5f0755cdbca18a97d43314992a438513ccfde93b49341cdd32b",
+      "sourceSha256": "cd058d58759e77073780509670e976c6cde8f1a8c6fd241af12950c14eb2e769",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.36,
+          "y": 0.25,
+          "width": 0.28,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.02",
+      "month": 2,
+      "titles": {
+        "en": "Plum blossoms",
+        "de": "Pflaumenblüte"
+      },
+      "description": "Crimson and pink plum blossoms on sparse ink-painted branches.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 394829,
+      "sha256": "3d69a4f2eec670855d4f730d771256f27dbe95f50e1d39bce7861bb3d1b67f77",
+      "sourceSha256": "6a2f3910c047fd1c1aea83af5c97640528b70bb7a07001ad124d040a9a6b1966",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.03",
+      "month": 3,
+      "titles": {
+        "en": "Spring mists",
+        "de": "Frühlingsnebel"
+      },
+      "description": "Young weeping willow, pale hills and spring mist above quiet water.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 342297,
+      "sha256": "6b4360dede57d27de8060f14396c39d6026f81dab5b5ed918cffc909d263edbf",
+      "sourceSha256": "0171e320590ed4acb4e3e353e49551213d8dcb88d233843a09a2e95537d53341",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.04",
+      "month": 4,
+      "titles": {
+        "en": "Cherry blossom",
+        "de": "Kirschblüte"
+      },
+      "description": "Cherry blossoms and misty ink-wash hills by still water.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 387257,
+      "sha256": "b5f07b022a95434a544ac00b0d53fada78c57055554217f8ada35dd5557d62ca",
+      "sourceSha256": "4ad87df80600dcaab8b20ad1903e36fb62735890b39bf8a22dcc85067dc34eee",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.3,
+          "width": 0.32,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.05",
+      "month": 5,
+      "titles": {
+        "en": "Iris waters",
+        "de": "Iris am Wasser"
+      },
+      "description": "Purple iris flowers at the edges of a peaceful waterside garden.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 358851,
+      "sha256": "80421ab88a66404e0b3cdb845f1df44af4f023da0e7db44c2177ad39539db9e2",
+      "sourceSha256": "5dd21f561548ed6d0678a40fa154b59a35c83bdc4ed93aa0836e893d56d0b2a3",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.06",
+      "month": 6,
+      "titles": {
+        "en": "Hydrangea rain",
+        "de": "Hortensienregen"
+      },
+      "description": "Blue-violet hydrangeas beneath soft rain, reeds and distant hills",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 348919,
+      "sha256": "5b70a01e05b34a038a16690ddc588687519976ab682f0e55822a14118b13d238",
+      "sourceSha256": "afd53fe6d9241d806c18a4473984cb67d5117f03f92c6414fafd0c8c39907a49",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.07",
+      "month": 7,
+      "titles": {
+        "en": "Bamboo breeze",
+        "de": "Bambus im Sommerwind"
+      },
+      "description": "Bamboo leaves and stalks frame a bright summer breeze.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 411657,
+      "sha256": "29220e2b2ee177d32de5847bd2d2e363bad46ac394e724a3d00845dcc8f29219",
+      "sourceSha256": "c6b6ec86069bb7b5eaf7b2d7bb6ade685b14cb01b73a07322dfde9e25695f17c",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.08",
+      "month": 8,
+      "titles": {
+        "en": "Lotus pond",
+        "de": "Lotusteich"
+      },
+      "description": "Pink lotus flowers and round leaves along still summer water.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 368639,
+      "sha256": "264cd77e280f10c956d56663a8158b032aa3851aa3dd224b2f1deb2e2ea6d4bb",
+      "sourceSha256": "c1c15da00a765f5fce9f788cea1d9e0958382328ce6d734d6d3be4f75a168a85",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.09",
+      "month": 9,
+      "titles": {
+        "en": "Autumn grasses",
+        "de": "Herbstgräser"
+      },
+      "description": "Susuki grass and a pale moon in a serene early-autumn scene.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 365209,
+      "sha256": "0253050b60c02254e7ad6987af14e0388041b93e68c861bfe363104e9f26b44f",
+      "sourceSha256": "1a44d297d9c870e9aaaef5744c88980d55dabe93879a812f89177fac57b0a31d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.10",
+      "month": 10,
+      "titles": {
+        "en": "Crimson maples",
+        "de": "Rote Ahornblätter"
+      },
+      "description": "Vermilion maple foliage above a misty mountain stream.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 438290,
+      "sha256": "5e45b86cdba9d2078051c01a37aa4b045fa4d810a757499a1d710a59ebd3b1c1",
+      "sourceSha256": "de7b684cc7df65c13e06709f91adf13f34dd0dc36664cf720e171ee847a54dd5",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.26,
+          "width": 0.32,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.11",
+      "month": 11,
+      "titles": {
+        "en": "Golden ginkgo",
+        "de": "Goldener Ginkgo"
+      },
+      "description": "Ginkgo leaves amid soft late-autumn fog.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 359241,
+      "sha256": "b1288b6dc9d13eb825e190d2782138e7599926472226043d99a6493d907cf50b",
+      "sourceSha256": "1c1b7219cad68f54d0da55f14bc37481f171f1845350f2bea498b0b08b7a9327",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.japanese-seasons.12",
+      "month": 12,
+      "titles": {
+        "en": "Silent snow",
+        "de": "Stiller Schnee"
+      },
+      "description": "Bare branches and distant snowy mountains in an ink-wash winter scene.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 322384,
+      "sha256": "0bf506228164ba9a8c9ff354ed1ec5a41447ce254c2f3a35238883960233702c",
+      "sourceSha256": "1a6f3ee89a710cb83a187ae85f46d2ac5afd439afaabe3a55f62d3e6788768bd",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

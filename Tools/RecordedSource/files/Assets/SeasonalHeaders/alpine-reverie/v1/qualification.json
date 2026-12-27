@@ -1,0 +1,244 @@
+{
+  "status": "candidate",
+  "checks": {
+    "inventory": 12,
+    "exactDimensions": true,
+    "distinctDeliverySha256": true,
+    "distinctSourceSha256": true,
+    "deliveryColorProfile": "embedded sRGB ICC",
+    "titleSafeRegionMinContrastThreshold": 4.5,
+    "pixelSampling": "floor lower bounds, ceil upper bounds, minimum contrast over every covered JPEG pixel",
+    "totalDeliveryBytes": 7016742,
+    "minimumRecordedContrast": 5.791
+  },
+  "images": [
+    {
+      "month": 1,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.98,
+      "sourceBytes": 2452089,
+      "deliveryBytes": 486672,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 2,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.317,
+      "sourceBytes": 2762602,
+      "deliveryBytes": 573326,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 3,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.609,
+      "sourceBytes": 2645164,
+      "deliveryBytes": 556898,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 4,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.786,
+      "sourceBytes": 2915789,
+      "deliveryBytes": 680589,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.26,
+        "width": 0.32,
+        "height": 0.48
+      }
+    },
+    {
+      "month": 5,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.859,
+      "sourceBytes": 2718748,
+      "deliveryBytes": 596973,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 6,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 5.791,
+      "sourceBytes": 2723513,
+      "deliveryBytes": 587960,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 7,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.807,
+      "sourceBytes": 2791798,
+      "deliveryBytes": 595738,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 8,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.543,
+      "sourceBytes": 2693196,
+      "deliveryBytes": 578847,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.26,
+        "width": 0.32,
+        "height": 0.48
+      }
+    },
+    {
+      "month": 9,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 9.301,
+      "sourceBytes": 2797868,
+      "deliveryBytes": 645627,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 10,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.154,
+      "sourceBytes": 2930437,
+      "deliveryBytes": 693077,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.3,
+        "width": 0.32,
+        "height": 0.4
+      }
+    },
+    {
+      "month": 11,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.152,
+      "sourceBytes": 2619099,
+      "deliveryBytes": 480500,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 12,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 6.369,
+      "sourceBytes": 2582994,
+      "deliveryBytes": 540535,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    }
+  ]
+}

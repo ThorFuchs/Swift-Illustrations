@@ -2,8 +2,8 @@
 # SPDX-License-Identifier: Apache-2.0
 """Import one Swift-Graphics-Design artwork edition into the Swift-Illustrations format.
 
-Reads the edition's catalog.json and qualification.json from a Swift-Graphics-Design
-checkout at a pinned commit, checks every delivery file (byte count, SHA-256, JPEG
+Reads the edition's catalog.json and qualification.json at a pinned commit from the record in
+this repository (see recorded_source.py), checks every delivery file (byte count, SHA-256, JPEG
 dimensions, embedded ICC profile) and writes `swift-illustrations.edition/1` JSON.
 
 Existing IDs, editorial titles, descriptions, provenance, measured safe areas (title-safe
@@ -15,7 +15,7 @@ remain readable in the source catalog, which the output pins by commit and diges
 Both source schemas are read: rhoe.artwork-edition.v1 (one edition-wide title-safe area)
 and rhoe.artwork-edition.v2 (per-asset title treatment).
 
-    python3 Tools/import_artwork_edition.py --source ../Swift-Graphics-Design \
+    python3 Tools/import_artwork_edition.py \
         --edition Assets/SeasonalHeaders/botanical-watercolor/v1 --commit <sha> \
         [--check FILE] [--pixel-check] [--report FILE]
 
@@ -28,8 +28,11 @@ import hashlib
 import json
 import pathlib
 import struct
-import subprocess
 import sys
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import recorded_source  # noqa: E402
 
 FORMAT = "swift-illustrations.edition/1"
 SOURCE_REPOSITORY = "https://github.com/ThorFuchs/Swift-Graphics-Design"
@@ -61,16 +64,6 @@ def jpeg_header(data: bytes):
     if size is None:
         raise ValueError("no SOF segment")
     return size[0], size[1], icc
-
-
-def git_commit(source: pathlib.Path, commit: str) -> str:
-    return subprocess.check_output(["git", "-C", str(source), "rev-parse", commit], text=True).strip()
-
-
-def pinned_bytes(source: pathlib.Path, commit: str, path: str, quiet: bool = False) -> bytes:
-    """The file as recorded at the pinned commit, not the working tree."""
-    return subprocess.check_output(["git", "-C", str(source), "show", f"{commit}:{path}"],
-                                   stderr=subprocess.DEVNULL if quiet else None)
 
 
 def delivery_file(data: bytes, entry: dict, path: str) -> dict:
@@ -242,7 +235,6 @@ def pixel_check(preview: bytes, deliveries: list) -> list:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--source", required=True, type=pathlib.Path)
     parser.add_argument("--edition", required=True)
     parser.add_argument("--commit", required=True)
     parser.add_argument("--name", help="series name; defaults to the source display name without 'Edition'")
@@ -251,10 +243,10 @@ def main() -> int:
     parser.add_argument("--pixel-check", action="store_true")
     args = parser.parse_args()
 
-    commit = git_commit(args.source, args.commit)
+    commit = args.commit
     base = args.edition.rstrip("/")
-    catalog_bytes = pinned_bytes(args.source, commit, f"{base}/catalog.json")
-    qualification_bytes = pinned_bytes(args.source, commit, f"{base}/qualification.json")
+    catalog_bytes = recorded_source.read(commit, f"{base}/catalog.json")
+    qualification_bytes = recorded_source.read(commit, f"{base}/qualification.json")
     catalog = json.loads(catalog_bytes)
     qualification = json.loads(qualification_bytes)
     schema = catalog.get("schema")
@@ -268,7 +260,7 @@ def main() -> int:
 
     motifs, deliveries = [], []
     for ordinal, asset in enumerate(catalog["assets"], start=1):
-        data = pinned_bytes(args.source, commit, f"{base}/{asset['path']}")
+        data = recorded_source.read(commit, f"{base}/{asset['path']}")
         deliveries.append(data)
         source = sources[asset["month"]]
         original = {
@@ -300,8 +292,8 @@ def main() -> int:
              ("japanese-title-preview.jpg", "title-specimen-ja")]
     for name, role in kinds:
         try:
-            preview_bytes = pinned_bytes(args.source, commit, f"{base}/{name}", quiet=True)
-        except subprocess.CalledProcessError:
+            preview_bytes = recorded_source.read(commit, f"{base}/{name}")
+        except FileNotFoundError:
             continue
         width, height, icc = jpeg_header(preview_bytes)
         covers_evidence = "recorded"
@@ -331,8 +323,7 @@ def main() -> int:
         })
 
     provenance = catalog["provenance"]
-    listing = subprocess.check_output(["git", "-C", str(args.source), "ls-tree", "--name-only", commit, base + "/"], text=True)
-    notices = sorted(p.rsplit("/", 1)[-1] for p in listing.split() if p.rsplit("/", 1)[-1].upper().startswith("LICENSE"))
+    notices = [n for n in recorded_source.names(commit, base) if n.upper().startswith("LICENSE")]
     edition = {
         "format": FORMAT,
         "series": {

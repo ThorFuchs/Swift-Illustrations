@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.seasonal-harvest",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "The Seasonal Harvest Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "central-europe-produce-seasonal-associations",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January botanical still-life style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.seasonal-harvest.01",
+      "month": 1,
+      "titles": {
+        "en": "Blood Orange",
+        "de": "Blutorange"
+      },
+      "description": "Botanical watercolor of whole blood oranges, a ruby-red cut half and fresh citrus leaves on a soft apricot-coral wash.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 571965,
+      "sha256": "e8a2e59ac354f1c78ddda9e9c5aae9c5fdb2d0e5398a705bbc3fc2a3e905e793",
+      "sourceSha256": "031adaf8b2960646ea02acbc412ed739760496c3c40f9cb953d63cce83a1c3fc",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.02",
+      "month": 2,
+      "titles": {
+        "en": "Pear",
+        "de": "Birne"
+      },
+      "description": "Pears with pale green skins and a delicately cut half on a sage-green ivory wash.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 446902,
+      "sha256": "0d3a49295185be9d7246f104b5fce4ae87a274137d67d810a3921c15ff2159d7",
+      "sourceSha256": "660100fe8d8be64dfb114f7bf4d74f79bcaa157417550f67edf96860de8d7ab6",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.03",
+      "month": 3,
+      "titles": {
+        "en": "Lemon",
+        "de": "Zitrone"
+      },
+      "description": "Whole lemons and one luminous sliced lemon with green sprigs on a butter-yellow paper wash.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 503826,
+      "sha256": "8f89015126758d3dcf65fcf5b0a0fea66b721207e6660781dc05fac4c0fb04dc",
+      "sourceSha256": "c975246ff9b8903bd7abae4125d5468dc62ecd1b4a35e5f29b5064d14728f565",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.04",
+      "month": 4,
+      "titles": {
+        "en": "Rhubarb",
+        "de": "Rhabarber"
+      },
+      "description": "Rhubarb stalks with rose-red and green tones on a soft pink-and-sage watercolor wash.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 514027,
+      "sha256": "a8623e87dca6139a0a94c721a33dd3b7e69ba67e30276c442a2f547a979ee34b",
+      "sourceSha256": "3fd36fb022d275f7dad3b5c5ac2a8a2529e48a36a6aead9f5a19bfaad1f70ff8",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.05",
+      "month": 5,
+      "titles": {
+        "en": "Strawberry",
+        "de": "Erdbeere"
+      },
+      "description": "Ripe strawberries, delicate foliage and a tiny white blossom on soft strawberry pink paper.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 524247,
+      "sha256": "dbd7b785fe605a8a6a426e83d72d9447c3b8fa205eadc5d64a80504e24334310",
+      "sourceSha256": "958afc6610af403f7dc9d197b3ba5fffc8c7371892acb14c22a324c7733fdce1",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.06",
+      "month": 6,
+      "titles": {
+        "en": "Cherry",
+        "de": "Kirsche"
+      },
+      "description": "Sweet dark red cherries on slender stems with green leaves and muted wine-pink watercolor accents.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 565674,
+      "sha256": "63fab67b63104a00e9b5f969a1ff27d4840d54b26d118ec942e924a3803e67b2",
+      "sourceSha256": "899cc641c822b4ad0d3207a602e76b886b7a8c79c8e510e713878fbc40e9c335",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.07",
+      "month": 7,
+      "titles": {
+        "en": "Apricot",
+        "de": "Aprikose"
+      },
+      "description": "Velvety apricots and a cut half with a stone on warm apricot-toned watercolor paper.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 476346,
+      "sha256": "62708ee6672bedc0e15c635567e45d663807840ee3b554e2a48ec25a3b249e29",
+      "sourceSha256": "723111c251687f74c9fabe7194278bf24b610b140eb55da58226a7f6eaee8302",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.08",
+      "month": 8,
+      "titles": {
+        "en": "Watermelon",
+        "de": "Wassermelone"
+      },
+      "description": "Juicy watermelon slices with dark green rinds and pale coral-mint wash.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 509947,
+      "sha256": "5c5a5bab4321b44d6412f6027a186a453c7b393d9ac49c1c8805eba864e1bc34",
+      "sourceSha256": "7883378f258c2de730e2fe3a6c65cc5636d4681fe7ee56b1e01a315061877902",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.09",
+      "month": 9,
+      "titles": {
+        "en": "Grapevine",
+        "de": "Weinrebe"
+      },
+      "description": "Purple-blue grape clusters, curling tendrils and lobed vine foliage on lavender-toned paper.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 488878,
+      "sha256": "3dad0bee2835e20faeed31e0d4b496109126b4f816926397e5671afea42afb4c",
+      "sourceSha256": "41959132cacdbc8e0ee6c04450f9aa597cdee8d97b57ae1a4b8eace666183189",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.10",
+      "month": 10,
+      "titles": {
+        "en": "Apple",
+        "de": "Apfel"
+      },
+      "description": "Red-gold apples, leaves and an open half on delicate warm autumn paper.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 496631,
+      "sha256": "2d6260242c394161698eb9fcd916f6c9d19ac583bc5fdc7c0ec97f5cd76ac576",
+      "sourceSha256": "aeb3c4b693c5c93c926d6973ecccaba7f3ab7c183b6f1a65fcd8c0a0c55a01b6",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.11",
+      "month": 11,
+      "titles": {
+        "en": "Pumpkin",
+        "de": "Kürbis"
+      },
+      "description": "Ribbed amber pumpkins and a cut wedge with seeds on a warm ochre wash.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 497970,
+      "sha256": "8f0f6be8e129fc26bfe1ff1f1b3064b3b446b4e93aff7ef7a675daa3e3506022",
+      "sourceSha256": "78a271f3bbaeab78a1b8490a9cfedb8b09d1d2e681373bbafb62ed4d66934c8b",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.seasonal-harvest.12",
+      "month": 12,
+      "titles": {
+        "en": "Walnut",
+        "de": "Walnuss"
+      },
+      "description": "Walnuts in their deeply textured shells and exposed golden kernels against warm champagne paper.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 541163,
+      "sha256": "8b4d4388320a315b3ac20ad5a305df8f759917655a0b6cbf1f94dcf20ec266a8",
+      "sourceSha256": "60090cfa6a693b08276354640640772badef14da57c4254389188d50c7641c9c",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

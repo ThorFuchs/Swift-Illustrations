@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.mediterranean-light",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Mediterranean Light Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "mediterranean-seasonal-landscapes",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, June style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.mediterranean-light.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter citrus",
+        "de": "Winterzitrus"
+      },
+      "description": "Blood oranges on branches beside a quiet sunny winter Mediterranean garden and pale coastal ridge.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 516573,
+      "sha256": "31f3d28ab0318dd3af72495d853051a9f9eeb4b727abdbcbf24149202053f7f2",
+      "sourceSha256": "dfb57ee00e3438b9af16ce268bc8de0149014e93f1fa6dbd457bcf1d0a65a3b0",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.02",
+      "month": 2,
+      "titles": {
+        "en": "Almond blossom",
+        "de": "Mandelblüte"
+      },
+      "description": "Pale-pink almond blossom among the hills of a coastal orchard.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 590318,
+      "sha256": "2ee950f5362b5e4e16606557992b798464ce3745308474a4ffa6369c9b560174",
+      "sourceSha256": "b6e0f2687bd628dd450f07c51bf56297b46cd26262cea068b554b6321519e59c",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.03",
+      "month": 3,
+      "titles": {
+        "en": "Mimosa mornings",
+        "de": "Mimosenblüte"
+      },
+      "description": "Golden mimosa sprays and gentle early spring coastal blue.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 496936,
+      "sha256": "cf359081b81c860f206d7f9e2ca49b02f3b7ccea4c880ef6fa81757347ec846b",
+      "sourceSha256": "0f97219f2756934d3206e82dc4efcc504a1a1ce4524e72906159338269d7d47f",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.04",
+      "month": 4,
+      "titles": {
+        "en": "Poppy fields",
+        "de": "Mohnfelder"
+      },
+      "description": "Red poppies and fresh countryside greens along a Mediterranean hillside.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 588313,
+      "sha256": "35a39391595797c5ebaaa798d34218efe77be790a78f2edf63a70ac83e181161",
+      "sourceSha256": "467892f267a69eeb0f12cf984fa357e19c08e603b345762aa8d308e2dab213c5",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.05",
+      "month": 5,
+      "titles": {
+        "en": "Olive garden",
+        "de": "Olivengarten"
+      },
+      "description": "Silvery olive trees among soft spring wildflowers.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 631476,
+      "sha256": "0a721125f10bf0fdefdd54e66ae75234329e17a89c7c0e2da0a4fa36010084ae",
+      "sourceSha256": "e49f121d1534a81b78fc3c4c9cad3bde6fa7aa9de3b598f5e12d4188eabe2641",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.06",
+      "month": 6,
+      "titles": {
+        "en": "Lemon coast",
+        "de": "Zitronenküste"
+      },
+      "description": "A sunlit coastal terrace with lemon branches, turquoise sea and pale distant headlands.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 528974,
+      "sha256": "7b0a81160acce28ba7e97533f993275fb447347579b301f0dfe1e084a7aaf0fb",
+      "sourceSha256": "a93aabf1a6ffbbd3029673f0faba1f2f060fe5664333ca01dec99ec88d9deb6e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.07",
+      "month": 7,
+      "titles": {
+        "en": "Lavender hills",
+        "de": "Lavendelhügel"
+      },
+      "description": "Violet lavender rows and hazy sunlit Provençal hills.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 592078,
+      "sha256": "a882fd49cfdf4abb33b802efdf90a2e6715c4fa7dbd1482d4707296483044907",
+      "sourceSha256": "58731a71b032e1d22f3446090758e4ad9285cbcca1b1de0405c3589522a6d6c9",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.3,
+          "width": 0.32,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.08",
+      "month": 8,
+      "titles": {
+        "en": "Island passage",
+        "de": "Inselgasse"
+      },
+      "description": "Whitewashed island architecture, bougainvillea and sparkling summer sea.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 545660,
+      "sha256": "31f8e96f11ba0924bc0a0f254606af42be514326d8a75e2b998685a6f27b21a0",
+      "sourceSha256": "ae9432ac84d9e3412905a463de947299e9f640ac5a665b6fa8a09a8e2c3b4e84",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.09",
+      "month": 9,
+      "titles": {
+        "en": "Vineyard harvest",
+        "de": "Weinlese"
+      },
+      "description": "Sun-warmed grapes, terracotta and rolling autumn vineyard hills.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 580764,
+      "sha256": "2608806813792e4ec1fe777a993e00683a4198c0e62d13829598a24e4e6f4376",
+      "sourceSha256": "6c954670da8969ae729654578a2b170053ccfd3349f7e229ede7cbe53f67a356",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.10",
+      "month": 10,
+      "titles": {
+        "en": "Olive harvest",
+        "de": "Olivenernte"
+      },
+      "description": "Ripe olives and softly golden autumn olive groves.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 682962,
+      "sha256": "47ef6cff0d69a296e4af5136e8c35233876b0d4f720205d4b5fcdcfac873327b",
+      "sourceSha256": "5ba44754a6825f4133ac9413211f36732d751fa2cdef73d3a1f50abd4e0c4f09",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.11",
+      "month": 11,
+      "titles": {
+        "en": "Pomegranate light",
+        "de": "Granatapfellicht"
+      },
+      "description": "Ruby pomegranates and fading foliage in a mild Mediterranean autumn.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 549366,
+      "sha256": "ddbc196ce77f63e04a9e48bd36c8672b9730da01c703511f2e24ad12085b9f35",
+      "sourceSha256": "7b13dc983f65eac59445cf6f24287b3237e5ed16cdaf06e30973c5b2be43dd45",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.mediterranean-light.12",
+      "month": 12,
+      "titles": {
+        "en": "Winter cypresses",
+        "de": "Winterzypressen"
+      },
+      "description": "Tall cypresses on pale winter terraces overlooking a still sea.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 422045,
+      "sha256": "5599f6f45364ed5118ca25abbbcdf575357e68a47924ffc8d04cb24c0c54e913",
+      "sourceSha256": "073f526ad1412ecb058071cdd41826000e1f6196390180a03ed50cb45b85f31d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

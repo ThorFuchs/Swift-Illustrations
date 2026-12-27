@@ -1,0 +1,130 @@
+{
+  "schema": "art.lunar-year-coverage.discovery-v0",
+  "status": "editorial-scope-not-calendar-resolver",
+  "calendar": "chinese-lunisolar",
+  "dateConvention": "HKO Chinese civil calendar UTC+08:00",
+  "yearBoundary": "first day of first lunar month (Chinese New Year)",
+  "intervalConvention": "inclusive start, exclusive end",
+  "source": "https://www.hko.gov.hk/en/gts/time/conversion.htm",
+  "years": [
+    {
+      "gregorianStartYear": 2025,
+      "startDate": "2025-01-29",
+      "endDateExclusive": "2026-02-17",
+      "animal": "snake",
+      "wuxing": "wood",
+      "ganZhiYearLabel": "乙巳年",
+      "traditionalAnimalLabel": "蛇",
+      "numberOfLunarMonths": 13,
+      "leapMonthNumber": 6,
+      "calendarDays": 384,
+      "artStatus": "planned",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2025e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2026e.pdf"
+      ]
+    },
+    {
+      "gregorianStartYear": 2026,
+      "startDate": "2026-02-17",
+      "endDateExclusive": "2027-02-06",
+      "animal": "horse",
+      "wuxing": "fire",
+      "ganZhiYearLabel": "丙午年",
+      "traditionalAnimalLabel": "馬",
+      "numberOfLunarMonths": 12,
+      "leapMonthNumber": null,
+      "calendarDays": 354,
+      "artStatus": "style-specimen-only",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2026e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf"
+      ]
+    },
+    {
+      "gregorianStartYear": 2027,
+      "startDate": "2027-02-06",
+      "endDateExclusive": "2028-01-26",
+      "animal": "goat-or-sheep",
+      "wuxing": "fire",
+      "ganZhiYearLabel": "丁未年",
+      "traditionalAnimalLabel": "羊",
+      "numberOfLunarMonths": 12,
+      "leapMonthNumber": null,
+      "calendarDays": 354,
+      "artStatus": "planned",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2027e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2028e.pdf"
+      ]
+    },
+    {
+      "gregorianStartYear": 2028,
+      "startDate": "2028-01-26",
+      "endDateExclusive": "2029-02-13",
+      "animal": "monkey",
+      "wuxing": "earth",
+      "ganZhiYearLabel": "戊申年",
+      "traditionalAnimalLabel": "猴",
+      "numberOfLunarMonths": 13,
+      "leapMonthNumber": 5,
+      "calendarDays": 384,
+      "artStatus": "planned",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2028e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2029e.pdf"
+      ]
+    },
+    {
+      "gregorianStartYear": 2029,
+      "startDate": "2029-02-13",
+      "endDateExclusive": "2030-02-03",
+      "animal": "rooster",
+      "wuxing": "earth",
+      "ganZhiYearLabel": "己酉年",
+      "traditionalAnimalLabel": "雞",
+      "numberOfLunarMonths": 12,
+      "leapMonthNumber": null,
+      "calendarDays": 355,
+      "artStatus": "planned",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2029e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2030e.pdf"
+      ]
+    },
+    {
+      "gregorianStartYear": 2030,
+      "startDate": "2030-02-03",
+      "endDateExclusive": "2031-01-23",
+      "animal": "dog",
+      "wuxing": "metal",
+      "ganZhiYearLabel": "庚戌年",
+      "traditionalAnimalLabel": "狗",
+      "numberOfLunarMonths": 12,
+      "leapMonthNumber": null,
+      "calendarDays": 354,
+      "artStatus": "planned",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2030e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2031e.pdf"
+      ]
+    },
+    {
+      "gregorianStartYear": 2031,
+      "startDate": "2031-01-23",
+      "endDateExclusive": "2032-02-11",
+      "animal": "pig",
+      "wuxing": "metal",
+      "ganZhiYearLabel": "辛亥年",
+      "traditionalAnimalLabel": "豬",
+      "numberOfLunarMonths": 13,
+      "leapMonthNumber": 3,
+      "calendarDays": 384,
+      "artStatus": "planned",
+      "sourceTables": [
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2031e.pdf",
+        "https://www.hko.gov.hk/en/gts/time/calendar/pdf/files/2032e.pdf"
+      ]
+    }
+  ]
+}

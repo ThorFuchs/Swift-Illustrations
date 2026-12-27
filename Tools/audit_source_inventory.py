@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0
-"""Read-only discovery audit of the artwork inventory in a Swift-Graphics-Design checkout.
+"""Read-only discovery audit of the artwork inventory of Swift-Graphics-Design.
 
-Everything is read from Git objects at the pinned commit, never from the working tree:
+Works on Tools/RecordedSource (see recorded_source.py), which was written from Git objects at the
+pinned commit. The digest, size and profile of each image are the measurements in that record:
 
-    python3 Tools/audit_source_inventory.py --source ../Swift-Graphics-Design --commit <sha> > report.md
+    python3 Tools/audit_source_inventory.py > report.md
 
 For every catalog JSON under Assets/ the audit finds each record that names a `path` and a
 `sha256`, and checks the file at that commit: present, byte count (`byteCount` or `bytes`),
@@ -12,50 +13,16 @@ SHA-256, and for JPEG/PNG the actual pixel size and an embedded ICC profile. It 
 files that no record names, IDs used twice, delivery bytes shared between editions,
 third-party license files and the rights status each catalog declares.
 """
-import argparse
 import collections
 import hashlib
 import json
+import pathlib
 import posixpath
-import struct
-import subprocess
 import sys
 
-
-def git(source, *args, binary=False):
-    out = subprocess.check_output(["git", "-C", source, *args])
-    return out if binary else out.decode()
-
-
-def image_header(data):
-    if data[:2] == b"\xff\xd8":
-        i, icc, size = 2, False, None
-        while i + 4 <= len(data) and data[i] == 0xFF:
-            marker = data[i + 1]
-            if marker in (0xD9, 0xDA):
-                break
-            length = struct.unpack(">H", data[i + 2:i + 4])[0]
-            body = data[i + 4:i + 2 + length]
-            if marker == 0xE2 and body.startswith(b"ICC_PROFILE\x00"):
-                icc = True
-            if marker in (0xC0, 0xC1, 0xC2) and size is None:
-                h, w = struct.unpack(">HH", body[1:5])
-                size = (w, h)
-            i += 2 + length
-        return ("image/jpeg", size, icc)
-    if data[:8] == b"\x89PNG\r\n\x1a\n":
-        w, h = struct.unpack(">II", data[16:24])
-        icc, i = False, 8
-        while i + 8 <= len(data):
-            length = struct.unpack(">I", data[i:i + 4])[0]
-            kind = data[i + 4:i + 8]
-            if kind == b"iCCP":
-                icc = True
-            if kind in (b"IDAT", b"IEND"):
-                break
-            i += 12 + length
-        return ("image/png", (w, h), icc)
-    return (None, None, False)
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import recorded_source  # noqa: E402
 
 
 def records(node, trail=()):
@@ -86,20 +53,19 @@ def human(n):
 
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--source", required=True)
-    parser.add_argument("--commit", required=True)
-    args = parser.parse_args()
-    commit = git(args.source, "rev-parse", args.commit).strip()
-
-    tree = {}
-    for line in git(args.source, "ls-tree", "-r", "-l", commit, "--", "Assets", "Design", "Production").splitlines():
-        meta, path = line.split("\t", 1)
-        _, _, blob, size = meta.split()
-        tree[path] = (blob, int(size))
+    commit = recorded_source.MAIN_COMMIT
+    tree = {path: (entry["blob"], entry["bytes"]) for path, entry in recorded_source.tree(commit).items()}
 
     def read(path):
-        return git(args.source, "cat-file", "blob", tree[path][0], binary=True)
+        return recorded_source.read(commit, path)
+
+    def measure(path):
+        """Byte count, SHA-256, media type, pixel size and ICC profile of a recorded file."""
+        entry = recorded_source.tree(commit)[path]
+        if "sha256" in entry:
+            return entry["bytes"], entry["sha256"], entry["mediaType"], tuple(entry["px"]), entry["icc"]
+        data = read(path)
+        return len(data), hashlib.sha256(data).hexdigest(), *recorded_source.image_header(data)
 
     media_ext = (".jpg", ".jpeg", ".png", ".webp", ".svg", ".pdf")
     catalogs = sorted(p for p in tree if p.startswith("Assets/") and p.endswith("/catalog.json"))
@@ -137,16 +103,14 @@ def main():
             if path not in tree:
                 item_problems.append(f"`{where}`: {rec['path']} missing")
                 continue
-            blob = read(path)
+            length, digest, media, size, icc = measure(path)
             checked += 1
-            total_bytes += len(blob)
-            digest = hashlib.sha256(blob).hexdigest()
+            total_bytes += length
             if digest != rec["sha256"]:
                 item_problems.append(f"`{where}`: SHA-256 differs")
             expected_bytes = rec.get("byteCount", rec.get("bytes"))
-            if expected_bytes is not None and expected_bytes != len(blob):
-                item_problems.append(f"`{where}`: {len(blob)} bytes, record says {expected_bytes}")
-            media, size, icc = image_header(blob)
+            if expected_bytes is not None and expected_bytes != length:
+                item_problems.append(f"`{where}`: {length} bytes, record says {expected_bytes}")
             if rec.get("mediaType") and media and rec["mediaType"] != media:
                 item_problems.append(f"`{where}`: media type {media}")
             if "widthPx" in rec and size != (rec["widthPx"], rec["heightPx"]):

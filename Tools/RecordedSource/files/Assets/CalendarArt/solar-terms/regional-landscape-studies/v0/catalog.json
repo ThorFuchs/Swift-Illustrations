@@ -1,0 +1,133 @@
+{
+  "schema": "art.solar-term-regional-studies.v0",
+  "status": "six-january-studies-only",
+  "month": 1,
+  "solarTermIds": [
+    "23-xiaohan",
+    "24-dahan"
+  ],
+  "presentation": {
+    "canvasPx": [
+      2172,
+      724
+    ],
+    "semanticHeading": "outside",
+    "embeddedText": false,
+    "annualAnimal": false,
+    "composition": "independently-generated-whole-painting"
+  },
+  "firstWaveProjectReferenceHashes": [
+    "8d69e3a6aef3f78eee0b830b2968dda6506c47a3e635c087150377f5ae6696cf",
+    "3f5a00644ef4213d832454fa46b438e959df5ecce6c4fe8566928c5f7c15ef79"
+  ],
+  "generationMode": "built-in ImageGen",
+  "studies": [
+    {
+      "id": "yellow-river-xieyi",
+      "region": "yellow-river",
+      "style": "xieyi",
+      "place": "Yellow River Seasons — Sanmenxia, Henan",
+      "landscapeBrief": "Low eye-level viewpoint from the winter reedbank looking over the broad Yellow River / Sanmenxia Swan Lake wetland, open still pale blue-grey unfrozen water, subtle glints of cold dawn, pale layered low ochre Loess hills and a distant sandy riverbank, sparse white rime and a light dusting of snow only on banks. Avoid high alpine peaks; this is a broad middle Yellow River wetland rather than a gorge or Fuji mountain.",
+      "leftMotifBrief": "one graceful small white whooper swan on the left lower water edge, distinct yellow-and-black bill, with a few fine frosted tawny reed stems rising from the extreme left bank; early-January 小寒, the onset of deepest winter",
+      "rightMotifBrief": "elegant sparse pine bough on the far right, more frost and soft powder snow, slender winter plum twig with restrained unopened pink buds among dry grasses, anticipating spring through 大寒",
+      "paletteBrief": "cool muted smoke-blue, natural winter ochre and charcoal, ivory with very restrained pale cinnabar bud accents",
+      "sourceSha256": "70f0a5742ddb314d60d492a82d1774c561da3c1d07ca72cabbe12f65b2cc1785",
+      "referenceSourceSha256": null,
+      "artwork": {
+        "path": "images/yellow-river-xieyi.jpg",
+        "bytes": 521406,
+        "sha256": "70ca5ce21c567361a8341e2d566f1d8511bd66711636c0739a8c6516cde169be"
+      }
+    },
+    {
+      "id": "yellow-river-gongbi",
+      "region": "yellow-river",
+      "style": "gongbi",
+      "place": "Yellow River Seasons — Sanmenxia, Henan",
+      "landscapeBrief": "Low eye-level viewpoint from the winter reedbank looking over the broad Yellow River / Sanmenxia Swan Lake wetland, open still pale blue-grey unfrozen water, subtle glints of cold dawn, pale layered low ochre Loess hills and a distant sandy riverbank, sparse white rime and a light dusting of snow only on banks. Avoid high alpine peaks; this is a broad middle Yellow River wetland rather than a gorge or Fuji mountain.",
+      "leftMotifBrief": "one graceful small white whooper swan on the left lower water edge, distinct yellow-and-black bill, with a few fine frosted tawny reed stems rising from the extreme left bank; early-January 小寒, the onset of deepest winter",
+      "rightMotifBrief": "elegant sparse pine bough on the far right, more frost and soft powder snow, slender winter plum twig with restrained unopened pink buds among dry grasses, anticipating spring through 大寒",
+      "paletteBrief": "cool muted smoke-blue, natural winter ochre and charcoal, ivory with very restrained pale cinnabar bud accents",
+      "sourceSha256": "142418761806a87bce03eeac4c7375139d86a74b15991460bbfdb08ab337d9be",
+      "referenceSourceSha256": "70f0a5742ddb314d60d492a82d1774c561da3c1d07ca72cabbe12f65b2cc1785",
+      "artwork": {
+        "path": "images/yellow-river-gongbi.jpg",
+        "bytes": 570986,
+        "sha256": "6e1b30b3f02cf46f1b303bcd6e3067fb9b34950ffc4b0eee1e784b0e83dab491"
+      }
+    },
+    {
+      "id": "jiangnan-xieyi",
+      "region": "jiangnan",
+      "style": "xieyi",
+      "place": "Jiangnan Water & Mist — West Lake, Hangzhou",
+      "landscapeBrief": "Quiet low eye-level view across northern West Lake toward the soft low wooded silhouette of Gushan (Solitary Hill) and a slender horizontal Bai Causeway line, tiny distant low stone arched bridge at the right half of the center but extremely faint, tranquil lake stretching across the full width, distant wooded hills receding in damp pearly mist. Mild damp winter day, no blanket of snow, open water and soft grey air. Real recognizable features interpreted poetically; no prominent temples, no tourist buildings, no Mount Fuji.",
+      "leftMotifBrief": "one spare graceful dangling bare willow branch from the far left with cold tiny dew drops, a small pair of dried brown lotus seedheads and slender straw-like stems emerging at the left water edge for 小寒",
+      "rightMotifBrief": "a delicate branch with small late January winter plum flowers and buds, a few warm pale yellow wintersweet flowers and muted evergreen hints on the right, droplets in the cold air for 大寒; restrained delicate blossoms not a spring display",
+      "paletteBrief": "pearl grey, muted jade and celadon, pale mauve and cream, very subtle amber and blush",
+      "sourceSha256": "98ee82a98e52a3642a41bfed6a630076a71e0258645d2df418d178007a3f914c",
+      "referenceSourceSha256": null,
+      "artwork": {
+        "path": "images/jiangnan-xieyi.jpg",
+        "bytes": 472841,
+        "sha256": "48053f3b53c5bb50b75588e6e13cbbbcb5c90d9a46a7fbf02072f55172a1dd8e"
+      }
+    },
+    {
+      "id": "jiangnan-gongbi",
+      "region": "jiangnan",
+      "style": "gongbi",
+      "place": "Jiangnan Water & Mist — West Lake, Hangzhou",
+      "landscapeBrief": "Quiet low eye-level view across northern West Lake toward the soft low wooded silhouette of Gushan (Solitary Hill) and a slender horizontal Bai Causeway line, tiny distant low stone arched bridge at the right half of the center but extremely faint, tranquil lake stretching across the full width, distant wooded hills receding in damp pearly mist. Mild damp winter day, no blanket of snow, open water and soft grey air. Real recognizable features interpreted poetically; no prominent temples, no tourist buildings, no Mount Fuji.",
+      "leftMotifBrief": "one spare graceful dangling bare willow branch from the far left with cold tiny dew drops, a small pair of dried brown lotus seedheads and slender straw-like stems emerging at the left water edge for 小寒",
+      "rightMotifBrief": "a delicate branch with small late January winter plum flowers and buds, a few warm pale yellow wintersweet flowers and muted evergreen hints on the right, droplets in the cold air for 大寒; restrained delicate blossoms not a spring display",
+      "paletteBrief": "pearl grey, muted jade and celadon, pale mauve and cream, very subtle amber and blush",
+      "sourceSha256": "d430a4eeb784da6acca84fc3a6411bd014d727256e339ccf52ca9e3b205e54db",
+      "referenceSourceSha256": "98ee82a98e52a3642a41bfed6a630076a71e0258645d2df418d178007a3f914c",
+      "artwork": {
+        "path": "images/jiangnan-gongbi.jpg",
+        "bytes": 525601,
+        "sha256": "729a7744a4f074fea66990cbcc9db7d9b5e4afd9bfd23ac9a47db467fa8ed532"
+      }
+    },
+    {
+      "id": "lingnan-xieyi",
+      "region": "lingnan",
+      "style": "xieyi",
+      "place": "Lingnan Botanical Seasons — Seven Star Crags, Zhaoqing, Guangdong",
+      "landscapeBrief": "Low viewpoint across Xinghu Star Lake toward the distinctive succession of green rounded steep limestone karst crags rising out of the lake, several overlapping forested peaks in soft muted green, pale reflections under airy low winter haze, a tiny natural shore with reeds, subdued warm south-China winter daylight, no snow or frozen water; the rocky hills are low and distinct, not giant Himalayan towers and not tropical fantasy. Real Seven Star Crags / Xinghu landscape interpreted in an original painting.",
+      "leftMotifBrief": "a few delicate pink-purple trumpet tree blossoms (Tabebuia-type flowers actually flowering late December–mid January in this scenic area) and slender foliage hanging quietly at far left as the subtropical 小寒 motif",
+      "rightMotifBrief": "a small elegant spray with two natural deep pink camellia flowers and a few glossy muted green leaves, plus one pale yulan magnolia bud at most, for the later January 大寒 phase, seasonal not generic tropical foliage",
+      "paletteBrief": "pale celadon, quiet moss and soft jade, faded lavender and rose, cream, hints of warm ochre",
+      "sourceSha256": "ab9d6859aade2afe32665cbe6caccae214f2592d7a49a07910da8a913737f839",
+      "referenceSourceSha256": null,
+      "artwork": {
+        "path": "images/lingnan-xieyi.jpg",
+        "bytes": 570798,
+        "sha256": "2114a2ff37170f7411d43425ec52f85a538211133be69febd4ad7ea97cf1bbff"
+      }
+    },
+    {
+      "id": "lingnan-gongbi",
+      "region": "lingnan",
+      "style": "gongbi",
+      "place": "Lingnan Botanical Seasons — Seven Star Crags, Zhaoqing, Guangdong",
+      "landscapeBrief": "Low viewpoint across Xinghu Star Lake toward the distinctive succession of green rounded steep limestone karst crags rising out of the lake, several overlapping forested peaks in soft muted green, pale reflections under airy low winter haze, a tiny natural shore with reeds, subdued warm south-China winter daylight, no snow or frozen water; the rocky hills are low and distinct, not giant Himalayan towers and not tropical fantasy. Real Seven Star Crags / Xinghu landscape interpreted in an original painting.",
+      "leftMotifBrief": "a few delicate pink-purple trumpet tree blossoms (Tabebuia-type flowers actually flowering late December–mid January in this scenic area) and slender foliage hanging quietly at far left as the subtropical 小寒 motif",
+      "rightMotifBrief": "a small elegant spray with two natural deep pink camellia flowers and a few glossy muted green leaves, plus one pale yulan magnolia bud at most, for the later January 大寒 phase, seasonal not generic tropical foliage",
+      "paletteBrief": "pale celadon, quiet moss and soft jade, faded lavender and rose, cream, hints of warm ochre",
+      "sourceSha256": "2c5f9ab98595f446e21bbc81e1e99ed9585393307d75f8c590986b47a1d03df9",
+      "referenceSourceSha256": "ab9d6859aade2afe32665cbe6caccae214f2592d7a49a07910da8a913737f839",
+      "artwork": {
+        "path": "images/lingnan-gongbi.jpg",
+        "bytes": 616161,
+        "sha256": "e9f6ce653ee631a065caab1136f2f3ea60996cad90c763699b03557829ae4c71"
+      }
+    }
+  ],
+  "comparisonPreview": {
+    "path": "preview-comparison.jpg",
+    "bytes": 717696,
+    "sha256": "76b0fab5dbce8133679dfee8affea22c6691e7d34c6dd93e13928fa6b22d83dc"
+  }
+}

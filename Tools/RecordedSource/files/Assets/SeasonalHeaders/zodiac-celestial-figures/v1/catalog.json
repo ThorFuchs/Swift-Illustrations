@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.zodiac-celestial-figures",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "The Zodiac Celestial Figures Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "northern-temperate-zodiac-evening-sky-figural",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "Original ImageGen figurative watercolor variants of ART-R9 grounds; April Leo style anchor; unchanged ART-R9 astronomical geometry with radiant overlay and zodiac glyph",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.01",
+      "month": 1,
+      "titles": {
+        "en": "Taurus — Celestial Figure",
+        "de": "Stier — Himmelsfigur"
+      },
+      "description": "A translucent classical Taurus motif behind the true projected constellation figure, radiant stars and gentle champagne lines. A noble bull with calmly lowered head and two elegant long upward-left pointing horns, shoulders and forelegs sloping toward lower right. Match the constellation guide: horns tip upper-left, face centered in the left third and body at lower-right of the same art zone. Soft silver-blue and champagne.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 411423,
+      "sha256": "de397dcda41c8fd71e01a62387f1c7335bafef1697ff7e865df18c3924110b51",
+      "sourceSha256": "e41f1903e10eb4526b7c88491e92259494e282ec95dd494834fa1755134fdabf",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.02",
+      "month": 2,
+      "titles": {
+        "en": "Gemini — Celestial Figure",
+        "de": "Zwillinge — Himmelsfigur"
+      },
+      "description": "A translucent classical Gemini motif behind the true projected constellation figure, radiant stars and gentle champagne lines. Two serene celestial twin youths, fully clothed in simple flowing classical draped tunics, paired pale profiles and heads toward upper left, gracefully reclining or floating diagonally toward lower right to follow the two star chains. Distinct but closely paired figures, no winged figures.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 444460,
+      "sha256": "563e57264069bc3ed8bd61ea7d22f0a6eb6c22bf01ede3cfefce3d10d6bc601d",
+      "sourceSha256": "f5cb2ba71fdf2c2c6a0e55baccf05cbf24471c8989fa7fa53a2a28e59970dff7",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.03",
+      "month": 3,
+      "titles": {
+        "en": "Cancer — Celestial Figure",
+        "de": "Krebs — Himmelsfigur"
+      },
+      "description": "A translucent classical Cancer motif behind the true projected constellation figure, radiant stars and gentle champagne lines. A beautiful delicately stylized classic crab, seen in overhead three-quarter view with small softly open claws and a shell of translucent mauve-gold, softly arranged to surround the Y-shaped constellation guide, graceful and non-threatening like a softly illustrated antique atlas animal. No dramatic stinger, fangs, aggression, or photoreal close-up.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 365033,
+      "sha256": "e1dc539f4d82d2aa8d2b033af8acea20e9a6a4b7e3ddb35bafdce8bc08b223e0",
+      "sourceSha256": "98415c1c9fc68ed44be4a52efc86cc34263cddb10b2fffbd60227e883067ef96",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.04",
+      "month": 4,
+      "titles": {
+        "en": "Leo — Celestial Figure",
+        "de": "Löwe — Himmelsfigur"
+      },
+      "description": "A translucent classical Leo motif behind the true projected constellation figure, radiant stars and gentle champagne lines. Graceful translucent golden lion, calm right-facing profile.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 472151,
+      "sha256": "b006ba4d59365ca9898e717f256aea47184f057a77de210bd0b97f36effe1a9c",
+      "sourceSha256": "4dd4cb806008eca5e7df048d5c6b71bde9f22ca20dc0b8b5ac33bccbc0292036",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.05",
+      "month": 5,
+      "titles": {
+        "en": "Virgo — Celestial Figure",
+        "de": "Jungfrau — Himmelsfigur"
+      },
+      "description": "A translucent classical Virgo motif behind the true projected constellation figure, radiant stars and gentle champagne lines. An elegant fully clothed classical maiden holding a subtle sprig of wheat, reclining or floating diagonally in a softly flowing antique draped gown, head to the right of the figure, gown and veil trailing to left, roughly aligned to guide. Soft silver-green champagne and teal. Peaceful and dignified.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 474977,
+      "sha256": "a9e91970e3f0d14b02a78501d631ad53d31e82ed25b74e4284150fafa2ec3f29",
+      "sourceSha256": "f1d6bfff85ab3d581d738035fde22c9b097561a41130881a8b10a5703a1baf2c",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.06",
+      "month": 6,
+      "titles": {
+        "en": "Libra — Celestial Figure",
+        "de": "Waage — Himmelsfigur"
+      },
+      "description": "A translucent classical Libra motif behind the true projected constellation figure, radiant stars and gentle champagne lines. One finely wrought floating classical balance scale, antique gold filigree with an elegantly sculptural upright central stem and delicate suspended pans, the left pan slightly lower for the tilted outline of the guide. Keep this recognizable as scales with two pans, centered inside left third. Translucent gilded wisps, not solid metal.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 479299,
+      "sha256": "22e4c63fd829b89681032195fc8c23b5c690a09b4fa4090c7733090a6cece6f6",
+      "sourceSha256": "6f16717e251fa5245ba514f833e0ec5c6524a8e60255873898b16e0dc32fcd5a",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.07",
+      "month": 7,
+      "titles": {
+        "en": "Scorpius — Celestial Figure",
+        "de": "Skorpion — Himmelsfigur"
+      },
+      "description": "A translucent classical Scorpius motif behind the true projected constellation figure, radiant stars and gentle champagne lines. A very softly stylized classical scorpion, seen as a refined decorative antique atlas watercolor silhouette, its small pincers at upper right and the flowing gracefully curled tail down and toward left, closely following the S-shaped star chain in the guide. Extremely gentle and non-threatening, softly stylized transparent linework like a decorative relief, no vivid detail on legs or stinger, no attack posture, no macabre or realistic arthropod emphasis, warm dusky gold.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 376044,
+      "sha256": "b361ad8ca211aaa490acd77fd45246a8f7ba5c19da3d64c04b6b22aba3ccb626",
+      "sourceSha256": "edb73eab541fc4cae12b15c44ec0a8191e0266724bb1563529658eefdc97564f",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.08",
+      "month": 8,
+      "titles": {
+        "en": "Sagittarius — Celestial Figure",
+        "de": "Schütze — Himmelsfigur"
+      },
+      "description": "A translucent classical Sagittarius motif behind the true projected constellation figure, radiant stars and gentle champagne lines. One dignified, fully draped classical centaur archer with a flowing horse body and a small simple traditional bow at rest, mythological celestial figure, not aiming toward anything, no violent action. The torso and bow in upper region, calm horse body and legs aligned to lower network in chart guide. Subtle shimmering antique ivory and warm pale gold.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 475185,
+      "sha256": "729aa45295a243df5e43fe0ad94cd60f9ee19c3f845d81b4f43d67aef8ba4e10",
+      "sourceSha256": "c75f87b42c61b83c335c893020e4f898bf50168727aca14ec16e887b80d2f8f2",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.09",
+      "month": 9,
+      "titles": {
+        "en": "Capricornus — Celestial Figure",
+        "de": "Steinbock — Himmelsfigur"
+      },
+      "description": "A translucent classical Capricornus motif behind the true projected constellation figure, radiant stars and gentle champagne lines. A graceful traditional celestial sea-goat, the head and curved horns at upper right and forelegs along the right sloping edge, its body merging into a delicately curled fish tail toward the left, gently following the triangular constellation figure in the guide. Antique silver-blue and champagne watery translucency, magical yet dignified.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 465500,
+      "sha256": "22ba3dfdeac8ce4ea5dc88f046ff31324db8c15965aaa759f7a73dc3f488217f",
+      "sourceSha256": "b64fa0ea40058fce3d5cc69f8150a2d0f2e999bc28dd0532dd119c815c2c9b62",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.10",
+      "month": 10,
+      "titles": {
+        "en": "Aquarius — Celestial Figure",
+        "de": "Wassermann — Himmelsfigur"
+      },
+      "description": "A translucent classical Aquarius motif behind the true projected constellation figure, radiant stars and gentle champagne lines. A fully clothed classical water-bearer in flowing draped robes, holding an elegant amphora tilted, a wispy stream flowing left and downward like a few translucent watercolor ribbons; align the human silhouette to the longer right side and the amphora and flow to the branching left side of the star figure, muted rose-gold and pale lavender, peaceful.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 383586,
+      "sha256": "18ff30c1bcd2e4e9d3b3b8073076a58f36ea4682f9b215e86cab4eb59cc37058",
+      "sourceSha256": "2475bf6e4138fa0dd68b8f52705cc6ab96af64c632cc64a24eafb308a3a6f85a",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.11",
+      "month": 11,
+      "titles": {
+        "en": "Pisces — Celestial Figure",
+        "de": "Fische — Himmelsfigur"
+      },
+      "description": "A translucent classical Pisces motif behind the true projected constellation figure, radiant stars and gentle champagne lines. Exactly TWO elegant celestial fish, one oriented upward near upper-left branch and the second in a swimming pose at lower-right, gently linked by a long translucent silken curling ribbon following the V-shaped paths of Pisces. Muted silver lavender and pearl gold. No extra fish or loud marine scenery. Leave dark title space.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 433314,
+      "sha256": "a6678c2ba3e29c3a44a2a6a4afbdeabd720c12b7c25d9c32f15fc588f7fa1f3a",
+      "sourceSha256": "c7841b697cfc6056b93f73fd831a04253427d5738d745e9a1e0b7876db66d1dc",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.zodiac-celestial-figures.12",
+      "month": 12,
+      "titles": {
+        "en": "Aries — Celestial Figure",
+        "de": "Widder — Himmelsfigur"
+      },
+      "description": "A translucent classical Aries motif behind the true projected constellation figure, radiant stars and gentle champagne lines. A noble gentle ram in side profile, head and curved spiral horn toward the right/lower right, woolly body sweeping diagonally toward upper-left in sympathy with the strong down-sloping star line, romantic pale silver and champagne watercolor sketch, soft wool, peaceful expression. Proud but not charging or threatening.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 454951,
+      "sha256": "7f10b2a7bed449c2e4b632854924ae5b613cb807daf9277e56e577d44586de6a",
+      "sourceSha256": "6702e15006ba5873e43ba61bbc9b0134dc81c44e4d2300c23552176d9a8bcdc4",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    }
+  ]
+}

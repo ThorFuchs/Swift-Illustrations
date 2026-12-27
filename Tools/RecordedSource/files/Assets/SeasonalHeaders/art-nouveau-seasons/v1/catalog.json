@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.art-nouveau-seasons",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Art Nouveau Seasons Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "temperate-art-nouveau-seasonal-motifs",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, April style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter filigree",
+        "de": "Winterfiligran"
+      },
+      "description": "Snowdrops and crystalline winter ornament in ivory, silver and blue.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 553047,
+      "sha256": "4803fb7aa2583e58837bc72da2f0d8ca417e4678d6c6270b0c7822a5c093b173",
+      "sourceSha256": "f50640e6f41fe7af85943115b25adf926d4184381a55e08f3ca99fe1268fca4a",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.02",
+      "month": 2,
+      "titles": {
+        "en": "Hellebore scroll",
+        "de": "Christrosenornament"
+      },
+      "description": "Dusty pink and burgundy hellebores intertwined with elegant scrollwork.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 526571,
+      "sha256": "2173ca04d1b79414ab3f4be4bf29840970146de07dffee0d32353c2dd812fcdb",
+      "sourceSha256": "9dbf18a636bcfcff72c108a00104661ea4868a7232fcf8536253bac38a569301",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.03",
+      "month": 3,
+      "titles": {
+        "en": "Daffodil curves",
+        "de": "Narzissenornament"
+      },
+      "description": "Golden daffodils framed by flowing spring linework.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 536696,
+      "sha256": "5eaffe347b571810235d1378dda1b215cb7a4646ad17a66970aa7f4990718dfa",
+      "sourceSha256": "101f723ae41758b6401b1d289937e2e0cb5a14215ff4d03655b786641f07f26f",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.04",
+      "month": 4,
+      "titles": {
+        "en": "Iris arabesque",
+        "de": "Iris-Arabeske"
+      },
+      "description": "Elegant spring iris blossoms intertwined with sinuous stems and restrained golden ornament.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 607178,
+      "sha256": "fcffa8fe0d54a634ce08ec541e7b7dca5710bae8ddbde30f14ece07bab2e0f87",
+      "sourceSha256": "b4bbd44634aac998090d2f55d8706e3c318608fc14731787dfc11068b3d1fea3",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.05",
+      "month": 5,
+      "titles": {
+        "en": "Wisteria cascade",
+        "de": "Blauregenkaskade"
+      },
+      "description": "Hanging wisteria blossoms with delicately flowing ornamental lines.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 542528,
+      "sha256": "51ae0082baf5d5486ac1cee55b52f49bf84ddd47e946f97e54ceba7b04d0994d",
+      "sourceSha256": "d448af3da36e52ddbf165cd8059bf2291ee7ffda4248887ac0848474093d4c1f",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.06",
+      "month": 6,
+      "titles": {
+        "en": "Rose arabesque",
+        "de": "Rosenarabeske"
+      },
+      "description": "Blush roses and curling ornamental foliage.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 605684,
+      "sha256": "95048b0eac79e8c6621dbf7be7892ff75ebe1fff6673a0e04d3a2ffb4b2d996c",
+      "sourceSha256": "3fb0928bc18122378d98883ea9fb829e792767fba1fdcd77fd3d42690e3d9bcd",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.07",
+      "month": 7,
+      "titles": {
+        "en": "Golden lilies",
+        "de": "Goldene Lilien"
+      },
+      "description": "Pale lilies with elegant gilded lines and sinuous leaves.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 576368,
+      "sha256": "718ed20035bf6c8d9ab38f44a6fc1972b705d54cedfdf77337341040b28765f7",
+      "sourceSha256": "84f9ec8c4133a5109a15d864df89311e1c5d6a3ca54ea00f35e3ca5235bf8c4d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.08",
+      "month": 8,
+      "titles": {
+        "en": "Sunflower enamel",
+        "de": "Sonnenblumenornament"
+      },
+      "description": "Gold and bronze stylized sunflowers on flowing green stems.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 603822,
+      "sha256": "1702e1077914581f5b4922f67550a3fe0798d96a8078ec74ca7efe7f5f03913d",
+      "sourceSha256": "c014295de43f3b58696ed3cc0c9f579fa5211033211c60cfd50d8cb1400fb5b1",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.09",
+      "month": 9,
+      "titles": {
+        "en": "Vine tendrils",
+        "de": "Weinranken"
+      },
+      "description": "Purple grapes and elegant turning vine leaves in ornamental linework.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 594533,
+      "sha256": "f29514222756f87c110cdd1177dc0139db420fc2f6070cefdbec56103c3dab7f",
+      "sourceSha256": "5cbf4cb360d731f697b24b849eca0e16aa74f60c1c9bd76bdf8d259082257236",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.10",
+      "month": 10,
+      "titles": {
+        "en": "Chrysanthemum curves",
+        "de": "Chrysanthemenornament"
+      },
+      "description": "Rust and golden chrysanthemum petal whorls.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 666839,
+      "sha256": "18e62c30a7a53b438137ed8bfb37fea714f04a44f0a665116b589b25af28304e",
+      "sourceSha256": "0cf993818e7cc50a2947faa0dcf6b02e483858209590d119be87cf19aeffbf54",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.11",
+      "month": 11,
+      "titles": {
+        "en": "Oak and acorn",
+        "de": "Eichenlaub und Eicheln"
+      },
+      "description": "Ornamental oak leaves and acorns in muted autumn colors.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 505237,
+      "sha256": "51c5a72840194ea5a96cbe6b1be5883f965cf4d4861951328dc434cee90ec7ee",
+      "sourceSha256": "604c0f7adf163685303d4289fd3011990a1a4454b449ca470e30cf16cba1f768",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.art-nouveau-seasons.12",
+      "month": 12,
+      "titles": {
+        "en": "Holly and evergreen",
+        "de": "Stechpalme und Immergrün"
+      },
+      "description": "Evergreen needles, holly berries and restrained gold winter ornament.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 566902,
+      "sha256": "5e153cf0b376c78dcb95236b0e6ead060c2f2ef6670fb18bcb7f6150b8525c74",
+      "sourceSha256": "9bbb64ad2925e5faad62ade9f7f14047619cfd7a448a5a337db55959d2713693",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

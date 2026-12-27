@@ -1,0 +1,246 @@
+{
+  "schema": "rhoe.artwork-edition.v1",
+  "editionId": "art.seasonal-header.botanical-watercolor",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Botanical Watercolor Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "temperate-central-europe",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "titleSafeRect": {
+      "x": 0.34,
+      "y": 0.2,
+      "width": 0.32,
+      "height": 0.6
+    },
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "defaultTextColor": "#282D25",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "theme": "light-artwork",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated botanical watercolor; built-in ImageGen, January style anchor",
+    "generatedOn": "2026-12-16",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.botanical-watercolor.01",
+      "month": 1,
+      "titles": {
+        "en": "Snowdrops and frost",
+        "de": "Schneeglöckchen und Frost"
+      },
+      "description": "Snowdrops, frosted evergreens, bare birch twigs.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 447729,
+      "sha256": "0a0ca977ec9e65fdbe442cd6524b45f6c0ac30864f71d3b3ab22875211fa075b",
+      "sourceSha256": "3b912ca9b5439a60496cd10175f4d084fe9aa3392826911677864c290e60401f"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.02",
+      "month": 2,
+      "titles": {
+        "en": "Winter roses",
+        "de": "Christrosen"
+      },
+      "description": "Hellebores, pale crocuses, catkins and sage-green foliage.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 442611,
+      "sha256": "42e3eef1b6e80d3a16046066ff54e26acfb87b84f930a3c2ec1cd06aadc71631",
+      "sourceSha256": "7494414157bd8249287ec8d5a9e76e9b8804345cfb7d3eb4f384a9eb7d8b46aa"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.03",
+      "month": 3,
+      "titles": {
+        "en": "First crocuses",
+        "de": "Erste Krokusse"
+      },
+      "description": "Purple crocuses, willow catkins, emerging grasses and blue scilla.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 457554,
+      "sha256": "c953bee83d21e2b87309d41a69aca76529f3bcf577e6e9c4fed5d1d7b7341877",
+      "sourceSha256": "c8e22bd7b2080ce4fac8a26c8323c071440b74ee43da05b5e980aadbaffb5142"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.04",
+      "month": 4,
+      "titles": {
+        "en": "Orchard blossom",
+        "de": "Obstblüte"
+      },
+      "description": "Pink cherry and white apple blossoms with new leaves.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 431009,
+      "sha256": "62412dc75b4e8b47b48819454b69e4c66e708341b8ae52d2e278443d6e7110cc",
+      "sourceSha256": "4f95ad0670c9bf4dad8343321cbf20283e399aaeae88c963f4d53257bf389b15"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.05",
+      "month": 5,
+      "titles": {
+        "en": "Lily of the valley",
+        "de": "Maiglöckchen"
+      },
+      "description": "Lily of the valley, lilac and fresh fern fronds.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 489582,
+      "sha256": "ebc2f597846c631bc6c5cc9cc0e36e3217a1b97e0bf31d335b53c360c5bd7b5a",
+      "sourceSha256": "d55cc5c03b13ade68704dc26bde9646bd2f8264e9a93077f62a1ddc6d14e74d1"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.06",
+      "month": 6,
+      "titles": {
+        "en": "Wild rose meadow",
+        "de": "Wildrosenwiese"
+      },
+      "description": "Dog roses, oxeye daisies and meadow grasses.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 497072,
+      "sha256": "b6eb31bdadfaa90158a348edf4a758c9d8191252f663a34e68d03ddf4225cbab",
+      "sourceSha256": "8d07c4eb6ad2421984b4823fa0076b582c56e631116698d68bdd4852852ffcfa"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.07",
+      "month": 7,
+      "titles": {
+        "en": "Lavender and cornflowers",
+        "de": "Lavendel und Kornblumen"
+      },
+      "description": "Lavender, blue cornflowers and airy meadow grasses.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 446444,
+      "sha256": "8be466f012d5460fca1c21462ca53e695a21e8efd7c2d33326e43843a7477012",
+      "sourceSha256": "b409fea9688ba613705d96f730e7ac7d5c993a3efcf4e37098a8f7a2dfa6ce24"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.08",
+      "month": 8,
+      "titles": {
+        "en": "Golden harvest",
+        "de": "Goldene Ernte"
+      },
+      "description": "Sunflowers, rudbeckia, wheat and blackberry foliage.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 533061,
+      "sha256": "4f0b7c71f081b95bfb3668134f37dae91b333ac9f303894a07cbcb6ebab73b57",
+      "sourceSha256": "a2c071f9a91f995a8a3851d37f457db8581ae779fa173f50ab657b151099a023"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.09",
+      "month": 9,
+      "titles": {
+        "en": "Early autumn fruit",
+        "de": "Frühe Herbstfrüchte"
+      },
+      "description": "Damsons, rose hips, turning leaves and late summer grasses.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 509809,
+      "sha256": "ecff2a2eea728cb53b83c6f28165c6fe2050421dd577de4ec9fe012f1c25334c",
+      "sourceSha256": "eaa1ffd6582a64fabea61c985c638a7462a64145dd108829154e7ebca54de6b2"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.10",
+      "month": 10,
+      "titles": {
+        "en": "Copper leaves",
+        "de": "Kupferlaub"
+      },
+      "description": "Maple and oak leaves, acorns and reddish twigs.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 492029,
+      "sha256": "bb2b1bb0743737c06999e72391663ba31ada18238ebba97dd07a420ae719c32a",
+      "sourceSha256": "2568ceb631642562d630efabd5219d0712a7dcc733f9d2a2ac95b992e34043ad"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.11",
+      "month": 11,
+      "titles": {
+        "en": "Quiet seed heads",
+        "de": "Stille Samenstände"
+      },
+      "description": "Dried teasels, beech leaves, rowan berries and bare branches.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 445601,
+      "sha256": "164249c121494e9c82014f976880707dd2f804d8dcf64a845eff0ec7c21867bc",
+      "sourceSha256": "443d42db646b10b79b30cc7a7216c11b5dfc10d7384e8a744b743b9f5452774e"
+    },
+    {
+      "id": "art.seasonal-header.botanical-watercolor.12",
+      "month": 12,
+      "titles": {
+        "en": "Evergreen winter",
+        "de": "Immergrüner Winter"
+      },
+      "description": "Fir, spruce, pine cones and holly berries with frost.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 505098,
+      "sha256": "e7c9f38145b0af5092254207cdee17af652db4276d270cea49ce7b2745ac14de",
+      "sourceSha256": "c6a2c009bf7a879cc7baa59b91c102ff8f35be09242b2460f3b224cb62298ccb"
+    }
+  ]
+}

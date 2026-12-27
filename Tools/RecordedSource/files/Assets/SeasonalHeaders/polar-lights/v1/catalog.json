@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.polar-lights",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Polar Lights Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "arctic-seasonal-light",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January style anchor",
+    "generatedOn": "2026-12-16",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.polar-lights.01",
+      "month": 1,
+      "titles": {
+        "en": "Aurora over the fjord",
+        "de": "Polarlicht über dem Fjord"
+      },
+      "description": "Jade and violet aurora ribbons over a snowy Arctic fjord and distant mountain peaks.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 334729,
+      "sha256": "a8e9ec56dd1d7148c7c221287112216a92e6663f7f8aefa62356979d097c79f1",
+      "sourceSha256": "fb33555852e5681f0ca1280d7571865998eb7e7bdcf2a34c865d25e52a15249e",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.02",
+      "month": 2,
+      "titles": {
+        "en": "Moonlit ice",
+        "de": "Mondlicht auf Eis"
+      },
+      "description": "a moonlit Arctic frozen lake with rough blue ice and snowbanks at the edges, distant angular peaks and a subtly luminous crescent moon near the far left top, thin silver-green aurora bands only at far sides, deep dark navy central sky and calm water",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 279226,
+      "sha256": "065856ab3187e1d248898b8c1b8cc4e688ea0f64476693ab844ce9afb3ab73b9",
+      "sourceSha256": "27b6ce255eddb3f2712fd7fb449703a275942bab4061f3f3b99b0e4586d7776b",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.03",
+      "month": 3,
+      "titles": {
+        "en": "Emerald ribbons",
+        "de": "Smaragdschleier"
+      },
+      "description": "elegant tall green aurora arcs at far left and right above a partly frozen fjord at forested northern mountain foothills, spring thaw hint at lower edge and deep dark blue unbroken center",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 366976,
+      "sha256": "0281733b1eb867fc12766c82d7b38d1355bc8f686a6e988b0360d177f0bbc073",
+      "sourceSha256": "d1e7a74af507b26547c0a9e0731829901fd4614472ba2e9fafd8386e1fcd4726",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.04",
+      "month": 4,
+      "titles": {
+        "en": "Violet twilight",
+        "de": "Violette Dämmerung"
+      },
+      "description": "a remote snowy Arctic coastline at late twilight, faint violet-pink light concentrated along two far edges, distant snow-capped ridges, deep dusk-blue center and dark quiet ocean, no overwhelming aurora or bright moon",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 198063,
+      "sha256": "baafa033a9692b8517ff47102dcaac69df38777734fdb2ffd7bb372c9c13b352",
+      "sourceSha256": "b2a0963d83ee04e72027ed8cf0ba4b6c5af3b079053796f3cb678b66bc8608fd",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.05",
+      "month": 5,
+      "titles": {
+        "en": "The long evening",
+        "de": "Der lange Abend"
+      },
+      "description": "a luminous Arctic late spring evening of pale peach-gold and soft lavender sky, remote snowy island peaks on the far sides and dark teal at the extreme bottom, smooth light-toned central mist and water; no aurora, no dark night",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 336970,
+      "sha256": "a5177e570e3c5ccec6418dd6a3e97baf0897a38d305510fd92bd394ff118cb87",
+      "sourceSha256": "6d870e1edd211f42dc0310ab55ea53186c831f228923d8037c745b5f1034b4fb",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.06",
+      "month": 6,
+      "titles": {
+        "en": "Midnight sun",
+        "de": "Mitternachtssonne"
+      },
+      "description": "the Arctic midsummer sun low near the far left horizon over a sweeping calm open sea, sharp remote snowy island peaks on the far right, pale golden sunlight suffuses the sky and its reflection, extremely quiet bright center, no aurora and no dark night",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 251428,
+      "sha256": "0da48b5d54d6d32f93e831e20945b9701d3a164bf19c4c57c126bbbef183c8d5",
+      "sourceSha256": "80fe3da44661f665e440ce8150103a58723c39ec50f65e57c616081bbf9fa00f",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.07",
+      "month": 7,
+      "titles": {
+        "en": "Glacier radiance",
+        "de": "Gletscherleuchten"
+      },
+      "description": "a luminous northern polar sea with blue icebergs clustered near extreme edges, subtle glacier formations, softly glowing pale pink and powder blue long summer daylight, landscape and subtle reflections outside the broad central empty pale area, no aurora",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 278799,
+      "sha256": "8e5a8ad3196557350887ceb7a93ff2507a1ca270476267979ab712332075585a",
+      "sourceSha256": "c5ab81ee7056a1409782b45b0010bba3d922c887698f2ccd6484523a7e1a13c9",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.08",
+      "month": 8,
+      "titles": {
+        "en": "Return of twilight",
+        "de": "Rückkehr der Dämmerung"
+      },
+      "description": "a soft dusky deep-blue north Atlantic Arctic coast with far dark cliffs and tundra, thin sunset pink bands near outer edges and low horizon, the return of blue hour and quiet sea, no full bright aurora; broad dark center",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 241750,
+      "sha256": "5b19c023b5f863eb7821e7a77a6cc4a8a1b4a4b9a5eb2378d6cfbb8a83bcd37e",
+      "sourceSha256": "b60edaab608bdfee9a902e1b412567908c7fa238d51a2753c414bd8f36551855",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.09",
+      "month": 9,
+      "titles": {
+        "en": "First northern lights",
+        "de": "Erste Nordlichter"
+      },
+      "description": "autumn Arctic tundra at outer bottom with mossy rocks and red-gold dwarf shrub foliage, open dark mountain valley with gently undulating jade and teal aurora at far sides, the first expressive seasonal night sky, no snow-dominated landscape",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 401863,
+      "sha256": "7cdc78c73c201db188abb86f9bdb93d1637f5b019f620c9549d29cfec17ad5db",
+      "sourceSha256": "398ff68e19ad76d1d23152541f8ecbca1462885aec35990935367ecb92af6874",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.10",
+      "month": 10,
+      "titles": {
+        "en": "Amethyst sky",
+        "de": "Amethysthimmel"
+      },
+      "description": "a vast Arctic tundra landscape in late autumn, low rocky distant mountains far at the edges, dramatic sweeping amethyst and rose-violet aurora ribbons only on far left and right, dark-indigo central title area and subdued landscape, ponds softly reflecting violet at edges",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 272511,
+      "sha256": "3545199035ad3a8389f9fee29a0c7884c305f14946d8e5e0e6819ba51c0f8ea5",
+      "sourceSha256": "bb3a6df59a4eb3106de75c3a3d087caede0e11559255f23557dcffd8ad8f8805",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.11",
+      "month": 11,
+      "titles": {
+        "en": "Winter returns",
+        "de": "Der Winter kehrt zurück"
+      },
+      "description": "first deep snowfall on a remote Arctic lake surrounded by dark conifer groups at the far edges, soft jade aurora glow above the edges and cold scattered sparse stars outside the center, light snow touches the shores, central midnight sky remains dark",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 299559,
+      "sha256": "50d3d0defe5f82a3943faf6a04ee733a88e19fded3170bcadf72c4f1c4ffb4c6",
+      "sourceSha256": "c3c2a3fef23cec9e2d36328f3295cc7da5701b1b30259a43a6832b59b14b6109",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.polar-lights.12",
+      "month": 12,
+      "titles": {
+        "en": "Polar night",
+        "de": "Polarnacht"
+      },
+      "description": "majestic Arctic winter night, radiant flowing turquoise and violet aurora curtains at far edges, glowing luminous snow-covered jagged mountain forms and pure blue ice at bottom edges, majestic quiet open deep-indigo central sky, elegant bright colors only on outer framing",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 357118,
+      "sha256": "f0335c3d8d63198308c08469f3b4788001e28e5045c35efd1415827d06d7b26f",
+      "sourceSha256": "2274c1b1a12c7452eee7b13d0b2b36472633d51135deb4e8d32eeef285882e79",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    }
+  ]
+}

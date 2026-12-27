@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.twelve-faces-of-fuji",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "The Twelve Faces of Fuji Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "central-japan-fuji-kawaguchiko-cycle",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January fixed-scene anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter Clarity",
+        "de": "Winterklarheit"
+      },
+      "description": "A quiet winter view of Mount Fuji across Lake Kawaguchi, with bare cherry branches and subtle frost.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 655673,
+      "sha256": "8d69e3a6aef3f78eee0b830b2968dda6506c47a3e635c087150377f5ae6696cf",
+      "sourceSha256": "c10f844b5235e26c4a37f766e2f4ee266601c242b121f264e52d5ec93a96b502",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.02",
+      "month": 2,
+      "titles": {
+        "en": "Snowlight",
+        "de": "Schneelicht"
+      },
+      "description": "Clear cold winter light falls on the snow-capped Fuji, with sparse snow and frost by the lake.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 684308,
+      "sha256": "0f55fce62f83f0d3dc424fc9430af982b9e2f644cb5d423359f713231ba7bd4d",
+      "sourceSha256": "e502f792fb0100275db77f446c723005f65eaefe7ab5b524ad66bbc3647f5ee6",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.03",
+      "month": 3,
+      "titles": {
+        "en": "Spring Awakening",
+        "de": "Frühlingserwachen"
+      },
+      "description": "Swelling cherry buds and the first green grasses mark early spring beneath the snowy summit.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 673810,
+      "sha256": "933c82bd069df237023c0811858a3ea964b862f94a9402d9d0c6f2d2e946c6bf",
+      "sourceSha256": "b6fa964d24319f72ae63d657b6dfd057953cee03e6edc8f74ba269ee7972d323",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.04",
+      "month": 4,
+      "titles": {
+        "en": "Sakura in Bloom",
+        "de": "Kirschblüten"
+      },
+      "description": "Pale-pink cherry blossoms frame a snow-capped Fujisan over the lake.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 708838,
+      "sha256": "806dec1731ca4943febb04fefb49afea2574551930073b9a75e4c77143eb9df5",
+      "sourceSha256": "cbd66b8994e04401b40f4d7cc14a13d989cc920f5ab090b898cbdf58fec6ee7e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.05",
+      "month": 5,
+      "titles": {
+        "en": "Fresh Green",
+        "de": "Frisches Grün"
+      },
+      "description": "Fresh bright green cherry foliage and the last traces of blossom greet late spring.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 755760,
+      "sha256": "3213818a7db15ceaf2aed94a3c6bb3ccd9faedd29ba0a153f7ad49ee2f8de237",
+      "sourceSha256": "d8c965a7e8b13b4aa3b3ec7baa4b42fe6336f49d934b3f287ff323f5cf929a79",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.06",
+      "month": 6,
+      "titles": {
+        "en": "Plum Rain",
+        "de": "Pflaumenregen"
+      },
+      "description": "Silvery rain haze and green foliage soften the view of Fujisan during the rainy season.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 673843,
+      "sha256": "f2c1c15a376ff3e13f4901dc1b4203cd5039872489aea1d1d444cbb1714a525c",
+      "sourceSha256": "dfffa275f5bfd9892bd5d0343f5f3c1581804d8f94e274ef7f5f11b885f19a16",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.07",
+      "month": 7,
+      "titles": {
+        "en": "Summer Light",
+        "de": "Sommerlicht"
+      },
+      "description": "Green cherry canopies frame the blue summer mountain above a luminous lake.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 717890,
+      "sha256": "6b421acb83c2da6245063d1d1984204f7c2075856e8c02c999938fdd4ee17205",
+      "sourceSha256": "23f5c939f33b7a4012f9553d8e7c552833b5f18e15411f521c20ab1787fac84e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.08",
+      "month": 8,
+      "titles": {
+        "en": "Summer Haze",
+        "de": "Sommerdunst"
+      },
+      "description": "The summer Fuji emerges through warm blue haze, framed by deep greens.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 688959,
+      "sha256": "2c71e678e2c1310e12d4431339df5b23d6d0070af95603a9c446a79e9cc85c87",
+      "sourceSha256": "b4982b758ee982df978748b5b610051c294b6ffc00ec83e9a6c5d7c1d48f9ea3",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.09",
+      "month": 9,
+      "titles": {
+        "en": "Autumn Approaches",
+        "de": "Herannahender Herbst"
+      },
+      "description": "The first bronze leaves and silver clouds signal the changing season.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 751028,
+      "sha256": "b49a769ee3388c02bffd828deb2fcbde649b1f34f25d807cd650dc21243083e9",
+      "sourceSha256": "0acc520dc3c87afab5d90c6879e108fceb8e3cf7e9d591b68b61131ab37504c2",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.10",
+      "month": 10,
+      "titles": {
+        "en": "Autumn Colors",
+        "de": "Herbstfarben"
+      },
+      "description": "A changing cherry canopy and a first delicate dusting of summit snow brighten the October lake.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 882123,
+      "sha256": "bbe119957ca6086a5cce5373946aac8460ba346b9e5615692dedd618a06368ce",
+      "sourceSha256": "e4fb67cd6b3b0ea2dc62ebe386a8d5f2aee5759316b7a095b43580146d2d3b7b",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.11",
+      "month": 11,
+      "titles": {
+        "en": "Momiji Glow",
+        "de": "Momiji-Glanz"
+      },
+      "description": "Glowing red and golden autumn foliage frames the snow-returning mountain.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 873108,
+      "sha256": "a0a9a21a85b39eeef7cad72085469991421bd66f25f5a96d49e43e3edfcdf663",
+      "sourceSha256": "9d29ce3f5d26d09b8540f6707fa035f9ecc2559226e52f6cab65f73fa0eec6d5",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.twelve-faces-of-fuji.12",
+      "month": 12,
+      "titles": {
+        "en": "Winter Dawn",
+        "de": "Wintermorgen"
+      },
+      "description": "The winter mountain returns to crystalline clarity over frosted lakeside branches.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 650230,
+      "sha256": "fc5b22bb6c6882ffb00980b623699975eae85f360a4fb49c852844f56fd44a4c",
+      "sourceSha256": "4ed7d8d85f954264fdfb61ff027843020f4f3506596b98a94380bb9edd1e66c6",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.65,
+          "y": 0.12,
+          "width": 0.17,
+          "height": 0.28
+        }
+      }
+    }
+  ]
+}

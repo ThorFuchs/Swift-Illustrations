@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "months": [
+    1
+  ],
+  "regions": 3,
+  "styles": 2,
+  "wholePaintings": 6,
+  "distinctGenerationSourceHashes": true,
+  "pairedCompositionReference": true,
+  "headerTextExternal": true,
+  "legacyMonthlyAssetsUnchanged": 192,
+  "solarTermAssetsUnchanged": 24,
+  "priorDerivedMonthlyHeadersUnchanged": 12
+}
