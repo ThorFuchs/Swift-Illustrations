@@ -158,6 +158,13 @@ embedded ICC profile of every delivery file, matches each preview tile to its de
 (`--pixel-check`, needs Pillow and NumPy), and writes the manifest, the qualification report and
 the media product with byte-identical files. Existing IDs are kept exactly.
 
+The source repository is replaced by this one and others. `Tools/RecordedSource` keeps unchanged
+copies of its catalogs, qualification records and licenses, and the Git blob ID of every file under
+`Assets`, `Design` and `Production`. The tools read from there and from the media folders and refuse
+a file whose blob ID differs, so CI proves the origin without the old repository
+([`Tools/recorded_source.py`](Tools/recorded_source.py)). Studies, prompts and production plans that
+were never imported exist only in the source repository.
+
 The artwork is AI-generated (built-in ImageGen, December 2026); prompts are recorded in the
 source repository. The intended license is the repository's Apache-2.0. The two zodiac editions
 also use star and constellation data under BSD-3-Clause; `LICENSE-d3-celestial.txt` ships in

@@ -1,0 +1,249 @@
+{
+  "status": "candidate",
+  "checks": {
+    "inventory": 12,
+    "exactDimensions": true,
+    "distinctDeliverySha256": true,
+    "distinctSourceSha256": true,
+    "deliveryColorProfile": "embedded sRGB ICC",
+    "titleSafeRegionMinContrastThreshold": 4.5,
+    "pixelSampling": "floor lower bounds, ceil upper bounds, minimum contrast over every covered JPEG pixel",
+    "totalDeliveryBytes": 4561044,
+    "minimumRecordedContrast": 5.148
+  },
+  "images": [
+    {
+      "month": 1,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.435,
+      "sourceBytes": 1967760,
+      "deliveryBytes": 287640,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 2,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 9.975,
+      "sourceBytes": 2304919,
+      "deliveryBytes": 403656,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 3,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 9.887,
+      "sourceBytes": 2265137,
+      "deliveryBytes": 430695,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 4,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.327,
+      "sourceBytes": 2273114,
+      "deliveryBytes": 430411,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 5,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.836,
+      "sourceBytes": 2213741,
+      "deliveryBytes": 365389,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 6,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 5.148,
+      "sourceBytes": 1977842,
+      "deliveryBytes": 308009,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 7,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 9.461,
+      "sourceBytes": 2133002,
+      "deliveryBytes": 349877,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 8,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.821,
+      "sourceBytes": 2077515,
+      "deliveryBytes": 351850,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 9,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.102,
+      "sourceBytes": 2460200,
+      "deliveryBytes": 523952,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 10,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 8.168,
+      "sourceBytes": 2291951,
+      "deliveryBytes": 412078,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 11,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 9.238,
+      "sourceBytes": 2000544,
+      "deliveryBytes": 278852,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    },
+    {
+      "month": 12,
+      "mode": "RGB",
+      "size": [
+        2172,
+        724
+      ],
+      "iccSha256": "2b3aa1645779a9e634744faf9b01e9102b0c9b88fd6deced7934df86b949af7e",
+      "foregroundColor": "#282D25",
+      "minContrast": 7.426,
+      "sourceBytes": 2290133,
+      "deliveryBytes": 418635,
+      "titleSafeRect": {
+        "x": 0.34,
+        "y": 0.2,
+        "width": 0.32,
+        "height": 0.6
+      }
+    }
+  ],
+  "limitations": [
+    "Pixel-level contrast witness is not text-layout or accessibility admission.",
+    "Source master PNGs are not distributed in this repository edition.",
+    "No renderer, packaging, platform or scientific/astronomical validation performed."
+  ]
+}

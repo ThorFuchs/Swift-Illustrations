@@ -1,0 +1,118 @@
+{
+  "schema": "art.lunar-seasons-discovery.v0",
+  "status": "discovery-not-qualified-catalog",
+  "calendar": "chinese-lunisolar",
+  "yearLabel": "丙午年",
+  "yearStartDate": "2026-02-17",
+  "nextYearStartDateExclusive": "2027-02-06",
+  "animal": {
+    "id": "fire-horse-2026",
+    "path": "art/fire-horse.png",
+    "mediaType": "image/png",
+    "size": [
+      1431,
+      1099
+    ],
+    "alpha": true,
+    "sha256": "3d1950696b11d5b1eb0dd32e401f228e4d4ffa9fccb6771769c6ed4f048d8a93",
+    "sourceSha256": "3d1950696b11d5b1eb0dd32e401f228e4d4ffa9fccb6771769c6ed4f048d8a93",
+    "referenceSha256": "01fd20fd4d7c023ca22e2b1c96c79de9f57160357969fac5f77fe48e165f6025"
+  },
+  "layout": {
+    "canvasPx": [
+      2172,
+      724
+    ],
+    "animalBoxPx": [
+      72,
+      66,
+      620,
+      592
+    ],
+    "titleSafeRect": [
+      0.34,
+      0.2,
+      0.32,
+      0.5
+    ],
+    "foregroundColor": "#282D25",
+    "optionalYearLabel": {
+      "text": "丙午年",
+      "font": "Songti TC Regular",
+      "fontSha256": "dd2f0628d302f322a2e9c3cf3253d5e73f418275e1f1421c84a7c65ce5a87777",
+      "fontEmbedded": false,
+      "direction": "vertical",
+      "color": "#A04A37"
+    }
+  },
+  "specimens": [
+    {
+      "id": "spring-and-lantern",
+      "lunarMonth": 1,
+      "festivalHeading": "春節、元宵節",
+      "festivalDate2026": "2026-02-17",
+      "additionalFestivalDate2026": "2026-03-03",
+      "background": {
+        "path": "art/spring-and-lantern-background.jpg",
+        "sourceSha256": "bd22a2e490d8c1f9895dbb6f03296d1534db312a977e43c9580b29c9657b400a",
+        "sha256": "69c282875d66603e69aac614be115742567ac5171c92427ce49a448ae1b7295f"
+      },
+      "specimen": {
+        "path": "specimens/spring-and-lantern.jpg",
+        "sha256": "8b9ceaf9bdbcdc7b2499b9abe0ec67ac80bbabfbb69d98f734d64841cd5b1e1c",
+        "size": [
+          2172,
+          724
+        ],
+        "minimumTitleContrast": 9.087,
+        "yearLabelEmbeddedForSpecimenOnly": true
+      },
+      "animalSha256": "3d1950696b11d5b1eb0dd32e401f228e4d4ffa9fccb6771769c6ed4f048d8a93"
+    },
+    {
+      "id": "duanwu",
+      "lunarMonth": 5,
+      "festivalHeading": "端午節",
+      "festivalDate2026": "2026-06-19",
+      "background": {
+        "path": "art/duanwu-background.jpg",
+        "sourceSha256": "36094472f15bd0286a349dc0325cc6a2b6e3961ec5d8f05dee350ab1c0a638d2",
+        "sha256": "a818e6c182c69a99a22c8419b1faba685d8d473c4aa8d61ab8a9c10230a11587"
+      },
+      "specimen": {
+        "path": "specimens/duanwu.jpg",
+        "sha256": "15523657aa0d6c8f4597904049d07a3c79bb787e1bea3f9f1ef63939571b623d",
+        "size": [
+          2172,
+          724
+        ],
+        "minimumTitleContrast": 8.253,
+        "yearLabelEmbeddedForSpecimenOnly": true
+      },
+      "animalSha256": "3d1950696b11d5b1eb0dd32e401f228e4d4ffa9fccb6771769c6ed4f048d8a93"
+    },
+    {
+      "id": "mid-autumn",
+      "lunarMonth": 8,
+      "festivalHeading": "中秋節",
+      "festivalDate2026": "2026-09-25",
+      "background": {
+        "path": "art/mid-autumn-background.jpg",
+        "sourceSha256": "be33efcf7973cc52be12074a63c0726c787a8b61ca1b5c6a36ffe555d11e8ed8",
+        "sha256": "a4e0c6f656c366cdd11de82e1fb0244ee17d6d44e4bf66d819a1754bdae6d9ef"
+      },
+      "specimen": {
+        "path": "specimens/mid-autumn.jpg",
+        "sha256": "705b7ba6f0facdbb8df4c955618753d401c325d539ad39899cf14e99317559e8",
+        "size": [
+          2172,
+          724
+        ],
+        "minimumTitleContrast": 9.397,
+        "yearLabelEmbeddedForSpecimenOnly": true
+      },
+      "animalSha256": "3d1950696b11d5b1eb0dd32e401f228e4d4ffa9fccb6771769c6ed4f048d8a93"
+    }
+  ],
+  "previewSha256": "f823abf3c5d455873108fde2bba5972c965df7efac108c3fc35a8f0b78d4a860"
+}

@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.alpine-reverie",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Alpine Reverie Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "european-alpine-landscapes",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, July style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.alpine-reverie.01",
+      "month": 1,
+      "titles": {
+        "en": "Snowbound valleys",
+        "de": "Tiefverschneite Täler"
+      },
+      "description": "Deep snow, high Alpine peaks and frosted evergreen trees.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 486672,
+      "sha256": "271990a51874368a1ff346771748c9f829b062da348426dea6cbe28228477a23",
+      "sourceSha256": "97b9a2beb7c21af80352a6bbee312805e99257704850a06c432a31439af65406",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.02",
+      "month": 2,
+      "titles": {
+        "en": "Crystal frost",
+        "de": "Kristalliner Frost"
+      },
+      "description": "Ice-coated conifers and a crystalline frozen mountain lake.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 573326,
+      "sha256": "1d16aa115e9e93ae97a609eff6a0540ae223e6304fae0cf0e7b64f55fab4747b",
+      "sourceSha256": "80e8f2eb2632804c3699a7081959eeef4662fd3adb04cb465f2ec460de714520",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.03",
+      "month": 3,
+      "titles": {
+        "en": "Thawing slopes",
+        "de": "Schneeschmelze"
+      },
+      "description": "Snowmelt, crocuses and gentle early spring Alpine slopes.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 556898,
+      "sha256": "fe0dd08569166cbcdc1371e080c1a7d08c0f52c4c3c3fa84be96cd101299fb28",
+      "sourceSha256": "c7027fab753a4f0e5e71e0a2d262be10d47eb02e86f597e28b6a656dd38b4485",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.04",
+      "month": 4,
+      "titles": {
+        "en": "Mountain streams",
+        "de": "Bergbach im Frühling"
+      },
+      "description": "An early spring stream among fresh green Alpine slopes.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 680589,
+      "sha256": "b9180681ab407e8f434b757afb09a25125b74265c7e39fbaea77814c11961182",
+      "sourceSha256": "3bf098ba2775110fc82947693ba946de0e4a7b312a4c3338667442a275bdfc1c",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.26,
+          "width": 0.32,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.05",
+      "month": 5,
+      "titles": {
+        "en": "Meadow awakening",
+        "de": "Erwachende Bergwiesen"
+      },
+      "description": "A flowering lower Alpine meadow beneath lingering snowy mountains.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 596973,
+      "sha256": "1da9b1b195a1163d939005af7e917d62b224d21b7c1eecbca00d28e507f3824f",
+      "sourceSha256": "cc2a35a13cc24ea76d4c6bc70a7145641d6c3a8907decd124e2b999c326c7473",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.06",
+      "month": 6,
+      "titles": {
+        "en": "Turquoise tarn",
+        "de": "Türkisblauer Bergsee"
+      },
+      "description": "A turquoise Alpine lake bordered by flowering alpine roses.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 587960,
+      "sha256": "40eb5831379d3f3b30f2521e8812a888ab62c45fc5b2158d4e58e935301d501f",
+      "sourceSha256": "7d6df0b296dbb0bcc9033aee8d3bcb5d6fd5f9a83c6d54fd7065539e9836f4a2",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.07",
+      "month": 7,
+      "titles": {
+        "en": "Wildflower heights",
+        "de": "Alpine Blütenwiesen"
+      },
+      "description": "Alpine roses, gentian-blue blossoms and edelweiss-like flowers under rugged peaks.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 595738,
+      "sha256": "956b26896a5ae31c45088c0ad63811035d7f651ac92ae92f5119629dd81eb2c2",
+      "sourceSha256": "34ca44d4b031e809858fc9fa78a7e90e4d131e16e0c0cc3a47a0eced10c4195e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.08",
+      "month": 8,
+      "titles": {
+        "en": "Golden heights",
+        "de": "Goldene Hochwiesen"
+      },
+      "description": "Sun-warmed alpine tussock grasses above a distant valley.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 578847,
+      "sha256": "d12886e527e65de90975cd473131ab2faa1627737a0b990f8ef0231363ecefd2",
+      "sourceSha256": "e7b01f1bdd0b934c36a8bc55047bfc659c2a37ecad752af3b18f5014eb8f31ec",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.26,
+          "width": 0.32,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.09",
+      "month": 9,
+      "titles": {
+        "en": "Larch light",
+        "de": "Lärchenlicht"
+      },
+      "description": "Early golden larches under clear high mountain light.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 645627,
+      "sha256": "526ea1743524c7417bb182edf96de4e51cff58e82e68f55e24f1f65a43a5ffc9",
+      "sourceSha256": "bd727ddae1fa3904a68f25964879e10468b9cb4f526ac4b69dad314ddd033f8a",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.10",
+      "month": 10,
+      "titles": {
+        "en": "Amber mountains",
+        "de": "Bernsteinfarbene Berge"
+      },
+      "description": "Golden-orange larches and copper foliage beneath rugged cliffs.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 693077,
+      "sha256": "28d75995eb65c3fa0a6a739acb4fe602519dacabc98415695181f5c70d6d11b8",
+      "sourceSha256": "4022d24ec3b92c3972d48221715ef28ad12020a0b105fb622d31bd31ff20962b",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.3,
+          "width": 0.32,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.11",
+      "month": 11,
+      "titles": {
+        "en": "First snowfall",
+        "de": "Erster Schnee"
+      },
+      "description": "Fine early snowfall and muted late-autumn Alpine slopes.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 480500,
+      "sha256": "3877f828c79e362ac7ce48298c8b4054255f48b7d1a5cbb3a64e018b63b723e4",
+      "sourceSha256": "d8313275fac6a3a2f095a960183b86784a12dce63128f0944536330df7e9dca6",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.alpine-reverie.12",
+      "month": 12,
+      "titles": {
+        "en": "Winter alpenglow",
+        "de": "Winterliches Alpenglühen"
+      },
+      "description": "Pastel alpenglow on snow-clad peaks and a quiet winter landscape.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 540535,
+      "sha256": "10d40acaec369a8916c9177e2ac7705df356876a317aa4d96ccbfc4e8cb28761",
+      "sourceSha256": "8d93c9ecf029ba62fcd53b219cd14d99d6ae0e34459e545f1c2a57a99523898c",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

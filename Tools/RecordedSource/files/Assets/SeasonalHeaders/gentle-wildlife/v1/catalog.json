@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.gentle-wildlife",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "The Gentle Wildlife Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "central-europe-native-wildlife-vignettes",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January wildlife vignette style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.gentle-wildlife.01",
+      "month": 1,
+      "titles": {
+        "en": "Red Fox",
+        "de": "Rotfuchs"
+      },
+      "description": "A peaceful red fox with a white chest and luxuriant tail in a tiny snow-dusted vignette, balanced by frosted grasses and twigs.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 487083,
+      "sha256": "2372afba6d95834957c242b0976a870c2cd7d674fbe670d3d6b9c20a546eb5e9",
+      "sourceSha256": "1a3a72fbd2cf75d959683faab458a42a4db5d8a8962bdd8461d1d644aa4b6ae4",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.02",
+      "month": 2,
+      "titles": {
+        "en": "Red Squirrel",
+        "de": "Eichhörnchen"
+      },
+      "description": "A red squirrel holds a small hazelnut beside winter pine twigs and cones, with cotton-paper frost wash.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 480996,
+      "sha256": "3cda8b0333b4d129468c3d613935a1e9325793aeb55a9e800dcb231ef12372b4",
+      "sourceSha256": "e195ad6b053aa28dc65c717830a39369b5fe643f64139274625c09716be26957",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.03",
+      "month": 3,
+      "titles": {
+        "en": "Brown Hare",
+        "de": "Feldhase"
+      },
+      "description": "A brown hare alert but calm beside early crocuses, dry grasses and emerging spring shoots.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 455205,
+      "sha256": "a594d08f9a39d37a5d72fc858a472f4c956267c7285a28fe8050c8970149a278",
+      "sourceSha256": "9e9c756fe198c8ffe59a32a14ee9e2d6af1493aad3ae5a3bad6d5c22bc3a78dd",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.04",
+      "month": 4,
+      "titles": {
+        "en": "Blue Tit",
+        "de": "Blaumeise"
+      },
+      "description": "A bright little blue tit perched upon a spring blossom branch.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 450431,
+      "sha256": "ab8a469e93555f520088760ca930ad7472c5b07b4915be36812b0316e4c7ca5e",
+      "sourceSha256": "e31bc90ffa69ec70f23491292ee3f6160941bccf62280897d7167290d3ed6756",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.05",
+      "month": 5,
+      "titles": {
+        "en": "Orange-tip Butterfly",
+        "de": "Aurorafalter"
+      },
+      "description": "An orange-tip butterfly rests among white and pale lilac meadow blossoms.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 444185,
+      "sha256": "ba370ff53314a09b58d7d196f248ce172d4080f40fd6f3f194a241370a6e2e62",
+      "sourceSha256": "bf01b84b231febcf8674818cee722b4295317e3c1a9c68e0e86746c25f256c6f",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.06",
+      "month": 6,
+      "titles": {
+        "en": "Hedgehog",
+        "de": "Igel"
+      },
+      "description": "A gentle brown hedgehog among fresh ferns and summer meadow flowers.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 533110,
+      "sha256": "e1050ddec3d8cec3a46cbe1d4488d3b49aee6ae4f6cc8d0b92a82fbbaa22d1be",
+      "sourceSha256": "3e2687138294ff8f8221534adf9951f31463773636c5644998e63ffab16cc033",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.07",
+      "month": 7,
+      "titles": {
+        "en": "Roe Deer Fawn",
+        "de": "Rehkitz"
+      },
+      "description": "A peaceful spotted roe deer fawn rests on a little patch of summer meadow with flowers and grasses.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 530630,
+      "sha256": "fd613a115fc92015c0b02a289c3070a4e0d2286e06ed57805434be77a7603ccf",
+      "sourceSha256": "404b3547324a0bd0daac5128605d70763a97f419b990c1120615e2c72aa63da1",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.08",
+      "month": 8,
+      "titles": {
+        "en": "European Hamster",
+        "de": "Feldhamster"
+      },
+      "description": "A compact European field hamster among golden ripe wheat ears and a few field flowers.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 559989,
+      "sha256": "7e869de2c05f714a69ac7595a6014b9f5f72e4c0add335ba2fe72c9bd0c6352f",
+      "sourceSha256": "e689e97294f51e0a9c7f15887fecd3714bf9dd572b78f30421b6d0f718785a22",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.09",
+      "month": 9,
+      "titles": {
+        "en": "Kingfisher",
+        "de": "Eisvogel"
+      },
+      "description": "A jewel-blue kingfisher perched on a low twig over a tiny suggestion of water and reeds.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 479705,
+      "sha256": "aa645c914972e9cfbe05f594ee32df4673e6b9f43aa035c2b59b87fc16778516",
+      "sourceSha256": "9ba13448d5b950317afbe8834e4d307b52599c200d1993a71532286be6005d36",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.10",
+      "month": 10,
+      "titles": {
+        "en": "European Badger",
+        "de": "Dachs"
+      },
+      "description": "A peaceful European badger sits among fallen oak leaves and tiny acorns.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 526608,
+      "sha256": "a1c13a78964773fee3da14c451452f0227d15d497e7c83a49a9b4b33f1ba2306",
+      "sourceSha256": "4fe21c69b1991934136b59f9dbcce36bcdce75dec1b939e5a2f67025ceb7b80b",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.11",
+      "month": 11,
+      "titles": {
+        "en": "Tawny Owl",
+        "de": "Waldkauz"
+      },
+      "description": "A tawny owl perches quietly on an autumn oak branch in silvery mist.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 424598,
+      "sha256": "14f0196ea72d729539ae7e93ecc231cf98eba26ecb3cc76cb4f590d4a8087e8b",
+      "sourceSha256": "1946cab6e54e440b90b0ec18a73b13e0a8e81c257de0a1c7b8cfb05ee66b7657",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.gentle-wildlife.12",
+      "month": 12,
+      "titles": {
+        "en": "European Robin",
+        "de": "Rotkehlchen"
+      },
+      "description": "A little robin with a warm red-orange breast perches among frosted branches and winter berries.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 455002,
+      "sha256": "8dceb6d356936c15603ca771fde166a099d761c3ec1c4e09212a86ce6346c7e5",
+      "sourceSha256": "efd0ee060c0254977a5123374470304862ce29232b0322c0ad891297ba6c6b17",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

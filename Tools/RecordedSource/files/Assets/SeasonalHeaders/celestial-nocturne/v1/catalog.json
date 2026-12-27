@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.celestial-nocturne",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Celestial Nocturne Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "north-hemisphere-decorative-celestial-motifs",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, August style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.celestial-nocturne.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter firmament",
+        "de": "Winterfirmament"
+      },
+      "description": "Fine gold stars and engraved abstract celestial arcs in a dark winter sky.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 320112,
+      "sha256": "06760e8e9622f6ffe08a2dabb5be895d844792f6dd5bc8510f79b654645fd6f7",
+      "sourceSha256": "c66d565b698a652a7d91a71e04076f8f0485b23ec46a181e2dd5d88643297355",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.02",
+      "month": 2,
+      "titles": {
+        "en": "Silver crescent",
+        "de": "Silberne Mondsichel"
+      },
+      "description": "A single engraved silver crescent moon and decorative stellar flourishes.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 300672,
+      "sha256": "43cc6e84485025d972831170a0e975d96e873f8fd51e10036e4bd4e1b85e3f3e",
+      "sourceSha256": "af957156f45b57ba79853ff8dba3cf1708ee2ad7098cdb2556a9a3c1d9f961e1",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.03",
+      "month": 3,
+      "titles": {
+        "en": "Equinox balance",
+        "de": "Tagundnachtgleiche"
+      },
+      "description": "A decorative golden sun and silver moon at opposite sides, with fine orbital linework.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 301456,
+      "sha256": "ba458961c241db8d914b9b62c4fd781c16a9be40fd2a4ed9dd4a6c7d295a9dba",
+      "sourceSha256": "fdb176660907ef2ca985904eb7c96f453d10a5ec0b7dc14e052f42daf96e9cf0",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.04",
+      "month": 4,
+      "titles": {
+        "en": "Nebula bloom",
+        "de": "Nebelblüte"
+      },
+      "description": "Whispering violet and blue nebula clouds along outer edges with small etched stars.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 322615,
+      "sha256": "0ca0b96df8263ed7b9af838283f3cd2acf413f93875b26f753a45301dccf3b9e",
+      "sourceSha256": "ee7e0d98ec83d739237c03a5f81a22d60e152264f47e00a0bd4a5da93abbaa91",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.05",
+      "month": 5,
+      "titles": {
+        "en": "Ringed world",
+        "de": "Ringwelt"
+      },
+      "description": "An intricately engraved ringed planet and small distant stars.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 302991,
+      "sha256": "6c30e0148019ed33708bdfe7cbee6a1196ed3777ec326ab74ff696bbe9a115b8",
+      "sourceSha256": "7725274561d779a952737b86cdb04771d2236a11676f340ffdf5ad3737680e98",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.06",
+      "month": 6,
+      "titles": {
+        "en": "Solstice gold",
+        "de": "Sonnenwendegold"
+      },
+      "description": "A brilliant antique-gold solar engraving confined to the edge of a dark sky.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 320717,
+      "sha256": "8d3687eca98f31888d5997972d3a5050236d17366d23458e3c6899b1d81fc7b7",
+      "sourceSha256": "b084ecff87d6be97bbe78eec5751b162857e394dff63634b30c6d57d08dc4f7b",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.07",
+      "month": 7,
+      "titles": {
+        "en": "Galactic river",
+        "de": "Galaktischer Strom"
+      },
+      "description": "A curved deep blue and silver galaxy-like star river flowing along the margins.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 351329,
+      "sha256": "b36905c164f3a58323fe62726c846e4c3d6dd5fc7f6993f0adbe6ef95a282d42",
+      "sourceSha256": "2157b94ea2e4efde71933e426c76ec1d59e7cc6b62a581d6467a09df329721fe",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.08",
+      "month": 8,
+      "titles": {
+        "en": "Meteor reverie",
+        "de": "Sternschnuppentraum"
+      },
+      "description": "Delicate gold meteor trails and tiny stars at the edges of an indigo celestial composition.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 371729,
+      "sha256": "cd1f883e62b3e9d86f7e41eae1dece70034a845f1c5a76a22555dc4f8d437eb7",
+      "sourceSha256": "b08387fbe3deb0214950407b0ef978e74956ab99dd82fb48e220819b234964f7",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.09",
+      "month": 9,
+      "titles": {
+        "en": "Harvest moon",
+        "de": "Erntemond"
+      },
+      "description": "A large warm golden full moon and a small pattern of decorative stars.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 295927,
+      "sha256": "e97e4e6d2a06a8ca399e6f2d03d4ff13624f9f3b3943a61eee633767c07291fd",
+      "sourceSha256": "a3321675c33573912e8543ebf59e7c7b56da5fa943f72283d2c91df46bb12165",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.10",
+      "month": 10,
+      "titles": {
+        "en": "Comet passage",
+        "de": "Kometenreise"
+      },
+      "description": "A delicate engraved comet with a long curved tail, isolated at the far edge.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 323291,
+      "sha256": "4190412729ceb364f8cfced954d64b51bb85fe796358fca89492b3a6b468ca8f",
+      "sourceSha256": "8113a6a3f34f5304b151d90f7ec03574d0f1a5f5a5cf7f3c48cf5372c86d5f08",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.11",
+      "month": 11,
+      "titles": {
+        "en": "Silent orbits",
+        "de": "Stille Umlaufbahnen"
+      },
+      "description": "Fine engraved imaginary planetary orbits and small gold-toned planets.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 313011,
+      "sha256": "d9007601f10fb97088017782f7dab6314f17f0c1de90f3ee5ba65a0453c697f1",
+      "sourceSha256": "72397fa1b1a8d72f14576e48d60ffb5ad16a96c9431919b4bed4cbc935fda58a",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.celestial-nocturne.12",
+      "month": 12,
+      "titles": {
+        "en": "Longest night",
+        "de": "Längste Nacht"
+      },
+      "description": "Fine gold stars and a quiet silver lunar disk above decorative blue-black horizon clouds.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 306434,
+      "sha256": "ab5966ace5ab19001821bd67a4ec0a4d7dbaef3461d126420f63bf2f15099eb3",
+      "sourceSha256": "3ebbe6f91fe78e32c2b9d06297fcf1d8746c7244aff24c2d54052063e5aea531",
+      "titleTreatment": {
+        "artworkTone": "dark",
+        "foregroundColor": "#F8FAFC",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    }
+  ]
+}

@@ -9,7 +9,7 @@ clones it.
 
 - `Tools/editions.json` lists each edition with its source path, pinned commit and product.
   `Tools/sync_editions.py` writes the manifests, the qualification reports and the media
-  products from the pinned git objects; CI re-runs it with `--pixel-check` and fails on any
+  products from the recorded source; CI re-runs it with `--pixel-check` and fails on any
   difference. `Package.swift` lists the same products and the script checks the list.
 - `EditionMediaTests` checks every media product against its manifest and resolves every motif
   offline.

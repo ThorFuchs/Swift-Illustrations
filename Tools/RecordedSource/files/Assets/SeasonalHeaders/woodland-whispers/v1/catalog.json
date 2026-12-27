@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.woodland-whispers",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Woodland Whispers Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "temperate-european-woodland-motifs",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, October style anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.woodland-whispers.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter robin",
+        "de": "Winterrotkehlchen"
+      },
+      "description": "A European robin among frosted berries and snowy woodland branches.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 622248,
+      "sha256": "057c54932a8151a6dae2155e7edd0adbfaf4834e6e8621ffd80e458369fd4248",
+      "sourceSha256": "449aab4e5678f31f132183f9bd6fd6632a589aca9e159d9e967bf0b0ed1222a1",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.3,
+          "width": 0.32,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.02",
+      "month": 2,
+      "titles": {
+        "en": "Hare in frost",
+        "de": "Hase im Winterwald"
+      },
+      "description": "A brown hare among frost-dusted meadow grasses and snow patches.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 655178,
+      "sha256": "27c5c76d687d472e6a7c5345db1bd65892baaef435828675703c3d123216276b",
+      "sourceSha256": "eab4c0830ea9cfe17c8276e8af95fcce03389d3c2f87a165fc5fa2f68c8f08a1",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.03",
+      "month": 3,
+      "titles": {
+        "en": "Woodpecker spring",
+        "de": "Specht im Frühlingswald"
+      },
+      "description": "A great spotted woodpecker on a mossy tree trunk amid first spring shoots.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 670115,
+      "sha256": "71014de156afd48316189bd95f70f923527bead968ebc25c369b7e4d122fd3dc",
+      "sourceSha256": "0a01c5af216356aaf6f123df6ec598f543a6e69b1cd95be0315360f61800e84d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.04",
+      "month": 4,
+      "titles": {
+        "en": "Hedgehog awakening",
+        "de": "Igel erwacht"
+      },
+      "description": "A small hedgehog among primroses and new spring-green woodland foliage.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 757211,
+      "sha256": "1c549f62ad8f49afb894e069fad3fc4a88f0b1156566889055a651f5c349fda7",
+      "sourceSha256": "a8cdbd730a796403f6eaf1dc3634f2bcaf03e5e364bff626e6a4da70a01b28e2",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.36,
+          "y": 0.3,
+          "width": 0.28,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.05",
+      "month": 5,
+      "titles": {
+        "en": "Bluebell fawn",
+        "de": "Rehkitz im Glockenblumenwald"
+      },
+      "description": "A spotted roe deer fawn resting in a woodland glade filled with bluebells.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 735886,
+      "sha256": "efc1c114ed1f163172876f40dddb45f35d17c3632ef1953ce8eb1180018991fd",
+      "sourceSha256": "0641179e12cc3f7c15e8b5a7ca6cec7ef8c4248888390b3ebdce8a68880a4b46",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.06",
+      "month": 6,
+      "titles": {
+        "en": "Badger glade",
+        "de": "Dachslichtung"
+      },
+      "description": "A European badger among lush ferns, woodland grasses and wildflowers.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 701384,
+      "sha256": "036e13ee4a5ce05163e86fa023f5fecb92662070ff233c0071461215a3fd5c64",
+      "sourceSha256": "06d88a0fe84ee88806fe086bce8f4973f6a7d3185a5d42577f791987a7315b8a",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.07",
+      "month": 7,
+      "titles": {
+        "en": "Kingfisher brook",
+        "de": "Eisvogel am Bach"
+      },
+      "description": "A brilliant kingfisher watching a quiet woodland stream.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 825572,
+      "sha256": "0435a3c1957fc69afd0a396f5011e26c73bfe7bb3420522c745e369b4ebefbed",
+      "sourceSha256": "f9d7883578b27a17081476ac0f9e6841a15d5e894ba5dabbb2d130c770207869",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.3,
+          "width": 0.32,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.08",
+      "month": 8,
+      "titles": {
+        "en": "Butterfly meadow",
+        "de": "Schmetterlingswiese"
+      },
+      "description": "Delicate woodland butterflies and purple wildflowers in late-summer grass.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 711799,
+      "sha256": "6516138b7d787d6f107386381c69757e51789f7c8855790cd1b2e0b06cf2ce59",
+      "sourceSha256": "c8cbf25b3dc2436fed88b3c3d7d79aa5764a2e844e0f2b1c87c8414e2cd0f54e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.09",
+      "month": 9,
+      "titles": {
+        "en": "Squirrel harvest",
+        "de": "Eichhörnchen im Spätsommer"
+      },
+      "description": "A red squirrel collecting a hazelnut among early autumn leaves.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 762775,
+      "sha256": "7eb3516eba5c5b46dadc0a0a6b3ffa91c73700f0d59b42d1992530c2973fbb2e",
+      "sourceSha256": "a81c08abada072ca56a1da766bb965c754e2351045832b7262527c4d754c3649",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.25,
+          "width": 0.32,
+          "height": 0.5
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.10",
+      "month": 10,
+      "titles": {
+        "en": "Fox in autumn",
+        "de": "Fuchs im Herbstwald"
+      },
+      "description": "A red fox on woodland moss beneath copper leaves and late-autumn beech trees.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 677389,
+      "sha256": "70a90ee186b8bf646aa1f8a116967e7128a660df891f58af871dc40c93df112e",
+      "sourceSha256": "2959d123a933fa6b51ca67d3714d27620367de3c8df05d1d4bcf9d9ea9e45893",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.36,
+          "y": 0.3,
+          "width": 0.28,
+          "height": 0.4
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.11",
+      "month": 11,
+      "titles": {
+        "en": "Tawny owl",
+        "de": "Waldkauz im Novembernebel"
+      },
+      "description": "A tawny owl resting on a mossy branch in soft late-autumn mist.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 671878,
+      "sha256": "99fe889021d38f489ac02689bc6d786be83d1098013772efb68ebe7583111acb",
+      "sourceSha256": "3ae398efc51f8660b36a4326f7925852ebc48f96ca34f06cf47f01c12cc61db0",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.36,
+          "y": 0.2,
+          "width": 0.28,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.woodland-whispers.12",
+      "month": 12,
+      "titles": {
+        "en": "Winter deer",
+        "de": "Hirsch im Winterwald"
+      },
+      "description": "A red deer stag among snow-dusted forest pines in clear winter dawn.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 602907,
+      "sha256": "652fb07e745ff2166345ad66be5841ff9be0052a97343696714a3f169ae7f689",
+      "sourceSha256": "5e28872354daa37d0a37686c60cb0cba78628ce1aac6bc7ced6a9355819a095c",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

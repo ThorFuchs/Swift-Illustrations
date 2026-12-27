@@ -16,7 +16,7 @@ Term longitude, season, the calendar rule that pairs terms with a month, inscrip
 placement and presentation defaults are calendar or host data: they are not imported and stay
 readable in the source catalog, which the output pins by commit and digest.
 
-    python3 Tools/import_solar_term_edition.py --source ../Swift-Graphics-Design \
+    python3 Tools/import_solar_term_edition.py \
         --edition Assets/CalendarArt/solar-terms/yellow-river/v1 --commit <sha> --part terms \
         [--name NAME] [--pixel-check] [--report FILE] [--check FILE]
 """
@@ -24,13 +24,13 @@ import argparse
 import json
 import pathlib
 import struct
-import subprocess
 import sys
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from import_artwork_edition import (  # noqa: E402
-    FORMAT, SOURCE_REPOSITORY, git_commit, jpeg_header, pinned_bytes, pixel_check, sha256)
+    FORMAT, SOURCE_REPOSITORY, jpeg_header, pixel_check, sha256)
+import recorded_source  # noqa: E402
 
 
 def png_header(data: bytes):
@@ -156,7 +156,6 @@ def report(edition: dict, command: str) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--source", required=True, type=pathlib.Path)
     parser.add_argument("--edition", required=True)
     parser.add_argument("--commit", required=True)
     parser.add_argument("--part", required=True, choices=["terms", "months"])
@@ -166,10 +165,10 @@ def main() -> int:
     parser.add_argument("--pixel-check", action="store_true")
     args = parser.parse_args()
 
-    commit = git_commit(args.source, args.commit)
+    commit = args.commit
     base = args.edition.rstrip("/")
-    catalog_bytes = pinned_bytes(args.source, commit, f"{base}/catalog.json")
-    qualification_bytes = pinned_bytes(args.source, commit, f"{base}/qualification.json")
+    catalog_bytes = recorded_source.read(commit, f"{base}/catalog.json")
+    qualification_bytes = recorded_source.read(commit, f"{base}/qualification.json")
     catalog = json.loads(catalog_bytes)
     if catalog.get("schema") != "art.solar-term-edition.v1":
         raise SystemExit(f"unsupported source schema {catalog.get('schema')}")
@@ -185,14 +184,14 @@ def main() -> int:
     terms = {term["id"]: term for term in catalog["terms"]}
     if args.part == "terms":
         for term in catalog["terms"]:
-            data = pinned_bytes(args.source, commit, f"{base}/{term['artwork']['path']}")
+            data = recorded_source.read(commit, f"{base}/{term['artwork']['path']}")
             deliveries.append(data)
             delivery = checked_file(data, term["artwork"], "delivery", term["artwork"]["path"])
             delivery["derivedFrom"] = term["sourceSha256"]
             layers = []
             for language in sorted(term.get("inscriptions", {})):
                 plate = term["inscriptions"][language]
-                plate_bytes = pinned_bytes(args.source, commit, f"{base}/{plate['path']}")
+                plate_bytes = recorded_source.read(commit, f"{base}/{plate['path']}")
                 layers.append({
                     "role": "inscription",
                     "language": language,
@@ -212,7 +211,7 @@ def main() -> int:
             })
     else:
         for month in catalog["gregorianMonths"]:
-            data = pinned_bytes(args.source, commit, f"{base}/{month['artwork']['path']}")
+            data = recorded_source.read(commit, f"{base}/{month['artwork']['path']}")
             deliveries.append(data)
             parts = []
             for region, key in (("left", "leftTerm"), ("right", "rightTerm")):
@@ -239,7 +238,7 @@ def main() -> int:
         part, role = roles[record["path"]]
         if part != args.part:
             continue
-        data = pinned_bytes(args.source, commit, f"{base}/{record['path']}")
+        data = recorded_source.read(commit, f"{base}/{record['path']}")
         if len(data) != record["bytes"] or sha256(data) != record["sha256"]:
             raise SystemExit(f"{record['path']}: bytes or SHA-256 differ from the source catalog")
         covers, evidence = [], "none"

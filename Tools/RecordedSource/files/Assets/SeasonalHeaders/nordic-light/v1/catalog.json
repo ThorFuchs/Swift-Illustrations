@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.nordic-light",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "Nordic Light Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "northern-europe-landscapes",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, May style anchor",
+    "generatedOn": "2026-12-16",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.nordic-light.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter silence",
+        "de": "Winterstille"
+      },
+      "description": "a serene broad Nordic snow-covered fjord with quiet white slopes on the far left, one small grouping of frosted spruce at each edge, distant softly silhouetted blue-gray mountain ridges and a soft pearly winter sky",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 287640,
+      "sha256": "4392b4c9a1d19ff4204b7114075c878df9329fb38e4e81a9de702d50f35fc5f0",
+      "sourceSha256": "d77851caef4cff5cae8d4965d9948f28c4219e4b746bda19395150e5a2f08562",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.02",
+      "month": 2,
+      "titles": {
+        "en": "Blue frost",
+        "de": "Blauer Frost"
+      },
+      "description": "frozen Swedish lake with crystalline ice near the edges, delicate bare birch trunks and thin winter reeds, hazy distant snowy forest, soft pale blue midwinter dawn",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 403656,
+      "sha256": "4ddf1378a622227af76a58956beee183a1dae4a890781f1365f244e1a94879a6",
+      "sourceSha256": "559f6542aa055953caed7012ef2e160e5a772eb1e27e78384a346cfea995da04",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.03",
+      "month": 3,
+      "titles": {
+        "en": "The first thaw",
+        "de": "Erstes Tauwetter"
+      },
+      "description": "melting snow drifts on rocky lake shores, slender birch trunks with buds, meltwater opening into a tranquil blue lake, distant low mountains softened by luminous mist",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 430695,
+      "sha256": "6c4d56a339597092d62dfe9d6d4ce872d915a4fa24e30b28954114b264613c27",
+      "sourceSha256": "4a61c91ebebef3761a0576715e4e287d393d25c213ce7a199f42ec6c7353a9d1",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.04",
+      "month": 4,
+      "titles": {
+        "en": "Spring coast",
+        "de": "Frühlingsküste"
+      },
+      "description": "quiet Scandinavian coastal inlet with smooth granite rocks, fresh green moss and tender new birch leaves, distant islands lost in spring mist, mild clear light",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 430411,
+      "sha256": "6d5a086dc016f5b80b28487fbddb10c99e5c7c57deaa5ada5e8036c7b048970a",
+      "sourceSha256": "050a1179685e6a8a40f0ac3e7f75a486f7ad385f73c8392b9e93a3c5c04d186a",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.05",
+      "month": 5,
+      "titles": {
+        "en": "Spring fjord",
+        "de": "Frühlingsfjord"
+      },
+      "description": "A luminous Nordic fjord at late spring, fresh birches, moss, serene water and hazy distant peaks.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 365389,
+      "sha256": "57a379488940b0f4eded5212d9e5d113bd63a5b248e10e741f17080b1fc154df",
+      "sourceSha256": "e15b2ccbda1444054219140a0254ac0cda1aea6ae599b7ddeb6cd6ccf5292fff",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.06",
+      "month": 6,
+      "titles": {
+        "en": "Midsummer light",
+        "de": "Mittsommerlicht"
+      },
+      "description": "a wide still northern coast at midsummer, with open sea, smooth low rocky islands, white wildflowers and meadow grasses tucked into the lower corners, exceptionally pale gold evening sun glow reflected in quiet water; no birches, no mountains dominating the center",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 308009,
+      "sha256": "7e707402c9381fc08c35a5207e8b67b3fac45f77a1f07880527ddf9e9d31815b",
+      "sourceSha256": "1dda8f2a6728cbfbabb1bb9827cdc3884847c2eb7840c4b65f200bd9a2e43eb7",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.07",
+      "month": 7,
+      "titles": {
+        "en": "Summer meadow",
+        "de": "Sommerwiese"
+      },
+      "description": "an airy Scandinavian mountainside meadow with delicate purple lupine-like wildflowers and soft grass at the far edges, distant mountain plateau silhouettes under a broad cool luminous sky, tranquil summer morning; no lake or framing birches needed",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 349877,
+      "sha256": "6f5662776858b00c330b2b6e551d896b6066e64cfbb292951876c19ee5856af0",
+      "sourceSha256": "f7383f232119767d86d5dd5b87610710f1c91cbdcfb69aafa3ad91694a6fe55e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.08",
+      "month": 8,
+      "titles": {
+        "en": "Amber coast",
+        "de": "Bernsteinküste"
+      },
+      "description": "wind-softened Nordic sandy dunes, tufts of golden beach grass at left and right, smooth pale coastal sea and a quiet late-summer sky, a faint warm golden haze, open coast instead of the reference fjord",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 351850,
+      "sha256": "5dd63f0db81b5893e4efdb290d8eb6b99ad68d71d436dd1735254b25bd230b00",
+      "sourceSha256": "0d9211c945026436faea43480189a88b762e0f5d8ccf4ca1c8f2bd8eacffcfad",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.09",
+      "month": 9,
+      "titles": {
+        "en": "Golden birches",
+        "de": "Goldene Birken"
+      },
+      "description": "a gentle northern inland lake valley with mature gold and copper birch foliage, heather and moss on the banks, pale autumn mist over the still water, distant mountains, restrained golden colors",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 523952,
+      "sha256": "d2069494da617abfb0e5dab79fa3c461d30c62db28351e3d4b53ac26a751ff1b",
+      "sourceSha256": "ac20b5ab41b98188bdb0f16c6d95d775bd2aa00a522fcbc8249edbc623d72780",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.10",
+      "month": 10,
+      "titles": {
+        "en": "Autumn mist",
+        "de": "Herbstnebel"
+      },
+      "description": "a quiet Scandinavian highland moor, clumps of muted russet heather and sparse turning mountain ash at the extreme edges, gently layered blue-gray hills vanishing into pale mist, no lake needed, soft overcast autumn light",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 412078,
+      "sha256": "c8b4a54048b9ffc700e374027a3336cc07f4f0651f261bb8831340719852eabf",
+      "sourceSha256": "68a194bc6b67509d33e8f6149629e833810227b18fd69e30feb6d3f59950274d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.11",
+      "month": 11,
+      "titles": {
+        "en": "Sea of mist",
+        "de": "Nebelmeer"
+      },
+      "description": "a peaceful remote Nordic rocky coast in late autumn, silhouettes of low rocky islands in layers of silvery mist and a few fine dry grasses at the edges, broadly pale overcast sky, quiet rain-washed sea; no snow, no birch trees",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 278852,
+      "sha256": "35a6f7cadb143ff71d4122d8ae5de337c302737e142145c49cf742d2328f1b99",
+      "sourceSha256": "9c3b3a6122e077d135f8e8c8fbb0f8311bf539a2b19de7c26640ff5c4d829fd3",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.nordic-light.12",
+      "month": 12,
+      "titles": {
+        "en": "Winter glow",
+        "de": "Winterleuchten"
+      },
+      "description": "a snowy Scandinavian pine forest opening toward a wide quiet frozen lake, snow-laden spruce and pines chiefly at far sides, tiny warm golden glow just near the distant horizon, pale dusk pink and icy blue above the snow. A peaceful natural winter scene, no religious decorations or houses",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 418635,
+      "sha256": "9f40a4be72afe38919b47c3bb67017af988bd142b8e17877cce37e8e1458d251",
+      "sourceSha256": "3792ac04461f9d19b839f5896b6fc642826fac2e914485c02b800c720399b5c2",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.34,
+          "y": 0.2,
+          "width": 0.32,
+          "height": 0.6
+        }
+      }
+    }
+  ]
+}

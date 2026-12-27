@@ -1,0 +1,359 @@
+{
+  "schema": "rhoe.artwork-edition.v2",
+  "editionId": "art.seasonal-header.old-apple-tree",
+  "version": "1.0.0",
+  "status": "candidate",
+  "displayName": "The Old Apple Tree Edition",
+  "role": "seasonal.header",
+  "calendarMapping": {
+    "calendar": "gregorian",
+    "granularity": "month",
+    "seasonalProfile": "temperate-european-orchard-tree-cycle",
+    "hemisphere": "north",
+    "fallback": "no-artwork",
+    "crossMonthPolicy": "caller-selects-explicit-reference-date"
+  },
+  "presentation": {
+    "aspectRatio": [
+      3,
+      1
+    ],
+    "rectCoordinateSystem": "normalized-top-left-y-down",
+    "focalPoint": [
+      0.5,
+      0.5
+    ],
+    "preferredFit": "contain",
+    "decorative": true,
+    "textEmbedded": false,
+    "colorSpace": "sRGB",
+    "alpha": false,
+    "titleTreatmentPolicy": "per-asset",
+    "fallback": "no-artwork"
+  },
+  "distribution": "opt-in-repository-assets",
+  "provenance": {
+    "method": "AI-generated artwork; built-in ImageGen, January fixed-scene anchor",
+    "generatedOn": "2026-12-17",
+    "sourceFormat": "image/png",
+    "sourceColorAssumption": "untagged RGB interpreted as sRGB",
+    "deliveryEncoding": "JPEG quality 92, 4:4:4, embedded sRGB ICC; original dimensions",
+    "sourceMastersDistributed": false,
+    "promptRecord": "prompts.md",
+    "licenseReview": "repository-maintainer-review-required-before-release"
+  },
+  "assets": [
+    {
+      "id": "art.seasonal-header.old-apple-tree.01",
+      "month": 1,
+      "titles": {
+        "en": "Winter Silence",
+        "de": "Winterstille"
+      },
+      "description": "An old apple tree in a quiet snowy meadow, its bare distinctive branches traced with snow.",
+      "path": "images/01-january.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 541604,
+      "sha256": "25be50c4e7a470e72ea1a078c02ba1c00d3571a1078e099229164aa3e1a2b971",
+      "sourceSha256": "a6a69cfa78cb35a21a01488d41c8ad58396540346830f8317736466277dcc102",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.02",
+      "month": 2,
+      "titles": {
+        "en": "Frost and Thaw",
+        "de": "Frost und Tauwetter"
+      },
+      "description": "Bare apple tree, receding patchy snow and fine frost on the twigs.",
+      "path": "images/02-february.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 514137,
+      "sha256": "54635f55b9125d88604aca9098a4d3e691f315177a34c84f3415cb3e9dae1ab9",
+      "sourceSha256": "6004abe5efb49004d4d470eeb06bc3d3b5034ebc9696c1baf18d95fdffa7027a",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.03",
+      "month": 3,
+      "titles": {
+        "en": "First Buds",
+        "de": "Erste Knospen"
+      },
+      "description": "First swelling buds on the familiar old tree above a thawed meadow.",
+      "path": "images/03-march.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 536604,
+      "sha256": "2387ee622eeeef11a85df9c6af70b935379bae528adb4307b1ab3106bfd544d4",
+      "sourceSha256": "fc115125f23075c06d8dd797de0dcc6756dc24f116d267ea92d76ecaca1b0ce5",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.04",
+      "month": 4,
+      "titles": {
+        "en": "Apple Blossom",
+        "de": "Apfelblüte"
+      },
+      "description": "White and blush-pink apple blossoms cover the familiar crown above a fresh spring meadow.",
+      "path": "images/04-april.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 553846,
+      "sha256": "603dc0d319806fbaa8ef4e3aa5aa53fbe3ce696d7730c2a6ac4ad2073729a7f3",
+      "sourceSha256": "7cc1603106b0c678a7dbd4e91450d052c41e1951ef3ef9b7dd73d5e6210be79d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.05",
+      "month": 5,
+      "titles": {
+        "en": "Young Leaves",
+        "de": "Junges Laub"
+      },
+      "description": "Fresh verdant leaves unfurl across the old apple tree, with a few lingering blossoms.",
+      "path": "images/05-may.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 576048,
+      "sha256": "4644407336c4e8add8a00e5f6dc611ee056cd96fc2b12738aa3385a48f2bd51e",
+      "sourceSha256": "3df000d38983ccdf441ac3335145d1d7871c2e1188302beb74025a7022b8ee88",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.06",
+      "month": 6,
+      "titles": {
+        "en": "Summer Canopy",
+        "de": "Sommerkrone"
+      },
+      "description": "A lush green canopy shelters small developing apples.",
+      "path": "images/06-june.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 599599,
+      "sha256": "93cac9d613498c276a932771c26723c44dc6ea6cbc849129b30d41c70f4f9824",
+      "sourceSha256": "c7fff43f229df37b357047feda7d477892f884891179498d899c3d1d8460f282",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.07",
+      "month": 7,
+      "titles": {
+        "en": "Summer Shade",
+        "de": "Sommerschatten"
+      },
+      "description": "The old apple tree throws a cool shadow across the sunlit meadow.",
+      "path": "images/07-july.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 596254,
+      "sha256": "e1c9f8891783eed263ad319ee1f769757437c01745ee0043c02ddb8d4683bc1c",
+      "sourceSha256": "e82b678b367f1fd8337ce37c4e2fcda592b0a34142ed584fe323edaf353a483d",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.08",
+      "month": 8,
+      "titles": {
+        "en": "Ripening Apples",
+        "de": "Reifende Äpfel"
+      },
+      "description": "Boughs carry ripening apples beneath a warm late-summer sky.",
+      "path": "images/08-august.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 567169,
+      "sha256": "eac546a9881be3c811afd2f57a42caa672dcc9501b09e3def00eb3f3c4aa17a3",
+      "sourceSha256": "b9f9c824100f4cf0a3fc7a51cc9c0ca82519c1cd693f5916895de74e0bcaf24e",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.09",
+      "month": 9,
+      "titles": {
+        "en": "Harvest Glow",
+        "de": "Ernteglanz"
+      },
+      "description": "Ripe red apples glow among green and early golden leaves.",
+      "path": "images/09-september.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 607887,
+      "sha256": "b9a7c55e39930f548e6d763a746299ff91ffb4d59db6d57ee064664ad12805e5",
+      "sourceSha256": "4171909f8798dcf044296b3ca5268b313512e62c7d3da34af9bf4743722242a8",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.10",
+      "month": 10,
+      "titles": {
+        "en": "Golden Canopy",
+        "de": "Goldene Krone"
+      },
+      "description": "Golden and copper leaves transform the tree, with fallen leaves beneath it.",
+      "path": "images/10-october.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 707505,
+      "sha256": "f7572919fc7a85bf65afa7367b9fe7787896597e3814c4e67ad2895962505f7c",
+      "sourceSha256": "e9c6139e88981f445e963353b9bdca7b59e6ecd91c788d242b1cd0798b6fa803",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.11",
+      "month": 11,
+      "titles": {
+        "en": "Falling Leaves",
+        "de": "Fallendes Laub"
+      },
+      "description": "Sparse ochre leaves linger on the exposed branches above a misty meadow.",
+      "path": "images/11-november.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 518975,
+      "sha256": "9798326a090f2b624dbc863db317cf082d87858a92ee0f859e83268bfd473007",
+      "sourceSha256": "c4c17954152c182bb576bdf4bcf784ff151a0f6ccb4e035595f0711f90140b35",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    },
+    {
+      "id": "art.seasonal-header.old-apple-tree.12",
+      "month": 12,
+      "titles": {
+        "en": "Winter Return",
+        "de": "Rückkehr des Winters"
+      },
+      "description": "Fresh snow and delicate lavender dusk return to the bare old apple tree.",
+      "path": "images/12-december.jpg",
+      "widthPx": 2172,
+      "heightPx": 724,
+      "mediaType": "image/jpeg",
+      "byteCount": 502739,
+      "sha256": "7ee451a94c8d7dce1f2435d2a984a337a35031db887512c942fdb2a468a08f4d",
+      "sourceSha256": "c7ec505f8bb6ad35530c736ecba9afc13d1058cecb55bdcd5f49b7774d4c1eee",
+      "titleTreatment": {
+        "artworkTone": "light",
+        "foregroundColor": "#282D25",
+        "titleSafeRect": {
+          "x": 0.39,
+          "y": 0.2,
+          "width": 0.34,
+          "height": 0.48
+        }
+      }
+    }
+  ]
+}
